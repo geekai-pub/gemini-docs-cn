@@ -19,7 +19,7 @@ updated: 2026-12-11
 | `filter` | `string` | 否 | 标准的列表过滤条件。 |
 | `pageSize` | `integer` | 否 | 标准的列表分页大小。 |
 | `pageToken` | `string` | 否 | 标准的列表分页 token。 |
-| `returnPartialSuccess` | `boolean` | 否 | 当设为 `true` 时，可达的操作会正常返回，不可达的操作则在 ListOperationsResponse.unreachable 字段中返回。仅当跨集合读取时才可为 `true`，例如当 `parent` 设为 "projects/example/locations/-" 时。该字段默认不受支持，除非服务或产品专属文档中另有明确说明，否则设置它会返回 `UNIMPLEMENTED` 错误。 |
+| `returnPartialSuccess` | `boolean` | 否 | 当设为 `true` 时，可达的操作会正常返回，不可达的操作则在 ListOperationsResponse.unreachable 字段中返回。仅当跨集合读取时才可为 `true`，例如当 `parent` 设为 `"projects/example/locations/-"` 时。该字段默认不受支持，除非服务或产品专属文档中另有明确说明，否则设置它会返回 `UNIMPLEMENTED` 错误。 |
 
 
 **示例请求**

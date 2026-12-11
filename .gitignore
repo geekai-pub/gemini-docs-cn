@@ -5,3 +5,5 @@ upstream/sync.log
 .env
 .DS_Store
 Thumbs.db
+staging/_tmp/
+*.md.p[0-9]*.md

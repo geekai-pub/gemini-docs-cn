@@ -67,7 +67,7 @@ updated: 2026-12-11
 :::
 
 
-​如果响应是被[安全设置](/docs/safety-settings)阻止的，并且你已经查看了适用于你的用例的[安全风险](/docs/safety-guidance)，请调整[安全设置](/docs/safety-settings#safety-settings-ai-studio)并重试。
+如果响应是被[安全设置](/docs/safety-settings)阻止的，并且你已经查看了适用于你的用例的[安全风险](/docs/safety-guidance)，请调整[安全设置](/docs/safety-settings#safety-settings-ai-studio)并重试。
 
 如果响应被阻止的原因与安全设置无关，则提示词或响应可能违反了[服务条款](/docs/terms)，或者不受支持。
 

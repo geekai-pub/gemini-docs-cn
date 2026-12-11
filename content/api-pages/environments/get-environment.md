@@ -131,7 +131,7 @@ func main() {
 | `last_accessed` | `string` | 否 | 仅输出。该环境的最后访问时间，使用 ISO 8601 格式（YYYY-MM-DDThh:mm:ssZ）。 |
 | `status` | `string enum` | 否 | 仅输出。环境容器的状态。可选值： `active`：仅输出。环境容器的状态。 `expired`：仅输出。环境容器的状态。 |
 | `network` | `EnvironmentNetworkEgressAllowlist` or `string enum` | 否 | 该环境的网络配置。**可能的类型：** |
-| `network.allowlist` | `EgressRule array` or `string enum` | 否 | 允许的域名及其配置列表。设置为 "disabled" 可阻断所有网络的出站流量。**可能的类型：** |
+| `network.allowlist` | `EgressRule array` or `string enum` | 否 | 允许的域名及其配置列表。设置为 `"disabled"` 可阻断所有网络的出站流量。**可能的类型：** |
 | `network.allowlist.domain` | `string` | 是 | 允许发起出站请求的域名。支持通配符（例如 '*.googleapis.com'）。使用 '*' 允许所有域名。 |
 | `network.allowlist.transform` | `object` | 否 | 要注入到匹配该规则的请求中的请求头。键：请求头名称（例如 "Authorization"）。值：请求头的值（例如 "Bearer your-token"）。 |
 | `network.allowlist.credential` | `string` | 否 | 可选。通过 ID 引用由服务端托管的 Credential 资源。 |

@@ -15,7 +15,7 @@ updated: 2026-12-11
 
 | 字段 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| `pageSize` | `integer` | 否 | 可选。每页最多返回的 `FileSearchStore` 数量。服务可能返回更少的 `FileSearchStore`。若未指定，最多返回 10 个 `FileSearchStore`。每页的上限为 20 个 `FileSearchStore`。 |
+| `pageSize` | `integer` | 否 | 可选。每页最多返回的 `FileSearchStores` 数量。服务可能返回更少的 `FileSearchStores`。若未指定，最多返回 10 个 `FileSearchStores`。每页的上限为 20 个 `FileSearchStores`。 |
 | `pageToken` | `string` | 否 | 可选。分页 token，来自上一次 `ListFileSearchStores` 调用。将响应中返回的 `next_page_token` 作为下一次请求的参数传入以获取下一页。分页时，传给 `ListFileSearchStores` 的所有其他参数必须与提供该 page token 的那次调用一致。 |
 
 

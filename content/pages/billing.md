@@ -438,7 +438,7 @@ Gemini API 的计费由 [Cloud Billing](https://cloud.google.com/billing/docs/co
 
 ### 我可以从后付费计费切换为预付费计费吗？
 
-可以，你可以在 [AI Studio Billing](https://aistudio.google.com/billing) 页面迁移现有的后付费账号。操作说明参见[迁移到预付费](/docs/billing#migrate-to-prepaid)。
+可以，你可以在 [AI Studio Billing](https://aistudio.google.com/billing) 页面迁移现有的后付费账号。操作说明参见[迁移到预付费](/docs/billing#migrate-to-prepay)。
 
 ### 如果我切换为后付费，我的预付额度会怎样？
 

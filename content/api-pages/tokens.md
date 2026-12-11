@@ -1,17 +1,14 @@
 ---
 title: Token 计数概览
-description: Token 计数概览：全部方法索引与数据模型字段的中文速查。
+description: 有关使用 Gemini API 计算 token 数的指南入口，包含 Token 计数指南与配套 Cookbook 示例。
 updated: 2026-12-11
 ---
 
-本页汇总「Token 计数概览」的方法索引与数据模型字段，内容按上游 API 定义整理；字段名与类型保持原样，未列出的嵌套结构请以上游定义为最终依据。
+有关使用 Gemini API 计算 token 数的详细指南（包括如何统计图像、音频和视频），请参阅 [Token 计数指南](/docs/tokens)以及配套的 [Cookbook 示例](https://colab.research.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Counting_Tokens.ipynb)。
 
 ## 方法
 
-| 方法 | HTTP | 路径 |
-| --- | --- | --- |
-| [计算 Token 数](/api-reference/tokens/count-tokens) | `POST` | `/v1beta/models/{model}:countTokens` |
 
-## 相关页面
-
-- [API 参考首页](/api-reference/) — 全部服务与方法的入口。
+| 方法 | HTTP 请求 |
+| --- | --- |
+| [计算 token 数](/api-reference/tokens/count-tokens) | `POST``/v1beta/models/{model}:countTokens` 对输入 `Content` 运行模型的 tokenizer，并返回 token 数。 |

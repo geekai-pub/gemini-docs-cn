@@ -165,7 +165,7 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/auth_tokens" \
 :::
 
 
-​你还可以只锁定部分字段，详情请参阅
+你还可以只锁定部分字段，详情请参阅
 [SDK 文档](https://googleapis.github.io/python-genai/genai.html#genai.types.CreateAuthTokenConfig.lock_additional_fields)。
 
 ## 使用临时令牌连接 Live API

@@ -1,39 +1,51 @@
 ---
 title: 语音复刻
-description: 用参考音频与同意音频复刻真人声音，并选择服务端持久存储或客户端无状态密钥。
+description: 用短音频样本复刻说话人的声音特征，支持有状态存储与无状态客户端密钥两种模式。
 updated: 2026-12-11
 ---
 
-语音复刻（Voice replication）可以把一位讲者的声音特征提取出来，用于后续的 TTS 合成。它需要两段真实人声：一段 10–30 秒的参考录音，以及同一位讲者朗读授权声明的一份录音。`gemini-3.8-flash-tts`、`gemini-3.8-flash-lite-tts` 均支持该能力；`gemini-4-live`（Gemini API 中的 Tier 3 项目）同样支持。
+语音复刻（Voice replication）让你可以借助 Gemini API 的 Voices 端点（`POST /v1beta/voices`），从一段简短的音频样本中复刻说话人的声音特征。[Gemini 3.8 Flash TTS](/docs/models/gemini-3.8-flash-tts)（`gemini-3.8-flash-tts`）、[Gemini 3.8 Flash-Lite TTS](/docs/models/gemini-3.8-flash-lite-tts)（`gemini-3.8-flash-lite-tts`）以及 [Gemini 4 Live](/docs/models/gemini-4-live)（`gemini-4-live`，适用于 Gemini API 中的 Tier 3 项目）均支持语音复刻。
 
-相关请求都发往 Voices 端点（`POST /v1beta/voices`），`type` 设为 `"replicated"`。
+复刻声音、验证同意并试听复刻语音的最快方式，是使用 [Google AI Studio](https://aistudio.google.com/generate-speech) 中交互式的 **Voice Replication** 体验。你可以直接在浏览器中录制或上传参考音频与同意音频，预览语音，并把生成的 `voice_...` ID 直接复制到应用代码中。
 
-## 两种存储模式
+[在 Google AI Studio 中试用](https://aistudio.google.com/generate-speech)
 
-| 存储模式 | 返回标识 | 项目上限 | 保留期 |
-| --- | --- | --- | --- |
-| `store=True`（默认，推荐） | `voice_...` | 每项目 200 个（与设计音色共享） | 最后一次使用后 1 年，滑动续期 |
-| `store=False` | `voicekey_...` | 客户端自行管理 | 创建后固定 7 天 |
+![](https://www.gstatic.com/cloud-cms/219b34efe3e2d64e85e0645722cd0ef0.svg)
 
-- **持久模式**只保存提取出的声音条件特征，不保存原始 `consent_audio`；调用 `voices.delete()` 会立即移除该声音档案及其条件数据。
-- **无状态模式**返回一个绑定项目的加密密钥，适合「服务端不保留任何生物特征」的合规要求。
-- **配额要求**：Gemini 3.8 TTS 的复刻需要付费层级（Tier 1 及以上），`gemini-4-live` 需要 Tier 3。
-- **水印**：所有合成音频都带有不可感知的 SynthID 音频水印；输入的 `source_audio` 与 `consent_audio` 必须是真人录音，含既有 SynthID 或 C2PA 水印的音频会在校验阶段被拒绝。
+## 有状态与无状态存储模式
 
-## 录音与同意要求
+调用 `voices.create`（`POST /v1beta/voices`）时，语音复刻支持两种存储模式，默认启用有状态存储：
 
-两条录音必须来自**同一位成年讲者**，建议统一为 24 kHz、单声道、16-bit 的 WAV：
+*   **有状态存储（`store=True`，推荐的默认值）：** Google 会在你的项目中保存经过验证的语音配置文件，并返回一个轻量、持久的 `voice_id`（`replicated_voice.id`，例如 `voice_abc123...`）。你可以在多次请求之间传递这个 `voice_id`，并通过 `voices.list()`、`voices.get()` 和 `voices.delete()` 管理它。
+*   **无状态的客户端托管密钥（`store=False`，可选）：** 对于要求生物特征语音配置文件在服务端零留存的工作负载，请设置 `store=False`。API 会返回一个加密、自包含的 `voice_key`（`replicated_voice.key`，以 `voicekey_...` 开头），由你的应用在本地保存，并直接在合成请求中传递。
 
-1. `source_audio`：用于提取音色的清晰自然语音，时长 10–30 秒。
-2. `consent_audio`：同一讲者清晰朗读规定的同意声明。
+| 存储模式 | 标识符 | 项目配额 | 保留期（TTL） |
+| :--- | :--- | :--- | :--- |
+| **有状态语音**（`store=True`） | `voice_...` | **每个项目 200 个语音**（提示语音与复刻语音共享） | **自上次使用起 1 年**（滑动 `expire_time`；每次合成后重置） |
+| **无状态语音密钥**（`store=False`） | `voicekey_...` | 由客户端管理 | **自创建起 7 天**（固定 `expire_time`；使用 `voices.create` 续期） |
 
-英文声明原文为：
+*   **配额层级与区域可用性：** 语音复刻在 Gemini 3.8 TTS 模型上要求 **付费层（Tier 1 或更高）** 项目，对 [`gemini-4-live`](/docs/models/gemini-4-live) 则要求 **付费 Tier 3**（参见[速率限制](/docs/rate-limits)）；无需单独的允许列表。该功能在所有[支持的 Gemini API 区域](/docs/available-regions)均可使用，包括欧洲经济区（EEA/EU）、英国和瑞士。
+*   **数据存储与删除（`store=True`）：** 有状态存储会在你的项目中保存提取出的声音条件特征，而不是完整的原始 `consent_audio` 录音。调用 `voices.delete()` 会立即从你的项目中移除已存储的语音配置文件及其条件数据。
+*   **水印与来源验证：** 所有合成音频都包含不可感知的 [SynthID 音频水印](https://deepmind.google/technologies/synthid/)。输入的 `source_audio` 和 `consent_audio` 必须是真实的人声录音；合成语音或包含现有 SynthID 或 C2PA 水印的音频会在验证期间被拒绝。
 
-> I am the owner of this voice and I consent to Google using this voice to create a synthetic voice model.
+## 音频与同意要求
 
-中文（`zh-CN`）对应的声明为：「我是此声音的拥有者并授权谷歌使用此声音创建语音合成模型」。目前共支持 30 个语言区域，包括 `en-US`、`en-GB`、`ja-JP`、`ko-KR`、`de-DE`、`fr-FR`、`es-ES`、`pt-BR`、`hi-IN`、`ar-XA` 等，必须逐字朗读，不能改写。
+每个 `CreateVoice` 复刻请求都需要来自**同一位成年说话人**的两段真实人声录音（建议使用 24kHz 单声道 16 位 WAV）：
 
-## 创建持久复刻声音
+1.  **参考音频（`source_audio`）：** 一段 10–30 秒、干净自然的语音片段，来自你希望复刻其声音的说话人。
+2.  **同意音频（`consent_audio`）：** 同一位说话人清晰朗读强制同意声明的录音，语言须为[支持的语言](/docs/voice-replication#consent-phrases-by-language)之一（例如英语）：
+    > *"I am the owner of this voice and I consent to Google using this voice to
+    > create a synthetic voice model."*
+
+
+## 创建复刻语音（默认有状态）
+
+使用 Google GenAI SDK（`google-genai` 2.25.0+ / `@google/genai` 2.24.0+）或 REST API，并设置 `store=True`，即可在你的项目中创建并保存复刻语音配置文件：
+
+
+:::tabs
+
+@tab Python
 
 ```python
 import base64
@@ -43,15 +55,304 @@ client = genai.Client(http_options={"api_version": "v1beta"})
 
 with open("reference_speaker.wav", "rb") as f:
     source_b64 = base64.b64encode(f.read()).decode("utf-8")
+
 with open("speaker_consent.wav", "rb") as f:
     consent_b64 = base64.b64encode(f.read()).decode("utf-8")
 
-replicated = client.voices.create(
+# Create a persistent replicated voice (store=True)
+replicated_voice = client.voices.create(
     store=True,
     voice={
         "model": "gemini-3.8-flash-tts",
         "type": "replicated",
         "display_name": "Custom Replicated Speaker",
+        "replicated": {
+            "source_audio": {
+                "mime_type": "audio/wav",
+                "data": source_b64,
+            },
+            "consent_audio": {
+                "mime_type": "audio/wav",
+                "data": consent_b64,
+            },
+        },
+    },
+)
+
+print(f"Created voice ID: {replicated_voice.id}")
+```
+
+@tab JavaScript
+
+```javascript
+import * as fs from "node:fs";
+import { GoogleGenAI } from "@google/genai";
+
+const ai = new GoogleGenAI({ httpOptions: { apiVersion: "v1beta" } });
+
+const sourceB64 = fs.readFileSync("reference_speaker.wav").toString("base64");
+const consentB64 = fs.readFileSync("speaker_consent.wav").toString("base64");
+
+// Create a persistent replicated voice (store: true)
+const replicatedVoice = await ai.voices.create({
+  store: true,
+  voice: {
+    model: "gemini-3.8-flash-tts",
+    type: "replicated",
+    display_name: "Custom Replicated Speaker",
+    replicated: {
+      source_audio: {
+        mime_type: "audio/wav",
+        data: sourceB64,
+      },
+      consent_audio: {
+        mime_type: "audio/wav",
+        data: consentB64,
+      },
+    },
+  },
+});
+
+console.log(`Created voice ID: ${replicatedVoice.id}`);
+```
+
+@tab REST
+
+```bash
+SOURCE_B64=$(base64 -w 0 reference_speaker.wav)
+CONSENT_B64=$(base64 -w 0 speaker_consent.wav)
+
+curl "https://generativelanguage.googleapis.com/v1beta/voices" \
+  -H "x-goog-api-key: $GEMINI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -X POST \
+  -d "{
+    \"store\": true,
+    \"voice\": {
+      \"model\": \"gemini-3.8-flash-tts\",
+      \"type\": \"replicated\",
+      \"display_name\": \"Custom Replicated Speaker\",
+      \"replicated\": {
+        \"source_audio\": {
+          \"mime_type\": \"audio/wav\",
+          \"data\": \"$SOURCE_B64\"
+        },
+        \"consent_audio\": {
+          \"mime_type\": \"audio/wav\",
+          \"data\": \"$CONSENT_B64\"
+        }
+      }
+    }
+  }"
+```
+
+:::
+
+
+## 使用复刻语音合成语音
+
+在合成请求中传入返回的 `id`（`voice_...`）：
+
+
+:::tabs
+
+@tab Python
+
+```python
+import base64
+from google import genai
+
+client = genai.Client(http_options={"api_version": "v1beta"})
+
+interaction = client.interactions.create(
+    model="gemini-3.8-flash-tts",
+    input=[{
+        "type": "user_input",
+        "content": [{
+            "type": "text",
+            "text": (
+                "Hello! This audio was synthesized using a replicated"
+                " speaker voice."
+            ),
+            "annotations": [{
+                "type": "speech_metadata",
+                "style": "warm and conversational",
+            }],
+        }],
+    }],
+    response_format={"type": "audio"},
+    generation_config={
+        "speech_config": [
+            {"voice": replicated_voice.id},
+        ]
+    },
+)
+
+with open("replicated_speech.wav", "wb") as f:
+    f.write(base64.b64decode(interaction.output_audio.data))
+```
+
+@tab JavaScript
+
+```javascript
+import * as fs from "node:fs";
+import { GoogleGenAI } from "@google/genai";
+
+const ai = new GoogleGenAI({ httpOptions: { apiVersion: "v1beta" } });
+
+const interaction = await ai.interactions.create({
+  model: "gemini-3.8-flash-tts",
+  input: [{
+    type: "user_input",
+    content: [{
+      type: "text",
+      text: "Hello! This audio was synthesized using a replicated speaker voice.",
+      annotations: [{
+        type: "speech_metadata",
+        style: "warm and conversational",
+      }],
+    }],
+  }],
+  response_format: { type: "audio" },
+  generation_config: {
+    speech_config: [
+      { voice: replicatedVoice.id },
+    ],
+  },
+});
+
+if (interaction.output_audio?.data) {
+  fs.writeFileSync("replicated_speech.wav", Buffer.from(interaction.output_audio.data, "base64"));
+}
+```
+
+@tab REST
+
+```bash
+curl "https://generativelanguage.googleapis.com/v1beta/interactions" \
+  -H "x-goog-api-key: $GEMINI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -X POST \
+  -d '{
+    "model": "gemini-3.8-flash-tts",
+    "input": [{
+      "type": "user_input",
+      "content": [{
+        "type": "text",
+        "text": "Hello! This audio was synthesized using a replicated speaker voice.",
+        "annotations": [{
+          "type": "speech_metadata",
+          "style": "warm and conversational"
+        }]
+      }]
+    }],
+    "response_format": {"type": "audio"},
+    "generation_config": {
+      "speech_config": [
+        {"voice": "voice_YOUR_REPLICATED_VOICE_ID"}
+      ]
+    }
+  }' | jq -r '[.steps[] | select(.type=="model_output") | .content[] | select(.type=="audio")] | last | .data' | base64 --decode > out.wav
+```
+
+:::
+
+
+## 管理已存储的复刻语音
+
+以 `store=True` 创建的复刻语音，可以通过 Voices API 列出、筛选、查看和删除（全部筛选参数参见[扩展语音库与筛选](/docs/speech-generation#voice-library)）：
+
+
+:::tabs
+
+@tab Python
+
+```python
+from google import genai
+
+client = genai.Client(http_options={"api_version": "v1beta"})
+
+# List stored replicated voices in your project
+response = client.voices.list(type_=["replicated"])
+for voice in response.voices or []:
+    print(voice.id, voice.display_name, voice.type)
+
+# Retrieve a specific voice by ID
+voice_details = client.voices.get(id=replicated_voice.id)
+
+# Delete a stored replicated voice
+client.voices.delete(id=replicated_voice.id)
+```
+
+@tab JavaScript
+
+```javascript
+import { GoogleGenAI } from "@google/genai";
+
+const ai = new GoogleGenAI({ httpOptions: { apiVersion: "v1beta" } });
+
+// List stored replicated voices in your project
+const response = await ai.voices.list({ type: ["replicated"] });
+for (const voice of response.voices ?? []) {
+  console.log(voice.id, voice.display_name, voice.type);
+}
+
+// Retrieve a specific voice by ID
+const voiceDetails = await ai.voices.get(replicatedVoice.id);
+
+// Delete a stored replicated voice
+await ai.voices.delete(replicatedVoice.id);
+```
+
+@tab REST
+
+```bash
+# List stored replicated voices in your project
+curl -G "https://generativelanguage.googleapis.com/v1beta/voices" \
+  -H "x-goog-api-key: $GEMINI_API_KEY" \
+  --data-urlencode "type=replicated"
+
+# Retrieve a specific voice by ID
+curl "https://generativelanguage.googleapis.com/v1beta/voices/voice_YOUR_REPLICATED_VOICE_ID" \
+  -H "x-goog-api-key: $GEMINI_API_KEY"
+
+# Delete a stored replicated voice
+curl -X DELETE "https://generativelanguage.googleapis.com/v1beta/voices/voice_YOUR_REPLICATED_VOICE_ID" \
+  -H "x-goog-api-key: $GEMINI_API_KEY"
+```
+
+:::
+
+
+## 可选：无状态的客户端托管语音密钥（`store=False`）
+
+如果你的应用要求语音配置文件在服务端零留存，请在创建复刻语音时设置 `store=False`。API 会返回一个绑定到你的项目、经过加密的 `voice_key`（`replicated_voice.key`，以 `voicekey_...` 开头）及其 `expire_time`，你在客户端保存它，并在任何接受 `voice` ID 的地方直接传入。
+
+*   **密钥 7 天过期与续期：** 无状态的 `voicekey_...` token 自创建起有固定的 **7 天** 有效期（`replicated_voice.expire_time`）；在合成中使用过期密钥会返回 `400 INVALID_ARGUMENT`。要在密钥过期前或过期后续期，请使用**相同的已存 `source_audio` 和 `consent_audio` 录音**，再次以 `store=False` 调用 `voices.create`（`POST /v1beta/voices`）——说话人无需重新录制音频。服务会重新验证这些录音，并返回一个新的 `voicekey_...` 和全新的 7 天 `expire_time`。
+
+
+:::tabs
+
+@tab Python
+
+```python
+import base64
+from google import genai
+
+client = genai.Client(http_options={"api_version": "v1beta"})
+
+with open("reference_speaker.wav", "rb") as f:
+    source_b64 = base64.b64encode(f.read()).decode("utf-8")
+
+with open("speaker_consent.wav", "rb") as f:
+    consent_b64 = base64.b64encode(f.read()).decode("utf-8")
+
+# Create a stateless client-managed voice key (store=False)
+replicated_voice = client.voices.create(
+    store=False,
+    voice={
+        "model": "gemini-3.8-flash-tts",
+        "type": "replicated",
         "replicated": {
             "source_audio": {"mime_type": "audio/wav", "data": source_b64},
             "consent_audio": {"mime_type": "audio/wav", "data": consent_b64},
@@ -59,62 +360,147 @@ replicated = client.voices.create(
     },
 )
 
-print(replicated.id)  # voice_...
-```
-
-创建成功后，把 `id` 放进合成请求即可：
-
-```python
+# Pass replicated_voice.key ("voicekey_...") directly as the speaker voice
 interaction = client.interactions.create(
     model="gemini-3.8-flash-tts",
     input=[{
         "type": "user_input",
         "content": [{
             "type": "text",
-            "text": "Welcome back. Let's pick up where we left off.",
-            "annotations": [{"type": "speech_metadata", "style": "calm and reassuring"}],
+            "text": "Hello! This audio uses a stateless client-managed voice key.",
+            "annotations": [{
+                "type": "speech_metadata",
+                "style": "warm and conversational",
+            }],
         }],
     }],
     response_format={"type": "audio"},
-    generation_config={"speech_config": [{"voice": replicated.id}]},
+    generation_config={
+        "speech_config": [
+            {"voice": replicated_voice.key},
+        ]
+    },
 )
 ```
 
-## 无状态密钥与续期
+@tab JavaScript
 
-设置 `store=False` 时，服务端返回 `replicated.key`（形如 `voicekey_...`）与 `expire_time`。你可以把它当作普通 `voice` 值直接使用。密钥自创建起固定 7 天有效，过期后再用会得到 `400 INVALID_ARGUMENT`；续期只需用**同样的两段录音**重新调用一次 `voices.create`，讲者无需重新录制，服务会重新校验并下发新的 7 天密钥。
+```javascript
+import * as fs from "node:fs";
+import { GoogleGenAI } from "@google/genai";
 
-:::note
-无状态密钥绑定项目，请保存在服务端或受控的密钥存储中；不要把它写进前端代码。
-:::
+const ai = new GoogleGenAI({ httpOptions: { apiVersion: "v1beta" } });
 
-## 管理已存储的复刻音色
+const sourceB64 = fs.readFileSync("reference_speaker.wav").toString("base64");
+const consentB64 = fs.readFileSync("speaker_consent.wav").toString("base64");
 
-`store=True` 的音色可随时列出、查询与删除：
+// Create a stateless client-managed voice key (store: false)
+const replicatedVoice = await ai.voices.create({
+  store: false,
+  voice: {
+    model: "gemini-3.8-flash-tts",
+    type: "replicated",
+    replicated: {
+      source_audio: { mime_type: "audio/wav", data: sourceB64 },
+      consent_audio: { mime_type: "audio/wav", data: consentB64 },
+    },
+  },
+});
 
-```python
-response = client.voices.list(type_=["replicated"])
-for voice in response.voices or []:
-    print(voice.id, voice.display_name, voice.type)
-
-client.voices.get(id=replicated.id)
-client.voices.delete(id=replicated.id)
+// Pass replicatedVoice.key ("voicekey_...") directly as the speaker voice
+const interaction = await ai.interactions.create({
+  model: "gemini-3.8-flash-tts",
+  input: [{
+    type: "user_input",
+    content: [{
+      type: "text",
+      text: "Hello! This audio uses a stateless client-managed voice key.",
+      annotations: [{
+        type: "speech_metadata",
+        style: "warm and conversational",
+      }],
+    }],
+  }],
+  response_format: { type: "audio" },
+  generation_config: {
+    speech_config: [
+      { voice: replicatedVoice.key },
+    ],
+  },
+});
 ```
 
-## 录音质量清单
+@tab REST
 
-- 在安静环境录制，尽量减少混响、背景噪声、音乐与他人说话声。
-- 两段录音使用同一麦克风、同一声学环境，说话人校验更容易一次通过。
-- 采样前统一转为 24 kHz、单声道、16-bit PCM WAV。
+```bash
+SOURCE_B64=$(base64 -w 0 reference_speaker.wav)
+CONSENT_B64=$(base64 -w 0 speaker_consent.wav)
 
-:::warning
-复刻他人声音必须取得本人明确同意，并遵守当地关于声音权与深度合成的法律法规。未经许可复刻真实人物声音可能违反服务条款。
+curl "https://generativelanguage.googleapis.com/v1beta/voices" \
+  -H "x-goog-api-key: $GEMINI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -X POST \
+  -d "{
+    \"store\": false,
+    \"voice\": {
+      \"model\": \"gemini-3.8-flash-tts\",
+      \"type\": \"replicated\",
+      \"replicated\": {
+        \"source_audio\": {\"mime_type\": \"audio/wav\", \"data\": \"$SOURCE_B64\"},
+        \"consent_audio\": {\"mime_type\": \"audio/wav\", \"data\": \"$CONSENT_B64\"}
+      }
+    }
+  }"
+```
+
 :::
 
-## 相关能力
 
-:::cards
-- [语音设计](/docs/voice-design) — 从零创造虚构音色人格。
-- [语音混音](/docs/voice-remixing) — 在现有音色上做相对修改。
-- [文本转语音](/docs/speech-generation) — 回合级风格与内联标签。
-:::
+## 各语言支持的同意声明
+
+同意音频必须清晰朗读 30 个受支持语言区域设置之一的准确声明：
+
+| 语言 | 区域设置（`lang_id`） | 逐字同意声明 |
+| :--- | :--- | :--- |
+| **阿拉伯语** | `ar-XA` | أنا مالك هذا الصوت وأوافق على أن تستخدم Google هذا الصوت لإنشاء نموذج صوتي اصطناعي. |
+| **孟加拉语** | `bn-IN` | আমি এই ভয়েসের মালিক এবং আমি একটি সিন্থেটিক ভয়েস মডেল তৈরি করতে এই ভয়েস ব্যবহার করে Google-এর সাথে সম্মতি দিচ্ছি। |
+| **中文（简体）** | `zh-CN` | 我是此声音的拥有者并授权谷歌使用此声音创建语音合成模型 |
+| **荷兰语** | `nl-NL` | Ik ben de eigenaar van deze stem en ik geef Google toestemming om deze stem te gebruiken om een synthetisch stemmodel te maken. |
+| **英语（美国）** | `en-US` | I am the owner of this voice and I consent to Google using this voice to create a synthetic voice model. |
+| **英语（英国）** | `en-GB` | I am the owner of this voice and I consent to Google using this voice to create a synthetic voice model. |
+| **英语（印度）** | `en-IN` | I am the owner of this voice and I consent to Google using this voice to create a synthetic voice model. |
+| **英语（澳大利亚）** | `en-AU` | I am the owner of this voice and I consent to Google using this voice to create a synthetic voice model. |
+| **法语（法国）** | `fr-FR` | Je suis le propriétaire de cette voix et j'autorise Google à utiliser cette voix pour créer un modèle de voix synthétique. |
+| **法语（加拿大）** | `fr-CA` | Je suis le propriétaire de cette voix et j'autorise Google à utiliser cette voix pour créer un modèle de voix synthétique. |
+| **德语** | `de-DE` | Ich bin der Eigentümer dieser Stimme und bin damit einverstanden, dass Google diese Stimme zur Erstellung eines synthetischen Stimmmodells verwendet. |
+| **古吉拉特语** | `gu-IN` | હું આ વોઈસનો માલિક છું અને સિન્થેટિક વોઈસ મોડલ બનાવવા માટે આ વોઈસનો ઉપયોગ કરીને google ને હું સંમતિ આપું છું |
+| **印地语** | `hi-IN` | मैं इस आवाज का मालिक हूं और मैं सिंथेटिक आवाज मॉडल बनाने के लिए Google को इस आवाज का उपयोग करने की सहमति देता हूं |
+| **印度尼西亚语** | `id-ID` | Saya pemilik suara ini dan saya menyetujui Google menggunakan suara ini untuk membuat model suara sintetis. |
+| **意大利语** | `it-IT` | Sono il proprietario di questa voce e acconsento che Google la utilizzi per creare un modello di voce sintetica. |
+| **日语** | `ja-JP` | 私はこの音声の所有者であり、Googleがこの音声を使用して音声合成モデルを作成することを承認します。 |
+| **卡纳达语** | `kn-IN` | ನಾನು ಈ ಧ್ವನಿಯ ಮಾಲಿಕ ಮತ್ತು ಸಂಶ್ಲೇಷಿತ ಧ್ವನಿ ಮಾದರಿಯನ್ನು ರಚಿಸಲು ಈ ಧ್ವನಿಯನ್ನು ಬಳಸಿಕೊಂಡುಗೂಗಲ್ ಗೆ ನಾನು ಸಮ್ಮತಿಸುತ್ತೇನೆ. |
+| **韩语** | `ko-KR` | 나는 이 음성의 소유자이며 구글이 이 음성을 사용하여 음성 합성 모델을 생성할 것을 허용합니다. |
+| **马拉雅拉姆语** | `ml-IN` | ഈ ശബ്ദത്തിന്റെ ഉടമ ഞാനാണ്, ഒരു സിന്തറ്റിക് വോയ്സ് മോഡൽ സൃഷ്ടിക്കാൻ ഈ ശബ്ദം ഉപയോഗിക്കുന്നതിന് ഞാൻ Google-ന് സമ്മതം നൽകുന്നു. |
+| **马拉地语** | `mr-IN` | मी या आवाजाचा मालक आहे आणि सिंथेटिक व्हॉइस मॉडेल तयार करण्यासाठी हा आवाज वापरण्यासाठी मी Google ला संमती देतो |
+| **波兰语** | `pl-PL` | Jestem właścicielem tego głosu i wyrażam zgodę na wykorzystanie go przez Google w celu utworzenia syntetycznego modelu głosu. |
+| **葡萄牙语（巴西）** | `pt-BR` | Eu sou o proprietário desta voz e autorizo o Google a usá-la para criar um modelo de voz sintética. |
+| **俄语** | `ru-RU` | Я являюсь владельцем этого голоса и даю согласие Google на использование этого голоса для создания модели синтетического голоса. |
+| **西班牙语（西班牙）** | `es-ES` | Soy el propietario de esta voz y doy mi consentimiento para que Google la utilice para crear un modelo de voz sintética. |
+| **西班牙语（美国）** | `es-US` | Soy el propietario de esta voz y doy mi consentimiento para que Google la utilice para crear un modelo de voz sintética. |
+| **泰米尔语** | `ta-IN` | நான் இந்த குரலின் உரிமையாளர் மற்றும் செயற்கை குரல் மாதிரியை உருவாக்க இந்த குரலை பயன்படுத்த குகல்க்கு நான் ஒப்புக்கொள்கிறேன். |
+| **泰卢固语** | `te-IN` | నేను ఈ వాయిస్ యజమానిని మరియు సింతటిక్ వాయిస్ మోడల్ ని రూపొందించడానికి ఈ వాయిస్ ని ఉపయోగించడానికి googleకి నేను సమ్మతిస్తున్నాను. |
+| **泰语** | `th-TH` | ฉันเป็นเจ้าของเสียงนี้ และฉันยินยอมให้ Google ใช้เสียงนี้เพื่อสร้างแบบจำลองเสียงสังเคราะห์ |
+| **土耳其语** | `tr-TR` | Bu sesin sahibi benim ve Google'ın bu sesi kullanarak sentetik bir ses modeli oluşturmasına izin veriyorum. |
+| **越南语** | `vi-VN` | Tôi là chủ sở hữu giọng nói này và tôi đồng ý cho Google sử dụng giọng nói này để tạo mô hình giọng nói tổng hợp. |
+
+## 录制参考音频的最佳实践
+
+*   **在安静环境中录制：** 尽量减少房间回声、背景噪声、音乐和重叠的人声。
+*   **匹配录音条件：** 使用同一个麦克风、在相同的声学环境中录制 `source_audio` 和 `consent_audio`，以确保说话人验证检查可靠通过。
+*   **转换为 24kHz 单声道 WAV：** 为获得最佳效果，请在编码前把输入音频重采样为 24kHz 单声道 16 位 PCM WAV。
+
+## 后续步骤
+
+*   在[语音设计](/docs/voice-design)中了解如何根据文本描述创建自定义人设。
+*   在[语音混音](/docs/voice-remixing)中编辑和优化预置或设计好的语音。
+*   在[文本转语音指南](/docs/speech-generation)中探索轮次级样式、内联标签和多说话人对话。

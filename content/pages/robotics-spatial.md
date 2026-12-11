@@ -1,116 +1,516 @@
 ---
 title: 机器人空间推理
-description: 用 Gemini Robotics ER 2 指认物体、在视频中跟踪目标、输出边界框并规划运动轨迹。
+description: 使用 Gemini Robotics ER 模型完成指向对象、视频跟踪、边界框检测、轨迹生成与多步骤任务规划。
 updated: 2026-12-11
 ---
 
-空间推理是机器人操作的地基：先知道「东西在哪」，才谈得上「怎么过去、怎么抓」。Gemini Robotics ER 2 提供四类原语——点、跟踪、边界框、轨迹——它们都以**归一化到 0–1000 的 `[y, x]` 坐标**表达，方便直接映射到相机像素或机器人工作空间。以下示例均使用 `gemini-robotics-er-2-preview`。
+Gemini Robotics ER 模型可以指向对象、在视频中跟踪它们、用边界框检测它们，并生成运动轨迹。
 
-## 指认物体
+完整的可运行代码请参见 [Robotics cookbook](https://github.com/google-gemini/robotics-samples/blob/main/Getting%20Started/gemini_robotics_er.ipynb)。
 
-关键在于把输出格式写死在提示词里，模型才会稳定返回可解析的 JSON：
+## 指向对象
+
+以下示例在图像中找到特定对象，并返回其归一化的 `[y, x]` 坐标：
+
+
+:::tabs
+
+@tab Python
 
 ```python
-PROMPT = """
-Point to no more than 10 items in the image. The label returned
-should be an identifying name for the object detected.
-The answer should follow the json format: [{"point": <point>,
-"label": <label1>}, ...]. The points are in [y, x] format
-normalized to 0-1000.
-"""
+from google import genai
 
-response = client.interactions.create(
+PROMPT = """
+          Point to no more than 10 items in the image. The label returned
+          should be an identifying name for the object detected.
+          The answer should follow the json format: [{"point": <point>,
+          "label": <label1>}, ...]. The points are in [y, x] format
+          normalized to 0-1000.
+        """
+client = genai.Client()
+
+uploaded_file = client.files.upload(file="my-image.png")
+
+image_response = client.interactions.create(
     model="gemini-robotics-er-2-preview",
     input=[
-        {"type": "image", "uri": uploaded_file.uri, "mime_type": uploaded_file.mime_type},
-        {"type": "text", "text": PROMPT},
+        {
+            "type": "image",
+            "uri": uploaded_file.uri,
+            "mime_type": uploaded_file.mime_type
+        },
+        {"type": "text", "text": PROMPT}
     ],
     generation_config={"thinking_level": "high"},
 )
-print(response.output_text)
+
+print(image_response.output_text)
 ```
 
-返回形如 `[{"point": [376, 508], "label": "small banana"}, {"point": [270, 786], "label": "green plastic bowl"}, ...]`。注意坐标是 `[y, x]` 而不是 `[x, y]`，这是最常见的接入错误来源。
+@tab JavaScript
 
-## 视频中的目标跟踪
+```javascript
+import { GoogleGenAI } from "@google/genai";
 
-把输入换成视频，并要求「每帧返回一条」，就能得到跨时间的轨迹点。视频需要先上传并等待转码完成（状态从 `PROCESSING` 变为 `ACTIVE`）：
+const PROMPT = `
+  Point to no more than 10 items in the image. The label returned
+  should be an identifying name for the object detected.
+  The answer should follow the json format: [{"point": <point>,
+  "label": <label1>}, ...]. The points are in [y, x] format
+  normalized to 0-1000.
+`;
+const client = new GoogleGenAI();
+
+const uploadedFile = await client.files.upload({ file: "my-image.png" });
+
+const imageResponse = await client.interactions.create({
+  model: "gemini-robotics-er-2-preview",
+  input: [
+    {
+      type: "image",
+      uri: uploadedFile.uri,
+      mime_type: uploadedFile.mimeType,
+    },
+    { type: "text", text: PROMPT },
+  ],
+  generation_config: { thinking_level: "high" },
+});
+
+console.log(imageResponse.output_text);
+```
+
+@tab REST
+
+```bash
+# First, ensure you have the image file locally.
+# Encode the image to base64
+IMAGE_BASE64=$(base64 -w 0 my-image.png)
+
+curl -X POST \
+  "https://generativelanguage.googleapis.com/v1beta/interactions" \
+  -H "x-goog-api-key: $GEMINI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "gemini-robotics-er-2-preview",
+    "input": {
+      "parts": [
+        {
+          "inlineData": {
+            "mimeType": "image/png",
+            "data": "'"${IMAGE_BASE64}"'"
+          }
+        },
+        {
+          "text": "Point to no more than 10 items in the image. The label returned should be an identifying name for the object detected. The answer should follow the json format: [{\"point\": [y, x], \"label\": <label1>}, ...]. The points are in [y, x] format normalized to 0-1000."
+        }
+      ]
+    },
+    "generation_config": {
+      "thinking_config": {
+        "thinking_level": "high"
+      }
+    }
+  }'
+```
+
+:::
+
+
+**输出**将是一个 JSON 数组，其中包含若干对象，每个对象都有一个 `point`（归一化的 `[y, x]` 坐标）以及标识该对象的 `label`。
+
+
+:::tabs
+
+@tab JSON
+
+```json
+[
+  {"point": [376, 508], "label": "small banana"},
+  {"point": [287, 609], "label": "larger banana"},
+  {"point": [223, 303], "label": "pink starfruit"},
+  {"point": [435, 172], "label": "paper bag"},
+  {"point": [270, 786], "label": "green plastic bowl"},
+  {"point": [488, 775], "label": "metal measuring cup"},
+  {"point": [673, 580], "label": "dark blue bowl"},
+  {"point": [471, 353], "label": "light blue bowl"},
+  {"point": [492, 497], "label": "bread"},
+  {"point": [525, 429], "label": "lime"}
+]
+```
+
+:::
+
+
+**下图**展示了这些点的显示效果示例：
+
+![机器人机械臂指向桌面上物体的示例](https://www.gstatic.com/cloud-cms/9520553bf3464dfdca8d4bf4b4da2951.png)
+
+## 在视频中跟踪对象
+
+Gemini Robotics ER 2 还可以分析视频帧，以随时间跟踪对象。受支持的视频格式列表请参见[视频输入](/docs/video-understanding#supported-formats)。
+
+
+:::tabs
+
+@tab Python
 
 ```python
+from google import genai
+
+client = genai.Client()
+
+uploaded_file = client.files.upload(file="my-video.mp4")
+
 prompt = """
-Point to the red ball in every frame where it appears. Return one
-entry per frame as [{"point": [y, x], "label": <label>}, ...],
-coordinates normalized to 0-1000.
-"""
+          Point to the red ball in every frame where it appears.
+          The answer should follow the json format: [{"point": [y, x],
+          "label": <label>}, ...]. The points are in [y, x] format
+          normalized to 0-1000. Return one entry per frame that contains
+          the object.
+        """
+
+image_response = client.interactions.create(
+  model="gemini-robotics-er-2-preview",
+  input=[
+    {
+        "type": "video",
+        "uri": uploaded_file.uri,
+        "mime_type": uploaded_file.mime_type
+    },
+    {"type": "text", "text": prompt}
+  ],
+)
+
+print(image_response.output_text)
 ```
 
-视频格式清单见[视频理解](/docs/video-understanding)。长期运行的产线建议在客户端缓存「上一帧坐标」，用相邻帧连续性做异常值过滤。
+@tab JavaScript
 
-## 边界框
+```javascript
+import { GoogleGenAI } from "@google/genai";
 
-需要比点更丰富的空间信息时，可要求返回四角坐标。约定字段为 `y`、`x`（左上）与 `y2`、`x2`（右下），同样归一化到 0–1000：
+const client = new GoogleGenAI();
+
+let uploadedFile = await client.files.upload({ file: "my-video.mp4" });
+while (uploadedFile.state === "PROCESSING") {
+  await new Promise((resolve) => setTimeout(resolve, 5000));
+  uploadedFile = await client.files.get({ name: uploadedFile.name });
+}
+if (uploadedFile.state === "FAILED") {
+  throw new Error("Video processing failed.");
+}
+
+const prompt = `
+  Point to the red ball in every frame where it appears.
+  The answer should follow the json format: [{"point": [y, x],
+  "label": <label>}, ...]. The points are in [y, x] format
+  normalized to 0-1000. Return one entry per frame that contains
+  the object.
+`;
+
+const imageResponse = await client.interactions.create({
+  model: "gemini-robotics-er-2-preview",
+  input: [
+    {
+      type: "video",
+      uri: uploadedFile.uri,
+      mime_type: uploadedFile.mimeType,
+    },
+    { type: "text", text: prompt },
+  ],
+});
+
+console.log(imageResponse.output_text);
+```
+
+:::
+
+
+## 对象检测与边界框
+
+除坐标点之外，你还可以要求模型返回 2D 边界框，为检测到的对象提供更多空间细节。
+
+
+:::tabs
+
+@tab Python
 
 ```python
+from google import genai
+
+client = genai.Client()
+
+uploaded_file = client.files.upload(file="my-image.png")
+
 prompt = """
-Detect all objects in this image and return bounding boxes.
-The answer should follow the JSON format:
-[{"label": <label>, "y": <y_min>, "x": <x_min>,
-  "y2": <y_max>, "x2": <x_max>}, ...]
-where coordinates are normalized to 0-1000.
-"""
+          Detect all objects in this image and return bounding boxes.
+          The answer should follow the JSON format:
+          [{"label": <label>, "y": <y_min>, "x": <x_min>,
+            "y2": <y_max>, "x2": <x_max>}, ...]
+          where coordinates are normalized to 0-1000.
+        """
+
+image_response = client.interactions.create(
+  model="gemini-robotics-er-2-preview",
+  input=[
+    {
+        "type": "image",
+        "uri": uploaded_file.uri,
+        "mime_type": uploaded_file.mime_type
+    },
+    {"type": "text", "text": prompt}
+  ],
+)
+
+print(image_response.output_text)
 ```
 
-边界框适合做抓取区域的粗筛或遮挡判断；如果需要精确的抓取点，再对框内区域裁剪一次、二次请求点坐标会更稳。
+@tab JavaScript
+
+```javascript
+import { GoogleGenAI } from "@google/genai";
+
+const client = new GoogleGenAI();
+
+const uploadedFile = await client.files.upload({ file: "my-image.png" });
+
+const prompt = `
+  Detect all objects in this image and return bounding boxes.
+  The answer should follow the JSON format:
+  [{"label": <label>, "y": <y_min>, "x": <x_min>,
+    "y2": <y_max>, "x2": <x_max>}, ...]
+  where coordinates are normalized to 0-1000.
+`;
+
+const imageResponse = await client.interactions.create({
+  model: "gemini-robotics-er-2-preview",
+  input: [
+    {
+      type: "image",
+      uri: uploadedFile.uri,
+      mime_type: uploadedFile.mimeType,
+    },
+    { type: "text", text: prompt },
+  ],
+});
+
+console.log(imageResponse.output_text);
+```
+
+:::
+
 
 ## 轨迹
 
-轨迹是「点序列 + 动作说明」，用于引导机械臂运动。让模型输出分步的 waypoint 列表：
+Gemini Robotics ER 2 可以生成定义一条轨迹的点序列，用于引导机器人移动。
+
+本示例请求一条把红色钢笔移到收纳盒的轨迹，其中包括对中间路点的估算。为简洁起见，代码中只保留了提示词。
+
+
+:::tabs
+
+@tab Python
 
 ```python
 prompt = """
-Generate a trajectory for the robotic arm to pick up the red pen
-and place it in the organizer. Return a list of waypoints as JSON:
-[{"step": <int>, "point": [y, x], "action": <description>}, ...]
-where coordinates are normalized to 0-1000.
-"""
+          Generate a trajectory for the robotic arm to pick up the red pen
+          and place it in the organizer. Return a list of waypoints as JSON:
+          [{"step": <int>, "point": [y, x], "action": <description>}, ...]
+          where coordinates are normalized to 0-1000.
+        """
 ```
 
-:::tip
-轨迹只是**参考路径**。真实机器人仍需自己做逆运动学、碰撞检测与关节限位检查，不要把模型输出当作可直接执行的控制指令。
+@tab JavaScript
+
+```javascript
+const prompt = `
+  Generate a trajectory for the robotic arm to pick up the red pen
+  and place it in the organizer. Return a list of waypoints as JSON:
+  [{"step": <int>, "point": [y, x], "action": <description>}, ...]
+  where coordinates are normalized to 0-1000.
+`;
+```
+
 :::
 
-## 空间推理示例
 
-除了「找东西」，模型也能回答「该动哪个东西」。下面的提示词要求它指认需要移走的物品：
+## 为笔记本电脑腾出空间
 
-```text
-Point to the object that I need to remove to make room for my laptop
-The answer should follow the JSON format: [{"point": <point>,
-"label": <label1>}, ...]. The points are in [y, x] format normalized to 0-1000.
+本示例展示 Gemini Robotics ER 如何对空间进行推理。提示词要求模型判断需要移动哪个对象，以便为另一件物品腾出空间。
+
+
+:::tabs
+
+@tab Python
+
+```python
+from google import genai
+
+client = genai.Client()
+
+uploaded_file = client.files.upload(file="path/to/image-with-objects.jpg")
+
+prompt = """
+          Point to the object that I need to remove to make room for my laptop
+          The answer should follow the JSON format: [{"point": <point>,
+          "label": <label1>}, ...]. The points are in [y, x] format normalized to 0-1000.
+        """
+
+image_response = client.interactions.create(
+  model="gemini-robotics-er-2-preview",
+  input=[
+    {
+        "type": "image",
+        "uri": uploaded_file.uri,
+        "mime_type": uploaded_file.mime_type
+    },
+    {"type": "text", "text": prompt}
+  ],
+)
+
+print(image_response.output_text)
 ```
 
-返回类似 `[{"point": [672, 301], "label": "The object that I need to remove to make room for my laptop"}]`，标签直接复述了推理结论。
+@tab JavaScript
 
-多步任务同样可以落到坐标上。让模型边规划边指认，每一步都点名相关物体：
+```javascript
+import { GoogleGenAI } from "@google/genai";
 
-```text
-Explain how to pack the lunch box and lunch bag. Point to each
-object that you refer to. Each point should be in the format:
-[{"point": [y, x], "label": }], where the coordinates are
-normalized between 0-1000.
+const client = new GoogleGenAI();
+
+const uploadedFile = await client.files.upload({
+  file: "path/to/image-with-objects.jpg",
+});
+
+const prompt = `
+  Point to the object that I need to remove to make room for my laptop
+  The answer should follow the JSON format: [{"point": <point>,
+  "label": <label1>}, ...]. The points are in [y, x] format normalized to 0-1000.
+`;
+
+const imageResponse = await client.interactions.create({
+  model: "gemini-robotics-er-2-preview",
+  input: [
+    {
+      type: "image",
+      uri: uploadedFile.uri,
+      mime_type: uploadedFile.mimeType,
+    },
+    { type: "text", text: prompt },
+  ],
+});
+
+console.log(imageResponse.output_text);
 ```
 
-典型输出是一份编号步骤说明，每步中出现的物体（苹果、香蕉、蓝色饭盒、棕色午餐袋……）都被包裹成可点击的引用，便于前端高亮或让机器人逐步执行。
-
-## 实用经验
-
-- **坐标永远是 `[y, x]`，范围 0–1000**：先做一次归一化校验再换算像素。
-- **先在提示词里给 JSON 模板**：字段名、嵌套结构、单位都写出来，解析成功率最高。
-- **小目标先放大、多次采样取共识**：把 ROI 裁剪出来单独请求可明显提升精度；高精度定位任务可重复请求几次，对坐标取平均或中位数。
-- **思考等级按任务调**：简单检测用低等级即可，需要计数或复杂关系推理时再调高。
-
-:::cards
-- [机器人智能体视觉](/docs/robotics-agentic) — 用代码执行做裁剪、测量与标注。
-- [机器人任务编排](/docs/robotics-orchestration) — 把坐标接进机器人 API。
-- [机器人视频理解](/docs/robotics-video-progress) — 关键时刻与进度分档。
 :::
+
+
+**响应**中包含一个回答用户问题的对象 2D 坐标，在本例中就是为笔记本电脑腾出空间而应当移动的对象。
+
+```json
+[
+  {"point": [672, 301], "label": "The object that I need to remove to make room for my laptop"}
+]
+```
+
+![视频中跟踪对象与边界框的示例](https://www.gstatic.com/cloud-cms/2e93adec0bc100a1db910fd7ea48e758.png)
+
+## 打包午餐
+
+模型还可以为多步骤任务提供指令，并为每个步骤指向相关对象。本示例展示模型如何规划一系列步骤来打包一个午餐袋。
+
+
+:::tabs
+
+@tab Python
+
+```python
+from google import genai
+
+client = genai.Client()
+
+uploaded_file = client.files.upload(file="path/to/image-of-lunch.jpg")
+
+prompt = """
+          Explain how to pack the lunch box and lunch bag. Point to each
+          object that you refer to. Each point should be in the format:
+          [{"point": [y, x], "label": }], where the coordinates are
+          normalized between 0-1000.
+        """
+
+image_response = client.interactions.create(
+  model="gemini-robotics-er-2-preview",
+  input=[
+    {
+        "type": "image",
+        "uri": uploaded_file.uri,
+        "mime_type": uploaded_file.mime_type
+    },
+    {"type": "text", "text": prompt}
+  ],
+)
+
+print(image_response.output_text)
+```
+
+@tab JavaScript
+
+```javascript
+import { GoogleGenAI } from "@google/genai";
+
+const client = new GoogleGenAI();
+
+const uploadedFile = await client.files.upload({
+  file: "path/to/image-of-lunch.jpg",
+});
+
+const prompt = `
+  Explain how to pack the lunch box and lunch bag. Point to each
+  object that you refer to. Each point should be in the format:
+  [{"point": [y, x], "label": }], where the coordinates are
+  normalized between 0-1000.
+`;
+
+const imageResponse = await client.interactions.create({
+  model: "gemini-robotics-er-2-preview",
+  input: [
+    {
+      type: "image",
+      uri: uploadedFile.uri,
+      mime_type: uploadedFile.mimeType,
+    },
+    { type: "text", text: prompt },
+  ],
+});
+
+console.log(imageResponse.output_text);
+```
+
+:::
+
+
+**该提示词的响应**是一组基于输入图像分步打包午餐袋的说明。
+
+**输入图像**
+
+![打包午餐任务的轨迹示例](https://www.gstatic.com/cloud-cms/ad80224a995418224640d876f08c5e1e.png)
+
+**模型输出**
+
+```none
+Based on the image, here is a plan to pack the lunch box and lunch bag:
+
+1.  **Pack the fruit into the lunch box.** Place the [apple](apple), [banana](banana), [red grapes](red grapes), and [green grapes](green grapes) into the [blue lunch box](blue lunch box).
+2.  **Add the spoon to the lunch box.** Put the [blue spoon](blue spoon) inside the lunch box as well.
+3.  **Close the lunch box.** Secure the lid on the [blue lunch box](blue lunch box).
+4.  **Place the lunch box inside the lunch bag.** Put the closed [blue lunch box](blue lunch box) into the [brown lunch bag](brown lunch bag).
+5.  **Pack the remaining items into the lunch bag.** Place the [blue snack bar](blue snack bar) and the [brown snack bar](brown snack bar) into the [brown lunch bag](brown lunch bag).
+```
+
+## 下一步
+
+*   [智能体化能力](/docs/robotics-agentic) — 代码执行、仪表读数、图像标注。
+*   [任务编排](/docs/robotics-orchestration) — 使用自定义机器人 API 完成长时序任务。
+*   [流式机器人](/docs/robotics-streaming) — 实时双向流式传输（仅 Gemini Robotics ER 2）。
+*   [视频理解](/docs/robotics-video-progress) — 关键时刻发现与进度分类（仅 Gemini Robotics ER 2）。
