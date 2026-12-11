@@ -15,7 +15,7 @@ updated: 2026-12-11
 | 字段 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | `fileSearchStore` | `string` | 是 | 文件搜索存储 ID。用于构成资源名 `fileSearchStores/{fileSearchStore}`。 |
-| `pageSize` | `integer` | 否 | 可选。返回的 [`Document`](/api-reference/file-search/documents/list-documents#Resource:Document) 最大数量（每页）。服务返回的数量可能更少。如果未指定，最多返回 10 个 [`Document`](/api-reference/file-search/documents/list-documents#Resource:Document)。每页的上限为 20 个 [`Document`](/api-reference/file-search/documents/list-documents#Resource:Document)。 |
+| `pageSize` | `integer` | 否 | 可选。返回的 [`Document`](/api-reference/file-search/documents/list-documents#Resource:Document) 最大数量（每页）。服务返回的 [`Document`](/api-reference/file-search/documents/list-documents#Resource:Document) 数量可能更少。如果未指定，最多返回 10 个 [`Document`](/api-reference/file-search/documents/list-documents#Resource:Document)。每页的上限为 20 个 [`Document`](/api-reference/file-search/documents/list-documents#Resource:Document)。 |
 | `pageToken` | `string` | 否 | 可选。分页令牌，来自上一次 `ListDocuments` 调用。将响应中返回的 `next_page_token` 作为下一次请求的参数传入，以获取下一页。分页时，传给 `ListDocuments` 的其他所有参数都必须与提供该分页令牌的那次调用一致。 |
 
 

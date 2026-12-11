@@ -154,11 +154,11 @@ def main() -> int:
                 problems.append(f"第 {i + 1} 张表结构不一致: 行数 {a[0]}→{b[0]}")
                 break
 
-    if links(src) != links(dst):
-        only_src = set(links(src)) - set(links(dst))
-        only_dst = set(links(dst)) - set(links(src))
-        if only_src or only_dst:
-            problems.append(f"链接不一致: 缺 {sorted(only_src)[:3]} 多 {sorted(only_dst)[:3]}")
+    src_links, dst_links = links(src), links(dst)
+    if src_links != dst_links:
+        only_src = [x for x in set(src_links) if src_links.count(x) > dst_links.count(x)]
+        only_dst = [x for x in set(dst_links) if dst_links.count(x) > src_links.count(x)]
+        problems.append(f"链接不一致: 缺 {sorted(only_src)[:3]} 多 {sorted(only_dst)[:3]}")
 
     opens = len(re.findall(r"(?m)^:::\w+", dst))
     closes = len(re.findall(r"(?m)^:::$", dst))
