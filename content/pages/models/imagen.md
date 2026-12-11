@@ -1,24 +1,28 @@
 ---
-title: Imagen 4 规格
-description: Imagen 4（`imagen-4.0-generate-001`）模型规格速查：输入输出类型、Token 上限与能力支持。
+title: Imagen 4
+description: 已关停的高级视觉合成模型，图像生成请迁移到 Gemini Nano Banana 3。
 updated: 2026-12-11
 ---
 
-Imagen 4（`imagen-4.0-generate-001`）是 Gemini API 模型目录中的模型。本页汇总其输入输出类型、Token 限制与能力支持，便于选型与接入核对；各项能力的详细用法请参阅对应的专题页面。
-
-## 规格
-
-| 项目 | 说明 |
-| --- | --- |
-| 模型代码 | `imagen-4.0-generate-001` |
-| 输入类型 | — |
-| 输出类型 | 图像 |
-| 上下文窗口 | 480 tokens |
-| 最大输出 | — |
-
-## 相关页面
-
-:::cards
-- [所有模型](/docs/models) — 查看全部模型与定位对比。
-- [选择模型](/docs/choosing-a-model) — 按任务、延迟与成本选型。
+:::warning
+Imagen 4 的 standard、ultra 和 fast 端点已于 2026 年 8 月 17 日[关停](/docs/deprecations)。图像生成请迁移到 [Gemini Nano Banana 3](/docs/models/gemini-nano-banana-3)。
 :::
+
+
+高性能的高级视觉合成引擎，提供精细的创作控制与照片级真实输出。Imagen 4 适用于专业品牌设计、复杂场景构图以及需要精确文本渲染和复杂光照的高保真设计任务。
+
+[在 Google AI Studio 中试用](https://aistudio.google.com?model=imagen-4.0-generate-001)
+
+## 文档
+
+访问 [Imagen](/docs/image-generation)页面，了解功能与能力的完整说明。
+
+## imagen-4.0-generate-001
+
+
+| 属性 | 说明 |
+| --- | --- |
+| 模型代码 | **Gemini API** `imagen-4.0-generate-001` `imagen-4.0-ultra-generate-001` `imagen-4.0-fast-generate-001` |
+| 支持的数据类型 | **输入** 文本 **输出** 图像 |
+| Token 限制[[*]](/docs/tokens) | **输入 token 上限** 480 token（文本） **输出图像** 1 至 4 张（Ultra/Standard/Fast） |
+| 最新更新 | 2025 年 6 月 |

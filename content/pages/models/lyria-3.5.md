@@ -1,44 +1,36 @@
 ---
-title: Lyria 3.5 规格
-description: Lyria 3.5（`lyria-3.5`）模型规格速查：输入输出类型、Token 上限与能力支持。
+title: Lyria 3.5
+description: 旗舰音乐生成模型，可生成具有复杂结构连贯性的完整歌曲，输出 44.1 kHz 立体声音频。
 updated: 2026-12-11
 ---
 
-Lyria 3.5（`lyria-3.5`）是 Gemini API 模型目录中的模型。本页汇总其输入输出类型、Token 限制与能力支持，便于选型与接入核对；各项能力的详细用法请参阅对应的专题页面。
+Lyria 3.5 是 Google 的旗舰音乐生成模型。它针对生成具有复杂结构连贯性的完整歌曲进行了优化，包括多个主歌、副歌和桥段。它可根据文本提示或图像输入生成高质量的 44.1 kHz 立体声音频。
 
-## 规格
+[在 Google AI Studio 中试用](https://aistudio.google.com/prompts/new_chat?model=lyria-3.5)
 
-| 项目 | 说明 |
+## 文档
+
+访问[音乐生成](/docs/music-generation)指南，了解功能与能力的完整说明。
+
+## lyria-3.5
+
+
+| 属性 | 说明 |
 | --- | --- |
 | 模型代码 | `lyria-3.5` |
-| 输入类型 | 文本、图像 |
-| 输出类型 | 音频 (MP3)、文本 (歌词) |
-| 上下文窗口 | 131,072 tokens |
-| 最大输出 | — |
+| 支持的数据类型 | **输入** 文本和图像 **输出** 音频（MP3）、文本（歌词） |
+| Token 限制[[*]](/docs/tokens) | **输入 token 上限** 131,072 |
+| 能力 | [**音频生成**](/docs/speech-generation) 支持 [**代码执行**](/docs/code-execution) 不支持 [**上下文缓存**](/docs/caching) 不支持 [**文件搜索**](/docs/file-search) 不支持 [**函数调用**](/docs/function-calling) 不支持 [**Google 地图接地**](/docs/maps-grounding) 不支持 [**Google 搜索接地**](/docs/google-search) 不支持 [**图像生成**](/docs/image-generation) 不支持 [**Live API**](/docs/live-api) 不支持 [**结构化输出**](/docs/structured-output) 不支持 [**思考**](/docs/thinking) 不支持 [**URL 上下文**](/docs/url-context) 不支持 |
+| 消费选项 | [**Batch API**](/docs/batch-api) 不支持 [**Flex 推理**](/docs/flex-inference) 不支持 [**Priority 推理**](/docs/priority-inference) 不支持 |
+| 版本 | 详细信息请阅读[模型版本模式](/docs/models#model-versions)。* 稳定版：`lyria-3.5` |
+| 最新更新 | 2026 年 9 月 |
+| 价格 | 见下方[价格](/docs/models/lyria-3.5#pricing)。 |
 
-## 能力支持
 
-| 能力 | 支持情况 | 备注 |
+## 价格
+
+
+| 功能 | 免费层级 | 付费层级（每次请求，美元） |
 | --- | --- | --- |
-| [音频生成](/docs/speech-generation) | 支持 | — |
-| [代码执行](/docs/code-execution) | 不支持 | — |
-| [上下文缓存](/docs/caching) | 不支持 | — |
-| [文件搜索](/docs/file-search) | 不支持 | — |
-| [函数调用](/docs/function-calling) | 不支持 | — |
-| [Google 地图接地](/docs/maps-grounding) | 不支持 | — |
-| [Google 搜索接地](/docs/google-search) | 不支持 | — |
-| [图像生成](/docs/image-generation) | 不支持 | — |
-| [Live API](/docs/live-api) | 不支持 | — |
-| [结构化输出](/docs/structured-output) | 不支持 | — |
-| [思考](/docs/thinking) | 不支持 | — |
-| [URL 上下文](/docs/url-context) | 不支持 | — |
-| [Batch API](/docs/batch-api) | 不支持 | — |
-| [Flex 推理](/docs/flex-inference) | 不支持 | — |
-| [优先推理](/docs/priority-inference) | 不支持 | — |
-
-## 相关页面
-
-:::cards
-- [所有模型](/docs/models) — 查看全部模型与定位对比。
-- [选择模型](/docs/choosing-a-model) — 按任务、延迟与成本选型。
-:::
+| Lyria 3.5（完整歌曲） | 不可用 | 每首 $0.08 |
+| 用于改进我们的产品 | [是](/docs/terms) | [否](/docs/terms) |

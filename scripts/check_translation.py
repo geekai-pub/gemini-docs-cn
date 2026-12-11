@@ -165,7 +165,7 @@ def main() -> int:
     if opens != closes:
         problems.append(f"容器未配平: {opens} 开 / {closes} 闭")
 
-    if re.search(r"(?m)^\s*:::\s+\w", dst):
+    if re.search(r"(?m)^[^\S\r\n]*:::[^\S\r\n]+\w", dst):
         problems.append("容器语法含空格（应为 :::note 形式）")
 
     extras = english_paragraphs(dst)

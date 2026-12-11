@@ -9,7 +9,7 @@ updated: 2026-12-11
 :::
 
 
-​Gemini 3.7 Flash 是 Gemini 3 系列原生多模态推理模型中的上一代模型，现已被 [Gemini 3.8 Flash](/docs/latest-model)取代。
+Gemini 3.7 Flash 是 Gemini 3 系列原生多模态推理模型中的上一代模型，现已被 [Gemini 3.8 Flash](/docs/latest-model)取代。
 
 ## 文档
 

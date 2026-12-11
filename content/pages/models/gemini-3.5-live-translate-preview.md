@@ -9,7 +9,7 @@ updated: 2026-12-11
 :::
 
 
-​Gemini 3.5 Live Translate 是我们的低延迟音频到音频模型，针对口语对话的实时翻译进行了优化。它可以实现无缝的双向翻译，具备高准确度和自然的语音输出。
+Gemini 3.5 Live Translate 是我们的低延迟音频到音频模型，针对口语对话的实时翻译进行了优化。它可以实现无缝的双向翻译，具备高准确度和自然的语音输出。
 
 [在 Google AI Studio 中试用](https://aistudio.google.com/live?model=gemini-3.5-live-translate-preview)
 

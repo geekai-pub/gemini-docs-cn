@@ -9,7 +9,7 @@ updated: 2026-12-11
 :::
 
 
-​我们最具成本效益的多模态模型，为高频、轻量任务提供最快的性能。Gemini 2.5 Flash-Lite 最适合大批量分类、简单的数据提取，以及预算和速度为首要约束的极低延迟应用。
+我们最具成本效益的多模态模型，为高频、轻量任务提供最快的性能。Gemini 2.5 Flash-Lite 最适合大批量分类、简单的数据提取，以及预算和速度为首要约束的极低延迟应用。
 
 [在 Google AI Studio 中试用](https://aistudio.google.com?model=gemini-2.5-flash-lite)
 

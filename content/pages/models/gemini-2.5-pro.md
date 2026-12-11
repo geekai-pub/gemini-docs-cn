@@ -11,7 +11,7 @@ Gemini 2.5 Pro（`gemini-2.5-pro`）已[弃用](/docs/deprecations#gemini-2.5-pr
 :::
 
 
-​Gemini 2.5 Pro 是一款已弃用的早期思考模型，能够对代码、数学和 STEM 领域的复杂问题进行推理。它还能利用长上下文分析大型数据集、代码库和文档。
+Gemini 2.5 Pro 是一款已弃用的早期思考模型，能够对代码、数学和 STEM 领域的复杂问题进行推理。它还能利用长上下文分析大型数据集、代码库和文档。
 
 ## gemini-2.5-pro
 

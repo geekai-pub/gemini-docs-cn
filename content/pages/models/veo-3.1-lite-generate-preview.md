@@ -1,24 +1,26 @@
 ---
-title: Veo 3.1 Lite preview 规格
-description: Veo 3.1 Lite preview（`veo-3.1-lite-generate-preview`）模型规格速查：输入输出类型、Token 上限与能力支持。
+title: Veo 3.1 Lite preview
+description: 已于 2026 年 10 月 22 日关停的高效率视频生成模型，建议迁移到 Gemini Omni Flash。
 updated: 2026-12-11
 ---
 
-Veo 3.1 Lite preview（`veo-3.1-lite-generate-preview`）是 Gemini API 模型目录中的模型。本页汇总其输入输出类型、Token 限制与能力支持，便于选型与接入核对；各项能力的详细用法请参阅对应的专题页面。
-
-## 规格
-
-| 项目 | 说明 |
-| --- | --- |
-| 模型代码 | `veo-3.1-lite-generate-preview` |
-| 输入类型 | — |
-| 输出类型 | 视频 with audio |
-| 上下文窗口 | — |
-| 最大输出 | — |
-
-## 相关页面
-
-:::cards
-- [所有模型](/docs/models) — 查看全部模型与定位对比。
-- [选择模型](/docs/choosing-a-model) — 按任务、延迟与成本选型。
+:::warning
+`veo-3.1-lite-generate-preview` 已于 **2026 年 10 月 22 日**[关停](/docs/deprecations)；为避免服务中断，请迁移到 [Gemini Omni Flash](/docs/models/gemini-omni-flash)（`gemini-omni-1.2-flash`）或通过 [Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate)提供的 GA 模型。
 :::
+
+
+Veo 3.1 Lite Preview 是一款高效率、面向开发者的视频模型，提供高保真视频生成、编辑和电影级控制。它借助最先进的 Veo 3.1 模型，通过为创作者和企业提供可扩展、可编程的接口，让专业级视频 AI 惠及更广泛的人群。
+
+## 文档
+
+访问[视频生成](/docs/video)页面，了解功能与能力的完整说明。请注意，Veo 3.1 Lite Preview 不支持[4K 输出](/docs/veo#resolution)或[延长](/docs/veo#extending-veo-videos)。
+
+## veo-3.1-lite-generate-preview
+
+
+| 属性 | 说明 |
+| --- | --- |
+| 模型代码 | **Gemini API** `veo-3.1-lite-generate-preview` |
+| 支持的数据类型 | **输入** 文本、图像 **输出** 带音频的视频 |
+| 限制 | **文本输入** 1,024 token **输出视频** 1 个 |
+| 最新更新 | 2026 年 3 月 |

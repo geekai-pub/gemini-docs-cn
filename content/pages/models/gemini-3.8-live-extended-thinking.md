@@ -9,7 +9,7 @@ updated: 2026-12-11
 :::
 
 
-​Gemini 3.8 Live Extended Thinking（`gemini-3.8-live-extended-thinking`）是我们的高推理音频到音频 Live API 模型，用于在实时语音交互中解决复杂的多步问题。它可处理可配置的后台推理（`low`、`medium`、`high`）、思考摘要和异步工具调用，同时以流式方式输出连续的音频响应。
+Gemini 3.8 Live Extended Thinking（`gemini-3.8-live-extended-thinking`）是我们的高推理音频到音频 Live API 模型，用于在实时语音交互中解决复杂的多步问题。它可处理可配置的后台推理（`low`、`medium`、`high`）、思考摘要和异步工具调用，同时以流式方式输出连续的音频响应。
 
 如需无后台推理延迟的低延迟对话式语音体验，请参见 [Gemini 3.8 Live](/docs/models/gemini-3.8-live)。
 

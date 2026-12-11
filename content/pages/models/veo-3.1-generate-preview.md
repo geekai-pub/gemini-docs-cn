@@ -1,24 +1,26 @@
 ---
-title: Veo 3.1 规格
-description: Veo 3.1（`veo-3.1-generate-preview`）模型规格速查：输入输出类型、Token 上限与能力支持。
+title: Veo 3.1
+description: 已于 2026 年 10 月 22 日关停的电影级视频生成模型，建议迁移到 Gemini Omni Flash。
 updated: 2026-12-11
 ---
 
-Veo 3.1（`veo-3.1-generate-preview`）是 Gemini API 模型目录中的模型。本页汇总其输入输出类型、Token 限制与能力支持，便于选型与接入核对；各项能力的详细用法请参阅对应的专题页面。
-
-## 规格
-
-| 项目 | 说明 |
-| --- | --- |
-| 模型代码 | `veo-3.1-generate-preview` |
-| 输入类型 | — |
-| 输出类型 | 视频 with audio |
-| 上下文窗口 | — |
-| 最大输出 | — |
-
-## 相关页面
-
-:::cards
-- [所有模型](/docs/models) — 查看全部模型与定位对比。
-- [选择模型](/docs/choosing-a-model) — 按任务、延迟与成本选型。
+:::warning
+`veo-3.1-generate-preview` 和 `veo-3.1-fast-generate-preview` 已于 **2026 年 10 月 22 日**[关停](/docs/deprecations)；为避免服务中断，请迁移到 [Gemini Omni Flash](/docs/models/gemini-omni-flash)（`gemini-omni-1.2-flash`）或通过 [Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate)提供的 GA 模型。
 :::
+
+
+最先进的电影级引擎，专为高端创意叙事和实验性视频制作而设计。Veo 3.1 最适合专业级 4K 输出、原生同步音频生成以及需要最高级别时间连贯性和艺术控制的复杂镜头运动。
+
+## 文档
+
+访问[视频生成](/docs/video)页面，了解功能与能力的完整说明。
+
+## veo-3.1-generate-preview
+
+
+| 属性 | 说明 |
+| --- | --- |
+| 模型代码 | **Gemini API** `veo-3.1-generate-preview` `veo-3.1-fast-generate-preview` |
+| 支持的数据类型 | **输入** 文本、图像 **输出** 带音频的视频 |
+| 限制 | **文本输入** 1,024 token **输出视频** 1 个 |
+| 最新更新 | 2026 年 1 月 |

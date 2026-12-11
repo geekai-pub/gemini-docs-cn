@@ -9,7 +9,7 @@ Gemini 3.6 Flash（`gemini-3.6-flash`）是一款上一代 Flash 模型，仍可
 :::
 
 
-​Gemini 3.6 Flash 以更高的速度和更低的成本，为真实世界的任务提供持续的前沿级智能。它面向智能体时代而设计，擅长代码生成、智能体执行和空间推理。该模型对于涉及复杂编码循环与迭代的快速智能体循环尤为有效。
+Gemini 3.6 Flash 以更高的速度和更低的成本，为真实世界的任务提供持续的前沿级智能。它面向智能体时代而设计，擅长代码生成、智能体执行和空间推理。该模型对于涉及复杂编码循环与迭代的快速智能体循环尤为有效。
 
 [在 Google AI Studio 中试用](https://aistudio.google.com/prompts/new_chat?model=gemini-3.6-flash)
 

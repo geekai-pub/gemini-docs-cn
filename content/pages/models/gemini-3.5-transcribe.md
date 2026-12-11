@@ -9,7 +9,7 @@ updated: 2026-12-11
 :::
 
 
-​Gemini 3.5 Transcribe 是一款基于 Gemini 音频理解能力的语音转文本模型。它提供低延迟、准确的转录，支持基于话语的语言检测、说话人分离、词级时间戳、智能转录（包括语音编辑）以及自定义词表语音偏置。
+Gemini 3.5 Transcribe 是一款基于 Gemini 音频理解能力的语音转文本模型。它提供低延迟、准确的转录，支持基于话语的语言检测、说话人分离、词级时间戳、智能转录（包括语音编辑）以及自定义词表语音偏置。
 
 [在 Google AI Studio 中试用](https://aistudio.google.com/prompts/new_chat?model=gemini-3.5-transcribe)
 

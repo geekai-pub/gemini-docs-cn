@@ -9,7 +9,7 @@ updated: 2026-12-11
 :::
 
 
-​Gemini 3.1 Flash TTS Preview 模型提供强大、低延迟的语音生成，具备自然的输出、可引导的提示词，以及用于精确控制旁白的富有表现力的音频标签。
+Gemini 3.1 Flash TTS Preview 模型提供强大、低延迟的语音生成，具备自然的输出、可引导的提示词，以及用于精确控制旁白的富有表现力的音频标签。
 
 [在 Google AI Studio 中试用](https://aistudio.google.com?model=gemini-3.1-flash-tts-preview)
 

@@ -11,7 +11,7 @@ Gemini 2.5 Flash（`gemini-2.5-flash`）已[弃用](/docs/deprecations#gemini-2.
 :::
 
 
-​Gemini 2.5 Flash 是一款已弃用的早期 Flash 模型，曾为大规模处理、低延迟高吞吐任务（含思考）以及智能体用例提供均衡的性价比。
+Gemini 2.5 Flash 是一款已弃用的早期 Flash 模型，曾为大规模处理、低延迟高吞吐任务（含思考）以及智能体用例提供均衡的性价比。
 
 ## gemini-2.5-flash
 
