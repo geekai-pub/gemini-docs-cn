@@ -53,6 +53,29 @@ if "--base" in sys.argv:
         BUILD_BASE = sys.argv[_idx + 1]
 BUILD_BASE = BUILD_BASE.rstrip("/")
 
+VALID_ROUTES: set[str] = set()
+
+
+def local_route_ok(href: str) -> bool:
+    """本地路由是否在镜像范围内；未镜像的页面链接回退到上游原文。"""
+    path = href.split("#", 1)[0].split("?", 1)[0]
+    if not path.startswith("/"):
+        return True
+    if path in ("", "/"):
+        return True
+    if path.startswith("/assets/") or path in ("/llms.txt", "/search.json", "/404.html"):
+        return True
+    return path.rstrip("/") in VALID_ROUTES
+
+
+def resolve_local(href: str) -> tuple[str, bool]:
+    if href.startswith(("http://", "https://")):
+        return href, True
+    if href.startswith("/") and not local_route_ok(href):
+        return SOURCE_ORIGIN + href, True
+    return href, False
+
+
 
 def base_url(path: str) -> str:
     if path.startswith(("http://", "https://", "#", "mailto:")):
@@ -155,7 +178,7 @@ class InlineRenderer:
 
     def _link(self, label: str, href: str) -> str:
         href = href.replace("&amp;", "&")
-        external = href.startswith(("http://", "https://"))
+        href, external = resolve_local(href)
         attrs = ' target="_blank" rel="noopener"' if external else ""
         cls = ' class="external"' if external else ""
         return f'<a href="{esc_attr(base_url(href) if not external else href)}"{cls}{attrs}>{label}</a>'
@@ -304,8 +327,10 @@ class MarkdownRenderer:
         for line in inner:
             m = re.match(r"^\s*[-*]\s+\[([^\]]+)\]\(([^)\s]+)\)\s*(?:[—–:：]\s*)?(.*)$", line)
             if m:
+                href, external = resolve_local(m.group(2))
+                attrs = ' target="_blank" rel="noopener"' if external else ""
                 cards.append(
-                    f'<a class="card-link" href="{esc_attr(base_url(m.group(2)))}">'
+                    f'<a class="card-link" href="{esc_attr(base_url(href) if not external else href)}"{attrs}>'
                     f'<span class="card-link-title">{self.inline(m.group(1))}</span>'
                     f'<span class="card-link-desc">{self.inline(m.group(3))}</span>'
                     f'<span class="card-link-arrow" aria-hidden="true">{ICONS["arrow"]}</span></a>'
@@ -915,6 +940,9 @@ def build() -> None:
     built = 0
     docs_items = nav_pages + hidden_docs
     nav_idx = {item["slug"]: i for i, item in enumerate(nav_pages)}
+
+    global VALID_ROUTES
+    VALID_ROUTES = {item["path"].rstrip("/") for item in docs_items + api_pages}
 
     for item in docs_items:
         slug = item["slug"]

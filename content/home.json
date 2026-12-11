@@ -116,7 +116,7 @@
       "title": "实时语音",
       "desc": "通过 Live API 建立低延迟的双向语音与视频会话，适合语音助手、实时翻译与交互式体验。",
       "bullets": ["WebSocket 双向流式传输", "实时转录与实时翻译", "会话恢复与上下文压缩"],
-      "href": "/docs/live",
+      "href": "/docs/live-api",
       "art": "voice"
     },
     {
