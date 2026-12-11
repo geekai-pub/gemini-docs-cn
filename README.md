@@ -46,7 +46,7 @@ content/
   home.json           Docs 首页结构化数据（hero、快捷代码、模型卡片、能力 Tab）
   api-reference.md    API 参考首页（/api-reference）
   pages/<slug>.md     Docs 各页中文内容（支持子目录，如 pages/live-api/*.md）
-  api-pages/<slug>.md API 参考各页中文内容（字段速查）
+  api-pages/<slug>.md API 参考各页中文内容（字段/方法逐句完整翻译）
 assets/
   style.css  app.js  favicon.svg
 build.py              静态站点构建器
