@@ -332,6 +332,16 @@ def api_title(path: str, upstream_title: str) -> str:
     return normalize(upstream_title) or seg
 
 
+def api_group_match(path: str, prefixes: list[str]) -> bool:
+    for pre in prefixes:
+        if pre == "/api-reference":
+            if path == pre:
+                return True
+        elif path == pre or path.startswith(pre + "/"):
+            return True
+    return False
+
+
 def main() -> int:
     entries = parse_llms()
     docs_paths = {p for p in entries if p == "/docs" or p.startswith("/docs/")}
@@ -396,7 +406,7 @@ def main() -> int:
     for sid, title, prefixes in API_GROUPS:
         items = []
         for p in sorted(api_paths):
-            if any(p == pre or p.startswith(pre + "/") for pre in prefixes):
+            if api_group_match(p, prefixes):
                 if any(p == it["path"] for it in api_items):
                     continue
                 meta = entries.get(p, {})
