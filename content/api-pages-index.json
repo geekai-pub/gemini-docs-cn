@@ -1,0 +1,704 @@
+{
+ "pages": [
+  {
+   "slug": "home",
+   "title": "API 参考",
+   "path": "/api-reference",
+   "source": "/api-reference.md",
+   "upstream_title": "Overview"
+  },
+  {
+   "slug": "agents",
+   "title": "智能体概览",
+   "path": "/api-reference/agents",
+   "source": "/api-reference/agents.md",
+   "upstream_title": "Agents — Overview"
+  },
+  {
+   "slug": "agents/create-agent",
+   "title": "创建智能体",
+   "path": "/api-reference/agents/create-agent",
+   "source": "/api-reference/agents/create-agent.md",
+   "upstream_title": "Agents — create"
+  },
+  {
+   "slug": "agents/delete-agent",
+   "title": "删除智能体",
+   "path": "/api-reference/agents/delete-agent",
+   "source": "/api-reference/agents/delete-agent.md",
+   "upstream_title": "Agents — delete"
+  },
+  {
+   "slug": "agents/get-agent",
+   "title": "获取智能体",
+   "path": "/api-reference/agents/get-agent",
+   "source": "/api-reference/agents/get-agent.md",
+   "upstream_title": "Agents — get"
+  },
+  {
+   "slug": "agents/list-agents",
+   "title": "列出智能体",
+   "path": "/api-reference/agents/list-agents",
+   "source": "/api-reference/agents/list-agents.md",
+   "upstream_title": "Agents — list"
+  },
+  {
+   "slug": "all-methods",
+   "title": "全部方法",
+   "path": "/api-reference/all-methods",
+   "source": "/api-reference/all-methods.md",
+   "upstream_title": "All methods"
+  },
+  {
+   "slug": "api-versions",
+   "title": "API 版本",
+   "path": "/api-reference/api-versions",
+   "source": "/api-reference/api-versions.md",
+   "upstream_title": "API versions"
+  },
+  {
+   "slug": "batch-api",
+   "title": "Batch API 概览",
+   "path": "/api-reference/batch-api",
+   "source": "/api-reference/batch-api.md",
+   "upstream_title": "Batch API — Overview"
+  },
+  {
+   "slug": "batch-api/async-batch-embed-content",
+   "title": "异步批量生成嵌入",
+   "path": "/api-reference/batch-api/async-batch-embed-content",
+   "source": "/api-reference/batch-api/async-batch-embed-content.md",
+   "upstream_title": "Batch API — asyncBatchEmbedContent"
+  },
+  {
+   "slug": "batch-api/batch-generate-content",
+   "title": "批量生成内容",
+   "path": "/api-reference/batch-api/batch-generate-content",
+   "source": "/api-reference/batch-api/batch-generate-content.md",
+   "upstream_title": "Batch API — batchGenerateContent"
+  },
+  {
+   "slug": "batch-api/cancel-batch",
+   "title": "取消批处理任务",
+   "path": "/api-reference/batch-api/cancel-batch",
+   "source": "/api-reference/batch-api/cancel-batch.md",
+   "upstream_title": "Batch API — cancel"
+  },
+  {
+   "slug": "batch-api/delete-batch",
+   "title": "删除批处理任务",
+   "path": "/api-reference/batch-api/delete-batch",
+   "source": "/api-reference/batch-api/delete-batch.md",
+   "upstream_title": "Batch API — delete"
+  },
+  {
+   "slug": "batch-api/get-batch",
+   "title": "获取批处理任务",
+   "path": "/api-reference/batch-api/get-batch",
+   "source": "/api-reference/batch-api/get-batch.md",
+   "upstream_title": "Batch API — get"
+  },
+  {
+   "slug": "batch-api/list-batches",
+   "title": "列出批处理任务",
+   "path": "/api-reference/batch-api/list-batches",
+   "source": "/api-reference/batch-api/list-batches.md",
+   "upstream_title": "Batch API — list"
+  },
+  {
+   "slug": "batch-api/update-embed-content-batch",
+   "title": "更新嵌入批处理",
+   "path": "/api-reference/batch-api/update-embed-content-batch",
+   "source": "/api-reference/batch-api/update-embed-content-batch.md",
+   "upstream_title": "Batch API — updateEmbedContentBatch"
+  },
+  {
+   "slug": "batch-api/update-generate-content-batch",
+   "title": "更新内容批处理",
+   "path": "/api-reference/batch-api/update-generate-content-batch",
+   "source": "/api-reference/batch-api/update-generate-content-batch.md",
+   "upstream_title": "Batch API — update"
+  },
+  {
+   "slug": "caching",
+   "title": "上下文缓存概览",
+   "path": "/api-reference/caching",
+   "source": "/api-reference/caching.md",
+   "upstream_title": "Caching — Overview"
+  },
+  {
+   "slug": "caching/create-cached-content",
+   "title": "创建缓存内容",
+   "path": "/api-reference/caching/create-cached-content",
+   "source": "/api-reference/caching/create-cached-content.md",
+   "upstream_title": "Caching — create"
+  },
+  {
+   "slug": "caching/delete-cached-content",
+   "title": "删除缓存内容",
+   "path": "/api-reference/caching/delete-cached-content",
+   "source": "/api-reference/caching/delete-cached-content.md",
+   "upstream_title": "Caching — delete"
+  },
+  {
+   "slug": "caching/get-cached-content",
+   "title": "获取缓存内容",
+   "path": "/api-reference/caching/get-cached-content",
+   "source": "/api-reference/caching/get-cached-content.md",
+   "upstream_title": "Caching — get"
+  },
+  {
+   "slug": "caching/list-cached-contents",
+   "title": "列出缓存内容",
+   "path": "/api-reference/caching/list-cached-contents",
+   "source": "/api-reference/caching/list-cached-contents.md",
+   "upstream_title": "Caching — list"
+  },
+  {
+   "slug": "caching/update-cached-content",
+   "title": "更新缓存内容",
+   "path": "/api-reference/caching/update-cached-content",
+   "source": "/api-reference/caching/update-cached-content.md",
+   "upstream_title": "Caching — update"
+  },
+  {
+   "slug": "credentials",
+   "title": "凭证概览",
+   "path": "/api-reference/credentials",
+   "source": "/api-reference/credentials.md",
+   "upstream_title": "Credentials — Overview"
+  },
+  {
+   "slug": "credentials/create-credential",
+   "title": "创建凭证",
+   "path": "/api-reference/credentials/create-credential",
+   "source": "/api-reference/credentials/create-credential.md",
+   "upstream_title": "Credentials — create"
+  },
+  {
+   "slug": "credentials/delete-credential",
+   "title": "删除凭证",
+   "path": "/api-reference/credentials/delete-credential",
+   "source": "/api-reference/credentials/delete-credential.md",
+   "upstream_title": "Credentials — delete"
+  },
+  {
+   "slug": "credentials/get-credential",
+   "title": "获取凭证",
+   "path": "/api-reference/credentials/get-credential",
+   "source": "/api-reference/credentials/get-credential.md",
+   "upstream_title": "Credentials — get"
+  },
+  {
+   "slug": "credentials/list-credentials",
+   "title": "列出凭证",
+   "path": "/api-reference/credentials/list-credentials",
+   "source": "/api-reference/credentials/list-credentials.md",
+   "upstream_title": "Credentials — list"
+  },
+  {
+   "slug": "credentials/update-credential",
+   "title": "更新凭证",
+   "path": "/api-reference/credentials/update-credential",
+   "source": "/api-reference/credentials/update-credential.md",
+   "upstream_title": "Credentials — update"
+  },
+  {
+   "slug": "decisions",
+   "title": "决策概览",
+   "path": "/api-reference/decisions",
+   "source": "/api-reference/decisions.md",
+   "upstream_title": "Gemini Decisions API — Overview"
+  },
+  {
+   "slug": "decisions/create-decision",
+   "title": "创建决策",
+   "path": "/api-reference/decisions/create-decision",
+   "source": "/api-reference/decisions/create-decision.md",
+   "upstream_title": "Gemini Decisions API — create"
+  },
+  {
+   "slug": "embeddings",
+   "title": "嵌入概览",
+   "path": "/api-reference/embeddings",
+   "source": "/api-reference/embeddings.md",
+   "upstream_title": "Embeddings — Overview"
+  },
+  {
+   "slug": "embeddings/async-batch-embed-content",
+   "title": "异步批量生成嵌入",
+   "path": "/api-reference/embeddings/async-batch-embed-content",
+   "source": "/api-reference/embeddings/async-batch-embed-content.md",
+   "upstream_title": "Embeddings — asyncBatchEmbedContent"
+  },
+  {
+   "slug": "embeddings/batch-embed-contents",
+   "title": "批量生成嵌入",
+   "path": "/api-reference/embeddings/batch-embed-contents",
+   "source": "/api-reference/embeddings/batch-embed-contents.md",
+   "upstream_title": "Embeddings — batchEmbedContents"
+  },
+  {
+   "slug": "embeddings/embed-content",
+   "title": "生成嵌入",
+   "path": "/api-reference/embeddings/embed-content",
+   "source": "/api-reference/embeddings/embed-content.md",
+   "upstream_title": "Embeddings — embedContent"
+  },
+  {
+   "slug": "environments",
+   "title": "环境概览",
+   "path": "/api-reference/environments",
+   "source": "/api-reference/environments.md",
+   "upstream_title": "Environments — Overview"
+  },
+  {
+   "slug": "environments/create-environment",
+   "title": "创建环境",
+   "path": "/api-reference/environments/create-environment",
+   "source": "/api-reference/environments/create-environment.md",
+   "upstream_title": "Environments — create"
+  },
+  {
+   "slug": "environments/delete-environment",
+   "title": "删除环境",
+   "path": "/api-reference/environments/delete-environment",
+   "source": "/api-reference/environments/delete-environment.md",
+   "upstream_title": "Environments — delete"
+  },
+  {
+   "slug": "environments/get-environment",
+   "title": "获取环境",
+   "path": "/api-reference/environments/get-environment",
+   "source": "/api-reference/environments/get-environment.md",
+   "upstream_title": "Environments — get"
+  },
+  {
+   "slug": "environments/get-environment-files",
+   "title": "获取环境文件列表",
+   "path": "/api-reference/environments/get-environment-files",
+   "source": "/api-reference/environments/get-environment-files.md",
+   "upstream_title": "Environments — getEnvironmentFiles"
+  },
+  {
+   "slug": "environments/list-environments",
+   "title": "列出环境",
+   "path": "/api-reference/environments/list-environments",
+   "source": "/api-reference/environments/list-environments.md",
+   "upstream_title": "Environments — list"
+  },
+  {
+   "slug": "environments/start-environment-file-upload",
+   "title": "开始上传环境文件",
+   "path": "/api-reference/environments/start-environment-file-upload",
+   "source": "/api-reference/environments/start-environment-file-upload.md",
+   "upstream_title": "Environments — startEnvironmentFileUpload"
+  },
+  {
+   "slug": "file-search/documents",
+   "title": "文件搜索文档概览",
+   "path": "/api-reference/file-search/documents",
+   "source": "/api-reference/file-search/documents.md",
+   "upstream_title": "File Search documents — Overview"
+  },
+  {
+   "slug": "file-search/documents/delete-document",
+   "title": "删除文档",
+   "path": "/api-reference/file-search/documents/delete-document",
+   "source": "/api-reference/file-search/documents/delete-document.md",
+   "upstream_title": "File Search documents — delete"
+  },
+  {
+   "slug": "file-search/documents/get-document",
+   "title": "获取文档",
+   "path": "/api-reference/file-search/documents/get-document",
+   "source": "/api-reference/file-search/documents/get-document.md",
+   "upstream_title": "File Search documents — get"
+  },
+  {
+   "slug": "file-search/documents/list-documents",
+   "title": "列出文档",
+   "path": "/api-reference/file-search/documents/list-documents",
+   "source": "/api-reference/file-search/documents/list-documents.md",
+   "upstream_title": "File Search documents — list"
+  },
+  {
+   "slug": "file-search/file-search-stores",
+   "title": "文件搜索存储概览",
+   "path": "/api-reference/file-search/file-search-stores",
+   "source": "/api-reference/file-search/file-search-stores.md",
+   "upstream_title": "File Search stores — Overview"
+  },
+  {
+   "slug": "file-search/file-search-stores/create-file-search-store",
+   "title": "创建文件搜索存储",
+   "path": "/api-reference/file-search/file-search-stores/create-file-search-store",
+   "source": "/api-reference/file-search/file-search-stores/create-file-search-store.md",
+   "upstream_title": "File Search stores — create"
+  },
+  {
+   "slug": "file-search/file-search-stores/delete-file-search-store",
+   "title": "删除文件搜索存储",
+   "path": "/api-reference/file-search/file-search-stores/delete-file-search-store",
+   "source": "/api-reference/file-search/file-search-stores/delete-file-search-store.md",
+   "upstream_title": "File Search stores — delete"
+  },
+  {
+   "slug": "file-search/file-search-stores/get-file-search-store",
+   "title": "获取文件搜索存储",
+   "path": "/api-reference/file-search/file-search-stores/get-file-search-store",
+   "source": "/api-reference/file-search/file-search-stores/get-file-search-store.md",
+   "upstream_title": "File Search stores — get"
+  },
+  {
+   "slug": "file-search/file-search-stores/get-file-search-store-operation",
+   "title": "获取存储操作状态",
+   "path": "/api-reference/file-search/file-search-stores/get-file-search-store-operation",
+   "source": "/api-reference/file-search/file-search-stores/get-file-search-store-operation.md",
+   "upstream_title": "File Search stores — getFileSearchStoreOperation"
+  },
+  {
+   "slug": "file-search/file-search-stores/get-file-search-store-upload-operation",
+   "title": "获取上传操作状态",
+   "path": "/api-reference/file-search/file-search-stores/get-file-search-store-upload-operation",
+   "source": "/api-reference/file-search/file-search-stores/get-file-search-store-upload-operation.md",
+   "upstream_title": "File Search stores — getFileSearchStoreUploadOperation"
+  },
+  {
+   "slug": "file-search/file-search-stores/import-file",
+   "title": "导入文件",
+   "path": "/api-reference/file-search/file-search-stores/import-file",
+   "source": "/api-reference/file-search/file-search-stores/import-file.md",
+   "upstream_title": "File Search stores — importFile"
+  },
+  {
+   "slug": "file-search/file-search-stores/list-file-search-stores",
+   "title": "列出文件搜索存储",
+   "path": "/api-reference/file-search/file-search-stores/list-file-search-stores",
+   "source": "/api-reference/file-search/file-search-stores/list-file-search-stores.md",
+   "upstream_title": "File Search stores — list"
+  },
+  {
+   "slug": "file-search/file-search-stores/upload-to-file-search-store",
+   "title": "上传到文件搜索存储",
+   "path": "/api-reference/file-search/file-search-stores/upload-to-file-search-store",
+   "source": "/api-reference/file-search/file-search-stores/upload-to-file-search-store.md",
+   "upstream_title": "File Search stores — uploadToFileSearchStore"
+  },
+  {
+   "slug": "files",
+   "title": "Files API 概览",
+   "path": "/api-reference/files",
+   "source": "/api-reference/files.md",
+   "upstream_title": "Files API — Overview"
+  },
+  {
+   "slug": "files/create-file",
+   "title": "创建文件",
+   "path": "/api-reference/files/create-file",
+   "source": "/api-reference/files/create-file.md",
+   "upstream_title": "Files API — create"
+  },
+  {
+   "slug": "files/delete-file",
+   "title": "删除文件",
+   "path": "/api-reference/files/delete-file",
+   "source": "/api-reference/files/delete-file.md",
+   "upstream_title": "Files API — delete"
+  },
+  {
+   "slug": "files/get-file",
+   "title": "获取文件",
+   "path": "/api-reference/files/get-file",
+   "source": "/api-reference/files/get-file.md",
+   "upstream_title": "Files API — get"
+  },
+  {
+   "slug": "files/list-files",
+   "title": "列出文件",
+   "path": "/api-reference/files/list-files",
+   "source": "/api-reference/files/list-files.md",
+   "upstream_title": "Files API — list"
+  },
+  {
+   "slug": "files/register-files",
+   "title": "注册文件",
+   "path": "/api-reference/files/register-files",
+   "source": "/api-reference/files/register-files.md",
+   "upstream_title": "Files API — registerFiles"
+  },
+  {
+   "slug": "generate-content",
+   "title": "生成内容",
+   "path": "/api-reference/generate-content",
+   "source": "/api-reference/generate-content.md",
+   "upstream_title": "GenerateContent — Overview"
+  },
+  {
+   "slug": "generate-content/create-token",
+   "title": "创建临时令牌",
+   "path": "/api-reference/generate-content/create-token",
+   "source": "/api-reference/generate-content/create-token.md",
+   "upstream_title": "GenerateContent — createToken"
+  },
+  {
+   "slug": "generate-content/generate-content",
+   "title": "生成内容",
+   "path": "/api-reference/generate-content/generate-content",
+   "source": "/api-reference/generate-content/generate-content.md",
+   "upstream_title": "GenerateContent — generateContent"
+  },
+  {
+   "slug": "generate-content/stream-generate-content",
+   "title": "流式生成内容",
+   "path": "/api-reference/generate-content/stream-generate-content",
+   "source": "/api-reference/generate-content/stream-generate-content.md",
+   "upstream_title": "GenerateContent — streamGenerateContent"
+  },
+  {
+   "slug": "interactions-api",
+   "title": "Interactions API 概览",
+   "path": "/api-reference/interactions-api",
+   "source": "/api-reference/interactions-api.md",
+   "upstream_title": "Interactions API — Overview"
+  },
+  {
+   "slug": "interactions-api/cancel-interaction-by-id",
+   "title": "取消交互",
+   "path": "/api-reference/interactions-api/cancel-interaction-by-id",
+   "source": "/api-reference/interactions-api/cancel-interaction-by-id.md",
+   "upstream_title": "Interactions API — cancel"
+  },
+  {
+   "slug": "interactions-api/create-interaction",
+   "title": "创建交互",
+   "path": "/api-reference/interactions-api/create-interaction",
+   "source": "/api-reference/interactions-api/create-interaction.md",
+   "upstream_title": "Interactions API — create"
+  },
+  {
+   "slug": "interactions-api/delete-interaction",
+   "title": "删除交互",
+   "path": "/api-reference/interactions-api/delete-interaction",
+   "source": "/api-reference/interactions-api/delete-interaction.md",
+   "upstream_title": "Interactions API — delete"
+  },
+  {
+   "slug": "interactions-api/get-interaction-by-id",
+   "title": "获取交互",
+   "path": "/api-reference/interactions-api/get-interaction-by-id",
+   "source": "/api-reference/interactions-api/get-interaction-by-id.md",
+   "upstream_title": "Interactions API — get"
+  },
+  {
+   "slug": "live",
+   "title": "Live API 概览",
+   "path": "/api-reference/live",
+   "source": "/api-reference/live.md",
+   "upstream_title": "Live API — Overview"
+  },
+  {
+   "slug": "live-music",
+   "title": "Live Music API 概览",
+   "path": "/api-reference/live-music",
+   "source": "/api-reference/live-music.md",
+   "upstream_title": "Live Music API — Overview"
+  },
+  {
+   "slug": "live-music/bidi-generate-music",
+   "title": "建立 Live Music 会话",
+   "path": "/api-reference/live-music/bidi-generate-music",
+   "source": "/api-reference/live-music/bidi-generate-music.md",
+   "upstream_title": "Live Music API — Starting a Live Music session"
+  },
+  {
+   "slug": "live/bidi-generate-content",
+   "title": "建立 Live 会话",
+   "path": "/api-reference/live/bidi-generate-content",
+   "source": "/api-reference/live/bidi-generate-content.md",
+   "upstream_title": "Live API — Starting a Live session"
+  },
+  {
+   "slug": "models",
+   "title": "模型服务概览",
+   "path": "/api-reference/models",
+   "source": "/api-reference/models.md",
+   "upstream_title": "Model API — Overview"
+  },
+  {
+   "slug": "models/get-model",
+   "title": "获取模型",
+   "path": "/api-reference/models/get-model",
+   "source": "/api-reference/models/get-model.md",
+   "upstream_title": "Model API — get"
+  },
+  {
+   "slug": "models/list-models",
+   "title": "列出模型",
+   "path": "/api-reference/models/list-models",
+   "source": "/api-reference/models/list-models.md",
+   "upstream_title": "Model API — list"
+  },
+  {
+   "slug": "tokens",
+   "title": "Token 计数概览",
+   "path": "/api-reference/tokens",
+   "source": "/api-reference/tokens.md",
+   "upstream_title": "Tokens — Overview"
+  },
+  {
+   "slug": "tokens/count-tokens",
+   "title": "计算 Token 数",
+   "path": "/api-reference/tokens/count-tokens",
+   "source": "/api-reference/tokens/count-tokens.md",
+   "upstream_title": "Tokens — countTokens"
+  },
+  {
+   "slug": "triggers",
+   "title": "触发器概览",
+   "path": "/api-reference/triggers",
+   "source": "/api-reference/triggers.md",
+   "upstream_title": "Triggers — Overview"
+  },
+  {
+   "slug": "triggers/create-trigger",
+   "title": "创建触发器",
+   "path": "/api-reference/triggers/create-trigger",
+   "source": "/api-reference/triggers/create-trigger.md",
+   "upstream_title": "Triggers — create"
+  },
+  {
+   "slug": "triggers/delete-trigger",
+   "title": "删除触发器",
+   "path": "/api-reference/triggers/delete-trigger",
+   "source": "/api-reference/triggers/delete-trigger.md",
+   "upstream_title": "Triggers — delete"
+  },
+  {
+   "slug": "triggers/get-trigger",
+   "title": "获取触发器",
+   "path": "/api-reference/triggers/get-trigger",
+   "source": "/api-reference/triggers/get-trigger.md",
+   "upstream_title": "Triggers — get"
+  },
+  {
+   "slug": "triggers/list-trigger-executions",
+   "title": "列出触发器执行记录",
+   "path": "/api-reference/triggers/list-trigger-executions",
+   "source": "/api-reference/triggers/list-trigger-executions.md",
+   "upstream_title": "Triggers — listTriggerExecutions"
+  },
+  {
+   "slug": "triggers/list-triggers",
+   "title": "列出触发器",
+   "path": "/api-reference/triggers/list-triggers",
+   "source": "/api-reference/triggers/list-triggers.md",
+   "upstream_title": "Triggers — list"
+  },
+  {
+   "slug": "triggers/run-trigger",
+   "title": "运行触发器",
+   "path": "/api-reference/triggers/run-trigger",
+   "source": "/api-reference/triggers/run-trigger.md",
+   "upstream_title": "Triggers — runTrigger"
+  },
+  {
+   "slug": "triggers/update-trigger",
+   "title": "更新触发器",
+   "path": "/api-reference/triggers/update-trigger",
+   "source": "/api-reference/triggers/update-trigger.md",
+   "upstream_title": "Triggers — update"
+  },
+  {
+   "slug": "voices",
+   "title": "语音概览",
+   "path": "/api-reference/voices",
+   "source": "/api-reference/voices.md",
+   "upstream_title": "Voices — Overview"
+  },
+  {
+   "slug": "voices/create-voice",
+   "title": "创建语音",
+   "path": "/api-reference/voices/create-voice",
+   "source": "/api-reference/voices/create-voice.md",
+   "upstream_title": "Voices — create"
+  },
+  {
+   "slug": "voices/delete-voice",
+   "title": "删除语音",
+   "path": "/api-reference/voices/delete-voice",
+   "source": "/api-reference/voices/delete-voice.md",
+   "upstream_title": "Voices — delete"
+  },
+  {
+   "slug": "voices/get-voice",
+   "title": "获取语音",
+   "path": "/api-reference/voices/get-voice",
+   "source": "/api-reference/voices/get-voice.md",
+   "upstream_title": "Voices — get"
+  },
+  {
+   "slug": "voices/list-voices",
+   "title": "列出语音",
+   "path": "/api-reference/voices/list-voices",
+   "source": "/api-reference/voices/list-voices.md",
+   "upstream_title": "Voices — list"
+  },
+  {
+   "slug": "webhooks",
+   "title": "Webhooks 概览",
+   "path": "/api-reference/webhooks",
+   "source": "/api-reference/webhooks.md",
+   "upstream_title": "Webhooks — Overview"
+  },
+  {
+   "slug": "webhooks/create-webhook",
+   "title": "创建 Webhook",
+   "path": "/api-reference/webhooks/create-webhook",
+   "source": "/api-reference/webhooks/create-webhook.md",
+   "upstream_title": "Webhooks — create"
+  },
+  {
+   "slug": "webhooks/delete-webhook",
+   "title": "删除 Webhook",
+   "path": "/api-reference/webhooks/delete-webhook",
+   "source": "/api-reference/webhooks/delete-webhook.md",
+   "upstream_title": "Webhooks — delete"
+  },
+  {
+   "slug": "webhooks/get-webhook",
+   "title": "获取 Webhook",
+   "path": "/api-reference/webhooks/get-webhook",
+   "source": "/api-reference/webhooks/get-webhook.md",
+   "upstream_title": "Webhooks — get"
+  },
+  {
+   "slug": "webhooks/list-webhooks",
+   "title": "列出 Webhook",
+   "path": "/api-reference/webhooks/list-webhooks",
+   "source": "/api-reference/webhooks/list-webhooks.md",
+   "upstream_title": "Webhooks — list"
+  },
+  {
+   "slug": "webhooks/ping-webhook",
+   "title": "测试 Webhook",
+   "path": "/api-reference/webhooks/ping-webhook",
+   "source": "/api-reference/webhooks/ping-webhook.md",
+   "upstream_title": "Webhooks — pingWebhook"
+  },
+  {
+   "slug": "webhooks/rotate-signing-secret",
+   "title": "轮换签名密钥",
+   "path": "/api-reference/webhooks/rotate-signing-secret",
+   "source": "/api-reference/webhooks/rotate-signing-secret.md",
+   "upstream_title": "Webhooks — rotateSigningSecret"
+  },
+  {
+   "slug": "webhooks/update-webhook",
+   "title": "更新 Webhook",
+   "path": "/api-reference/webhooks/update-webhook",
+   "source": "/api-reference/webhooks/update-webhook.md",
+   "upstream_title": "Webhooks — update"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "staged": "staging/docs/agent-hooks.md",
+    "target": "content/pages/agent-hooks.md",
+    "title": "智能体钩子",
+    "slug": "agent-hooks",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/ai-studio-quickstart.md",
+    "target": "content/pages/ai-studio-quickstart.md",
+    "title": "Playground 快速开始",
+    "slug": "ai-studio-quickstart",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/aistudio-deploying.md",
+    "target": "content/pages/aistudio-deploying.md",
+    "title": "发布应用",
+    "slug": "aistudio-deploying",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/caching.md",
+    "target": "content/pages/caching.md",
+    "title": "上下文缓存",
+    "slug": "caching",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/choosing-a-model.md",
+    "target": "content/pages/choosing-a-model.md",
+    "title": "选择模型",
+    "slug": "choosing-a-model",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/crewai-example.md",
+    "target": "content/pages/crewai-example.md",
+    "title": "CrewAI",
+    "slug": "crewai-example",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/deprecations.md",
+    "target": "content/pages/deprecations.md",
+    "title": "弃用",
+    "slug": "deprecations",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/image-generation.md",
+    "target": "content/pages/image-generation.md",
+    "title": "图像生成（Nano Banana）",
+    "slug": "image-generation",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/imagen.md",
+    "target": "content/pages/imagen.md",
+    "title": "Imagen 图像生成",
+    "slug": "imagen",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/long-context.md",
+    "target": "content/pages/long-context.md",
+    "title": "长上下文",
+    "slug": "long-context",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/lyria-prompt-guide.md",
+    "target": "content/pages/lyria-prompt-guide.md",
+    "title": "Lyria 提示词指南",
+    "slug": "lyria-prompt-guide",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/robotics-overview.md",
+    "target": "content/pages/robotics-overview.md",
+    "title": "机器人概览",
+    "slug": "robotics-overview",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/tool-retrieval.md",
+    "target": "content/pages/tool-retrieval.md",
+    "title": "工具检索",
+    "slug": "tool-retrieval",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/voice-design.md",
+    "target": "content/pages/voice-design.md",
+    "title": "语音设计",
+    "slug": "voice-design",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/whats-new-gemini-3.5.md",
+    "target": "content/pages/whats-new-gemini-3.5.md",
+    "title": "Gemini 3.5 新特性",
+    "slug": "whats-new-gemini-3.5",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/whats-new-gemini-3.7.md",
+    "target": "content/pages/whats-new-gemini-3.7.md",
+    "title": "Gemini 3.7 新特性",
+    "slug": "whats-new-gemini-3.7",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/whats-new-gemini-4-argon.md",
+    "target": "content/pages/whats-new-gemini-4-argon.md",
+    "title": "Gemini 4 Argon 新特性",
+    "slug": "whats-new-gemini-4-argon",
+    "book": "docs"
+  }
+]

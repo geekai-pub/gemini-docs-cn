@@ -1,0 +1,142 @@
+[
+  {
+    "staged": "staging/docs/agent-credentials.md",
+    "target": "content/pages/agent-credentials.md",
+    "title": "智能体凭证",
+    "slug": "agent-credentials",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/aistudio-custom-domains.md",
+    "target": "content/pages/aistudio-custom-domains.md",
+    "title": "自定义域名",
+    "slug": "aistudio-custom-domains",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/antigravity-agent.md",
+    "target": "content/pages/antigravity-agent.md",
+    "title": "Antigravity 智能体",
+    "slug": "antigravity-agent",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/documentation-policy.md",
+    "target": "content/pages/documentation-policy.md",
+    "title": "文档政策",
+    "slug": "documentation-policy",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/file-search.md",
+    "target": "content/pages/file-search.md",
+    "title": "文件搜索",
+    "slug": "file-search",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/google-ai-plans.md",
+    "target": "content/pages/google-ai-plans.md",
+    "title": "Google AI 套餐",
+    "slug": "google-ai-plans",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__get-started-websocket.md",
+    "target": "content/pages/live-api/get-started-websocket.md",
+    "title": "Live 开始（WebSocket）",
+    "slug": "live-api/get-started-websocket",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__live-transcribe.md",
+    "target": "content/pages/live-api/live-transcribe.md",
+    "title": "Live 实时转写",
+    "slug": "live-api/live-transcribe",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/media-resolution.md",
+    "target": "content/pages/media-resolution.md",
+    "title": "媒体分辨率",
+    "slug": "media-resolution",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/openai.md",
+    "target": "content/pages/openai.md",
+    "title": "OpenAI 兼容",
+    "slug": "openai",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/optimization.md",
+    "target": "content/pages/optimization.md",
+    "title": "优化概览",
+    "slug": "optimization",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/robotics-agentic.md",
+    "target": "content/pages/robotics-agentic.md",
+    "title": "机器人智能体视觉",
+    "slug": "robotics-agentic",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/robotics-video-progress.md",
+    "target": "content/pages/robotics-video-progress.md",
+    "title": "机器人视频理解",
+    "slug": "robotics-video-progress",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/speech-generation.md",
+    "target": "content/pages/speech-generation.md",
+    "title": "文本转语音",
+    "slug": "speech-generation",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/temporal-example.md",
+    "target": "content/pages/temporal-example.md",
+    "title": "Temporal",
+    "slug": "temporal-example",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/terms.md",
+    "target": "content/pages/terms.md",
+    "title": "服务条款",
+    "slug": "terms",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/tokens.md",
+    "target": "content/pages/tokens.md",
+    "title": "Token 计数",
+    "slug": "tokens",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/veo.md",
+    "target": "content/pages/veo.md",
+    "title": "Veo 视频生成",
+    "slug": "veo",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/voice-remixing.md",
+    "target": "content/pages/voice-remixing.md",
+    "title": "语音混音",
+    "slug": "voice-remixing",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/workspace.md",
+    "target": "content/pages/workspace.md",
+    "title": "Google Workspace 访问",
+    "slug": "workspace",
+    "book": "docs"
+  }
+]

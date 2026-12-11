@@ -1,0 +1,142 @@
+[
+  {
+    "staged": "staging/docs/agent-environment.md",
+    "target": "content/pages/agent-environment.md",
+    "title": "智能体环境",
+    "slug": "agent-environment",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/aistudio-agents.md",
+    "target": "content/pages/aistudio-agents.md",
+    "title": "AI Studio 智能体",
+    "slug": "aistudio-agents",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/changelog.md",
+    "target": "content/pages/changelog.md",
+    "title": "发布说明",
+    "slug": "changelog",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/cli.md",
+    "target": "content/pages/cli.md",
+    "title": "Gemini API CLI",
+    "slug": "cli",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/code-execution.md",
+    "target": "content/pages/code-execution.md",
+    "title": "代码执行",
+    "slug": "code-execution",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/flex-inference.md",
+    "target": "content/pages/flex-inference.md",
+    "title": "Flex 推理",
+    "slug": "flex-inference",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/google-ai-plan-in-other-apps.md",
+    "target": "content/pages/google-ai-plan-in-other-apps.md",
+    "title": "编码智能体中的 Google AI Ultra",
+    "slug": "google-ai-plan-in-other-apps",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/latest-model.md",
+    "target": "content/pages/latest-model.md",
+    "title": "最新模型",
+    "slug": "latest-model",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/libraries.md",
+    "target": "content/pages/libraries.md",
+    "title": "库",
+    "slug": "libraries",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__get-started-sdk.md",
+    "target": "content/pages/live-api/get-started-sdk.md",
+    "title": "Live 开始（GenAI SDK）",
+    "slug": "live-api/get-started-sdk",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/long-decode.md",
+    "target": "content/pages/long-decode.md",
+    "title": "长解码",
+    "slug": "long-decode",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/mid-conversation-instructions.md",
+    "target": "content/pages/mid-conversation-instructions.md",
+    "title": "对话中系统指令",
+    "slug": "mid-conversation-instructions",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/migrate.md",
+    "target": "content/pages/migrate.md",
+    "title": "迁移到 GenAI SDK",
+    "slug": "migrate",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/music-generation.md",
+    "target": "content/pages/music-generation.md",
+    "title": "音乐生成",
+    "slug": "music-generation",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/oauth.md",
+    "target": "content/pages/oauth.md",
+    "title": "OAuth 认证",
+    "slug": "oauth",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/partner-integration.md",
+    "target": "content/pages/partner-integration.md",
+    "title": "合作伙伴与库集成",
+    "slug": "partner-integration",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/realtime-music-generation.md",
+    "target": "content/pages/realtime-music-generation.md",
+    "title": "实时音乐生成",
+    "slug": "realtime-music-generation",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/thought-signatures.md",
+    "target": "content/pages/thought-signatures.md",
+    "title": "思考签名",
+    "slug": "thought-signatures",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/transcribe.md",
+    "target": "content/pages/transcribe.md",
+    "title": "语音转写",
+    "slug": "transcribe",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/troubleshooting.md",
+    "target": "content/pages/troubleshooting.md",
+    "title": "API 故障排查",
+    "slug": "troubleshooting",
+    "book": "docs"
+  }
+]

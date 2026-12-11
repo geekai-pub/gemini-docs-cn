@@ -1,0 +1,114 @@
+[
+  {
+    "staged": "staging/api/agents__create-agent.md",
+    "target": "content/api-pages/agents/create-agent.md",
+    "title": "创建智能体",
+    "slug": "agents/create-agent",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/batch-api__batch-generate-content.md",
+    "target": "content/api-pages/batch-api/batch-generate-content.md",
+    "title": "批量生成内容",
+    "slug": "batch-api/batch-generate-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/caching.md",
+    "target": "content/api-pages/caching.md",
+    "title": "上下文缓存概览",
+    "slug": "caching",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/caching__create-cached-content.md",
+    "target": "content/api-pages/caching/create-cached-content.md",
+    "title": "创建缓存内容",
+    "slug": "caching/create-cached-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/caching__delete-cached-content.md",
+    "target": "content/api-pages/caching/delete-cached-content.md",
+    "title": "删除缓存内容",
+    "slug": "caching/delete-cached-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/credentials__list-credentials.md",
+    "target": "content/api-pages/credentials/list-credentials.md",
+    "title": "列出凭证",
+    "slug": "credentials/list-credentials",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/environments.md",
+    "target": "content/api-pages/environments.md",
+    "title": "环境概览",
+    "slug": "environments",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__documents__delete-document.md",
+    "target": "content/api-pages/file-search/documents/delete-document.md",
+    "title": "删除文档",
+    "slug": "file-search/documents/delete-document",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__file-search-stores__delete-file-search-store.md",
+    "target": "content/api-pages/file-search/file-search-stores/delete-file-search-store.md",
+    "title": "删除文件搜索存储",
+    "slug": "file-search/file-search-stores/delete-file-search-store",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/files__list-files.md",
+    "target": "content/api-pages/files/list-files.md",
+    "title": "列出文件",
+    "slug": "files/list-files",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/live-music__bidi-generate-music.md",
+    "target": "content/api-pages/live-music/bidi-generate-music.md",
+    "title": "建立 Live Music 会话",
+    "slug": "live-music/bidi-generate-music",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/live__bidi-generate-content.md",
+    "target": "content/api-pages/live/bidi-generate-content.md",
+    "title": "建立 Live 会话",
+    "slug": "live/bidi-generate-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/triggers.md",
+    "target": "content/api-pages/triggers.md",
+    "title": "触发器概览",
+    "slug": "triggers",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/triggers__delete-trigger.md",
+    "target": "content/api-pages/triggers/delete-trigger.md",
+    "title": "删除触发器",
+    "slug": "triggers/delete-trigger",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/voices__get-voice.md",
+    "target": "content/api-pages/voices/get-voice.md",
+    "title": "获取语音",
+    "slug": "voices/get-voice",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/webhooks__list-webhooks.md",
+    "target": "content/api-pages/webhooks/list-webhooks.md",
+    "title": "列出 Webhook",
+    "slug": "webhooks/list-webhooks",
+    "book": "api"
+  }
+]

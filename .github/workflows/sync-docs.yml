@@ -1,0 +1,66 @@
+name: 每日同步上游文档
+
+on:
+  schedule:
+    # 每天 01:00 UTC（北京时间 09:00）
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      page:
+        description: "只同步指定页面 slug（留空同步全部）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-docs
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 同步上游文档
+        env:
+          UPSTREAM_COOKIE: ${{ secrets.UPSTREAM_COOKIE }}
+        run: |
+          if [ -n "${{ github.event.inputs.page }}" ]; then
+            python scripts/sync_upstream.py --page "${{ github.event.inputs.page }}"
+          else
+            python scripts/sync_upstream.py
+          fi
+
+      - name: 构建验证
+        run: python build.py
+
+      - name: 上传状态报告
+        uses: actions/upload-artifact@v4
+        with:
+          name: upstream-sync-report
+          path: |
+            upstream/status/latest.json
+            upstream/changes
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: 提交快照与审校队列
+        run: |
+          git config user.name "docs-sync-bot"
+          git config user.email "docs-sync-bot@users.noreply.github.com"
+          git add upstream
+          if git diff --cached --quiet; then
+            echo "上游无变化，无需提交。"
+          else
+            git commit -m "chore(sync): 上游文档快照 $(date -u +%F)"
+            git push
+          fi

@@ -1,0 +1,166 @@
+{
+  "banner": "欢迎来到 Google AI Studio 中 Gemini API 文档的中文版页面。",
+  "hero": {
+    "title": "欢迎使用 Gemini API",
+    "subtitle": "从一条提示词出发，抵达生产级应用与智能体。用 Gemini 处理复杂的编程与多模态推理，用 Decisions API 获得可校准的决策结果，或把多步骤工作交给托管智能体；也可以通过 Live API 进行流式语音对话，或用 Nano Banana、Gemini Omni、Lyria 创作图像、视频与音乐。",
+    "buttons": [
+      { "label": "快速开始", "href": "/docs/get-started", "primary": true },
+      { "label": "创建 API 密钥", "href": "/docs/api-key" }
+    ],
+    "tabs": [
+      {
+        "id": "agents",
+        "label": "Agents",
+        "lang": "bash",
+        "note": "为编程智能体接入实时文档与当前 SDK 规范：",
+        "code": "# 通过 MCP 搜索实时文档\nnpx add-mcp \"https://gemini-api-docs-mcp.dev\"\n\n# 安装 Gemini API 技能包\nnpx skills add google-gemini/gemini-skills --skill gemini-api-dev\n\n# 在 Antigravity 中通过插件一次安装\nagy plugin install https://github.com/google-gemini/gemini-skills"
+      },
+      {
+        "id": "python",
+        "label": "Python",
+        "lang": "python",
+        "note": "安装 SDK 后，用几行代码发起一次交互：",
+        "code": "from google import genai\n\nclient = genai.Client()\n\ninteraction = client.interactions.create(\n    model=\"gemini-4-hydrogen\",\n    input=\"用一句话解释量子纠缠\",\n)\n\nprint(interaction.output_text)"
+      },
+      {
+        "id": "javascript",
+        "label": "JavaScript",
+        "lang": "javascript",
+        "note": "JavaScript 与 TypeScript 使用 @google/genai：",
+        "code": "import { GoogleGenAI } from \"@google/genai\";\n\nconst ai = new GoogleGenAI({});\n\nconst interaction = await ai.interactions.create({\n  model: \"gemini-4-hydrogen\",\n  input: \"用一句话解释量子纠缠\",\n});\n\nconsole.log(interaction.output_text);"
+      },
+      {
+        "id": "rest",
+        "label": "REST",
+        "lang": "bash",
+        "note": "任何支持 HTTP 的环境都可以直接调用：",
+        "code": "curl \"https://generativelanguage.googleapis.com/v1beta/interactions\" \\\n  -H \"x-goog-api-key: $GEMINI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"model\": \"gemini-4-hydrogen\",\n    \"input\": \"用一句话解释量子纠缠\"\n  }'"
+      }
+    ]
+  },
+  "models_intro": "在「选择模型」中比较各模型的推理深度、延迟与成本。",
+  "models": [
+    {
+      "name": "Gemini 4 Carbon",
+      "code": "gemini-4-carbon",
+      "desc": "面向最复杂任务的旗舰推理模型，共享 1M 上下文窗口，长输出最高可达 1M token。",
+      "context": "1M tokens",
+      "output": "64K / 1M tokens",
+      "modalities": "文本、图像、音频、视频、文档（PDF、Office、OpenDocument）",
+      "art": "carbon",
+      "href": "/docs/models"
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "code": "gemini-4-neon",
+      "desc": "前沿智能，面向复杂软件工程、知识工作与科研流程，端到端快速完成任务。",
+      "context": "1M tokens",
+      "output": "64K / 1M tokens",
+      "modalities": "文本、图像、音频、视频、文档（PDF、Office、OpenDocument）",
+      "art": "neon",
+      "href": "/docs/models"
+    },
+    {
+      "name": "Gemini 4 Hydrogen",
+      "code": "gemini-4-hydrogen",
+      "desc": "把前沿智能带给所有人，兼顾日常编码与智能体工作流的速度与效率。",
+      "context": "1M tokens",
+      "output": "64K / 1M tokens",
+      "modalities": "文本、图像、音频、视频、文档（PDF、Office、OpenDocument）",
+      "art": "hydrogen",
+      "href": "/docs/models"
+    },
+    {
+      "name": "Gemini Decision 1",
+      "code": "gemini-decision-1",
+      "desc": "专用多模态决策模型，快速给出经过校准的是/否、选项与评分结果，不产生输出 token。",
+      "context": "262K tokens",
+      "output": "0 tokens（每次 1,000 个问题）",
+      "modalities": "文本、图像、音频、视频、PDF",
+      "art": "decision",
+      "href": "/docs/models"
+    },
+    {
+      "name": "Nano Banana 3",
+      "code": "gemini-nano-banana-3",
+      "desc": "高效图像生成与编辑模型，支持原生透明通道、图层分解与目标分割。",
+      "context": "128K tokens",
+      "output": "64K tokens",
+      "modalities": "文本、图像、视频 → 图像、文本",
+      "art": "banana",
+      "href": "/docs/image-generation"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "image",
+      "label": "图像",
+      "title": "图像生成",
+      "desc": "使用 Nano Banana 系列模型，通过文本、图像或交错的图文提示，直接生成并编辑高度贴合语境的作品。",
+      "bullets": ["原生透明通道、图层分解与目标分割", "最高 8K 分辨率与灵活纵横比", "多轮编辑与角色一致性", "结合搜索的视觉准确度与文字渲染"],
+      "href": "/docs/image-generation",
+      "art": "image"
+    },
+    {
+      "id": "video",
+      "label": "视频",
+      "title": "视频生成",
+      "desc": "使用 Gemini Omni 系列模型进行原生视频理解与生成，从文字或图像出发，生成带声音的连续镜头。",
+      "bullets": ["文本、图像生成视频", "原生音视频理解", "镜头运动与风格控制"],
+      "href": "/docs/veo",
+      "art": "video"
+    },
+    {
+      "id": "voice",
+      "label": "语音",
+      "title": "实时语音",
+      "desc": "通过 Live API 建立低延迟的双向语音与视频会话，适合语音助手、实时翻译与交互式体验。",
+      "bullets": ["WebSocket 双向流式传输", "实时转录与实时翻译", "会话恢复与上下文压缩"],
+      "href": "/docs/live",
+      "art": "voice"
+    },
+    {
+      "id": "agents",
+      "label": "智能体",
+      "title": "托管智能体",
+      "desc": "Managed Agents 为 Gemini 提供了一个自主规划的托管工作区；一次请求即可完成多步骤任务。",
+      "bullets": ["在托管沙箱中编写并运行代码", "搜索网页并生成文件", "可从预构建的 Antigravity 智能体起步"],
+      "href": "/docs/agents",
+      "art": "agents"
+    }
+  ],
+  "interaction_cards": [
+    {
+      "title": "Interactions API 概览",
+      "desc": "了解 Interactions API 如何管理会话状态、消息与输出格式。",
+      "href": "/docs/interactions-overview"
+    },
+    {
+      "title": "迁移指南",
+      "desc": "逐步将现有代码从 generateContent 迁移到 Interactions API。",
+      "href": "/docs/interactions-overview"
+    },
+    {
+      "title": "流式输出",
+      "desc": "实时接收 token、增量思考过程与工具调用事件。",
+      "href": "/docs/streaming"
+    }
+  ],
+  "studio_cards": [
+    {
+      "title": "AI Studio 概览",
+      "desc": "了解 Playground、Build 模式、智能体与账户工具。",
+      "href": "/docs/get-started"
+    },
+    {
+      "title": "构建应用",
+      "desc": "从提示词生成、迭代并发布全栈 Web 应用与原生 Android 应用。",
+      "href": "/docs/get-started"
+    },
+    {
+      "title": "故障排查",
+      "desc": "诊断访问受限、年龄验证、配额与 IAM 权限问题。",
+      "href": "/docs/troubleshoot-ai-studio"
+    }
+  ]
+}

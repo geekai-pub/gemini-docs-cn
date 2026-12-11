@@ -1,0 +1,142 @@
+[
+  {
+    "staged": "staging/docs/aistudio-android.md",
+    "target": "content/pages/aistudio-android.md",
+    "title": "Android 应用",
+    "slug": "aistudio-android",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/api-errors.md",
+    "target": "content/pages/api-errors.md",
+    "title": "API 错误",
+    "slug": "api-errors",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/available-regions.md",
+    "target": "content/pages/available-regions.md",
+    "title": "可用地区",
+    "slug": "available-regions",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/computer-use.md",
+    "target": "content/pages/computer-use.md",
+    "title": "计算机使用",
+    "slug": "computer-use",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/deep-research.md",
+    "target": "content/pages/deep-research.md",
+    "title": "Deep Research 智能体",
+    "slug": "deep-research",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/genie.md",
+    "target": "content/pages/genie.md",
+    "title": "Genie 4 概览",
+    "slug": "genie",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/image-understanding.md",
+    "target": "content/pages/image-understanding.md",
+    "title": "图像理解",
+    "slug": "image-understanding",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/interactions-overview.md",
+    "target": "content/pages/interactions-overview.md",
+    "title": "Interactions API",
+    "slug": "interactions-overview",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__best-practices.md",
+    "target": "content/pages/live-api/best-practices.md",
+    "title": "Live 最佳实践",
+    "slug": "live-api/best-practices",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/logs-policy.md",
+    "target": "content/pages/logs-policy.md",
+    "title": "日志与数据共享",
+    "slug": "logs-policy",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/migrate-to-cloud.md",
+    "target": "content/pages/migrate-to-cloud.md",
+    "title": "Gemini Enterprise Agent Platform",
+    "slug": "migrate-to-cloud",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/models.md",
+    "target": "content/pages/models.md",
+    "title": "全部模型",
+    "slug": "models",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/prompting-strategies.md",
+    "target": "content/pages/prompting-strategies.md",
+    "title": "提示词工程",
+    "slug": "prompting-strategies",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/robotics-spatial.md",
+    "target": "content/pages/robotics-spatial.md",
+    "title": "机器人空间推理",
+    "slug": "robotics-spatial",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/streaming.md",
+    "target": "content/pages/streaming.md",
+    "title": "流式输出",
+    "slug": "streaming",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/text-generation.md",
+    "target": "content/pages/text-generation.md",
+    "title": "文本生成",
+    "slug": "text-generation",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/thinking.md",
+    "target": "content/pages/thinking.md",
+    "title": "思考",
+    "slug": "thinking",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/tool-combination.md",
+    "target": "content/pages/tool-combination.md",
+    "title": "工具组合与函数调用",
+    "slug": "tool-combination",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/video.md",
+    "target": "content/pages/video.md",
+    "title": "视频概览",
+    "slug": "video",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/whats-new-gemini-4-neon.md",
+    "target": "content/pages/whats-new-gemini-4-neon.md",
+    "title": "Gemini 4 Neon 新特性",
+    "slug": "whats-new-gemini-4-neon",
+    "book": "docs"
+  }
+]

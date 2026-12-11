@@ -1,0 +1,149 @@
+[
+  {
+    "staged": "staging/docs/agent-setup-prompt.md",
+    "target": "content/pages/agent-setup-prompt.md",
+    "title": "智能体配置提示词",
+    "slug": "agent-setup-prompt",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/agents.md",
+    "target": "content/pages/agents.md",
+    "title": "智能体概览",
+    "slug": "agents",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/aistudio-build-mode.md",
+    "target": "content/pages/aistudio-build-mode.md",
+    "title": "构建应用概览",
+    "slug": "aistudio-build-mode",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/background-execution.md",
+    "target": "content/pages/background-execution.md",
+    "title": "后台执行",
+    "slug": "background-execution",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/billing.md",
+    "target": "content/pages/billing.md",
+    "title": "计费信息",
+    "slug": "billing",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/document-processing.md",
+    "target": "content/pages/document-processing.md",
+    "title": "文档理解",
+    "slug": "document-processing",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/files.md",
+    "target": "content/pages/files.md",
+    "title": "Files API",
+    "slug": "files",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/get-started.md",
+    "target": "content/pages/get-started.md",
+    "title": "快速开始",
+    "slug": "get-started",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/google-search.md",
+    "target": "content/pages/google-search.md",
+    "title": "Google 搜索",
+    "slug": "google-search",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/learnlm.md",
+    "target": "content/pages/learnlm.md",
+    "title": "LearnLM",
+    "slug": "learnlm",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__session-management.md",
+    "target": "content/pages/live-api/session-management.md",
+    "title": "Live 会话管理",
+    "slug": "live-api/session-management",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__tools.md",
+    "target": "content/pages/live-api/tools.md",
+    "title": "Live 工具调用",
+    "slug": "live-api/tools",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/migrate-to-interactions.md",
+    "target": "content/pages/migrate-to-interactions.md",
+    "title": "迁移到 Interactions API",
+    "slug": "migrate-to-interactions",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/robotics-orchestration.md",
+    "target": "content/pages/robotics-orchestration.md",
+    "title": "机器人任务编排",
+    "slug": "robotics-orchestration",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/safety-settings.md",
+    "target": "content/pages/safety-settings.md",
+    "title": "安全设置",
+    "slug": "safety-settings",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/terms-archive.md",
+    "target": "content/pages/terms-archive.md",
+    "title": "历史服务条款",
+    "slug": "terms-archive",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/vercel-ai-sdk-example.md",
+    "target": "content/pages/vercel-ai-sdk-example.md",
+    "title": "Vercel AI SDK",
+    "slug": "vercel-ai-sdk-example",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/verification.md",
+    "target": "content/pages/verification.md",
+    "title": "项目与账号验证",
+    "slug": "verification",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/video-understanding.md",
+    "target": "content/pages/video-understanding.md",
+    "title": "视频理解",
+    "slug": "video-understanding",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/webhooks.md",
+    "target": "content/pages/webhooks.md",
+    "title": "Webhooks",
+    "slug": "webhooks",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/whats-new-gemini-3.8.md",
+    "target": "content/pages/whats-new-gemini-3.8.md",
+    "title": "Gemini 3.8 新特性",
+    "slug": "whats-new-gemini-3.8",
+    "book": "docs"
+  }
+]

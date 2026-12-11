@@ -1,0 +1,40 @@
+---
+title: 删除触发器
+description: 
+updated: 2026-12-11
+---
+
+:::note
+This API is in Beta. Endpoints are under `/v1beta/`.
+:::
+
+
+`DELETE` `https://generativelanguage.googleapis.com/v1beta/triggers/{id}`
+
+Deletes a trigger.
+
+
+## Parameters  
+
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| `id` | `string` | 是 | Resource name of the trigger. |
+
+
+**Example request** 
+
+
+:::tabs
+
+@tab REST
+
+```sh
+curl -X DELETE "https://generativelanguage.googleapis.com/v1beta/triggers/$TRIGGER_ID" \
+  -H "x-goog-api-key: $GEMINI_API_KEY"
+```
+
+:::
+
+
+## Response  

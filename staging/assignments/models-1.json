@@ -1,0 +1,450 @@
+[
+  {
+    "staged": "staging/models/antigravity-preview-05-2026.md",
+    "target": "content/pages/models/antigravity-preview-05-2026.md",
+    "title": "Antigravity preview",
+    "slug": "antigravity-preview-05-2026",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/antigravity-preview-09-2026.md",
+    "target": "content/pages/models/antigravity-preview-09-2026.md",
+    "title": "Antigravity preview",
+    "slug": "antigravity-preview-09-2026",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/deep-research-max-preview-04-2026.md",
+    "target": "content/pages/models/deep-research-max-preview-04-2026.md",
+    "title": "Deep Research Max preview",
+    "slug": "deep-research-max-preview-04-2026",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/deep-research-preview-04-2026.md",
+    "target": "content/pages/models/deep-research-preview-04-2026.md",
+    "title": "Deep Research preview",
+    "slug": "deep-research-preview-04-2026",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/deep-research-pro-preview-12-2025.md",
+    "target": "content/pages/models/deep-research-pro-preview-12-2025.md",
+    "title": "Deep Research Pro preview",
+    "slug": "deep-research-pro-preview-12-2025",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.0-flash.md",
+    "target": "content/pages/models/gemini-2.0-flash.md",
+    "title": "Gemini 2.0 Flash",
+    "slug": "gemini-2.0-flash",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.0-flash-lite.md",
+    "target": "content/pages/models/gemini-2.0-flash-lite.md",
+    "title": "Gemini 2.0 Flash-Lite",
+    "slug": "gemini-2.0-flash-lite",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-computer-use-preview-10-2025.md",
+    "target": "content/pages/models/gemini-2.5-computer-use-preview-10-2025.md",
+    "title": "Gemini 2.5 computer use model",
+    "slug": "gemini-2.5-computer-use-preview-10-2025",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-flash.md",
+    "target": "content/pages/models/gemini-2.5-flash.md",
+    "title": "Gemini 2.5 Flash",
+    "slug": "gemini-2.5-flash",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-flash-image.md",
+    "target": "content/pages/models/gemini-2.5-flash-image.md",
+    "title": "Gemini 2.5 Flash image (Nano Banana)",
+    "slug": "gemini-2.5-flash-image",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-flash-lite.md",
+    "target": "content/pages/models/gemini-2.5-flash-lite.md",
+    "title": "Gemini 2.5 Flash-Lite",
+    "slug": "gemini-2.5-flash-lite",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-flash-lite-preview-09-2025.md",
+    "target": "content/pages/models/gemini-2.5-flash-lite-preview-09-2025.md",
+    "title": "Gemini 2.5 Flash-Lite preview",
+    "slug": "gemini-2.5-flash-lite-preview-09-2025",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-flash-native-audio-preview-12-2025.md",
+    "target": "content/pages/models/gemini-2.5-flash-native-audio-preview-12-2025.md",
+    "title": "Gemini 2.5 Flash live preview",
+    "slug": "gemini-2.5-flash-native-audio-preview-12-2025",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-flash-preview-09-2025.md",
+    "target": "content/pages/models/gemini-2.5-flash-preview-09-2025.md",
+    "title": "Gemini 2.5 Flash preview",
+    "slug": "gemini-2.5-flash-preview-09-2025",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-flash-preview-tts.md",
+    "target": "content/pages/models/gemini-2.5-flash-preview-tts.md",
+    "title": "Gemini 2.5 Flash text-to-speech",
+    "slug": "gemini-2.5-flash-preview-tts",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-pro.md",
+    "target": "content/pages/models/gemini-2.5-pro.md",
+    "title": "Gemini 2.5 Pro",
+    "slug": "gemini-2.5-pro",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-2.5-pro-preview-tts.md",
+    "target": "content/pages/models/gemini-2.5-pro-preview-tts.md",
+    "title": "Gemini 2.5 Pro text-to-speech",
+    "slug": "gemini-2.5-pro-preview-tts",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3-flash-preview.md",
+    "target": "content/pages/models/gemini-3-flash-preview.md",
+    "title": "Gemini 3 Flash preview",
+    "slug": "gemini-3-flash-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3-pro-image.md",
+    "target": "content/pages/models/gemini-3-pro-image.md",
+    "title": "Gemini 3 Pro image",
+    "slug": "gemini-3-pro-image",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3-pro-preview.md",
+    "target": "content/pages/models/gemini-3-pro-preview.md",
+    "title": "Gemini 3 Pro preview",
+    "slug": "gemini-3-pro-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.1-flash-image.md",
+    "target": "content/pages/models/gemini-3.1-flash-image.md",
+    "title": "Gemini 3.1 Flash image",
+    "slug": "gemini-3.1-flash-image",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.1-flash-lite.md",
+    "target": "content/pages/models/gemini-3.1-flash-lite.md",
+    "title": "Gemini 3.1 Flash-Lite",
+    "slug": "gemini-3.1-flash-lite",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.1-flash-lite-image.md",
+    "target": "content/pages/models/gemini-3.1-flash-lite-image.md",
+    "title": "Gemini 3.1 Flash Lite image",
+    "slug": "gemini-3.1-flash-lite-image",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.1-flash-lite-preview.md",
+    "target": "content/pages/models/gemini-3.1-flash-lite-preview.md",
+    "title": "Gemini 3.1 Flash-Lite preview",
+    "slug": "gemini-3.1-flash-lite-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.1-flash-live-preview.md",
+    "target": "content/pages/models/gemini-3.1-flash-live-preview.md",
+    "title": "Gemini 3.1 Flash live preview",
+    "slug": "gemini-3.1-flash-live-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.1-flash-tts-preview.md",
+    "target": "content/pages/models/gemini-3.1-flash-tts-preview.md",
+    "title": "Gemini 3.1 Flash TTS (text-to-speech) preview",
+    "slug": "gemini-3.1-flash-tts-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.1-pro-preview.md",
+    "target": "content/pages/models/gemini-3.1-pro-preview.md",
+    "title": "Gemini 3.1 Pro preview",
+    "slug": "gemini-3.1-pro-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.5-flash.md",
+    "target": "content/pages/models/gemini-3.5-flash.md",
+    "title": "Gemini 3.5 Flash",
+    "slug": "gemini-3.5-flash",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.5-flash-lite.md",
+    "target": "content/pages/models/gemini-3.5-flash-lite.md",
+    "title": "Gemini 3.5 Flash-Lite",
+    "slug": "gemini-3.5-flash-lite",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.5-live-translate-preview.md",
+    "target": "content/pages/models/gemini-3.5-live-translate-preview.md",
+    "title": "Gemini 3.5 Live translate",
+    "slug": "gemini-3.5-live-translate-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.5-transcribe.md",
+    "target": "content/pages/models/gemini-3.5-transcribe.md",
+    "title": "Gemini 3.5 Transcribe",
+    "slug": "gemini-3.5-transcribe",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.6-flash.md",
+    "target": "content/pages/models/gemini-3.6-flash.md",
+    "title": "Gemini 3.6 Flash",
+    "slug": "gemini-3.6-flash",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.7-flash.md",
+    "target": "content/pages/models/gemini-3.7-flash.md",
+    "title": "Gemini 3.7 Flash",
+    "slug": "gemini-3.7-flash",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.8-flash.md",
+    "target": "content/pages/models/gemini-3.8-flash.md",
+    "title": "Gemini 3.8 Flash",
+    "slug": "gemini-3.8-flash",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.8-flash-lite-tts.md",
+    "target": "content/pages/models/gemini-3.8-flash-lite-tts.md",
+    "title": "Gemini 3.8 Flash-Lite TTS",
+    "slug": "gemini-3.8-flash-lite-tts",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.8-flash-tts.md",
+    "target": "content/pages/models/gemini-3.8-flash-tts.md",
+    "title": "Gemini 3.8 Flash TTS",
+    "slug": "gemini-3.8-flash-tts",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.8-live.md",
+    "target": "content/pages/models/gemini-3.8-live.md",
+    "title": "Gemini 3.8 Live",
+    "slug": "gemini-3.8-live",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-3.8-live-extended-thinking.md",
+    "target": "content/pages/models/gemini-3.8-live-extended-thinking.md",
+    "title": "Gemini 3.8 Live Extended Thinking",
+    "slug": "gemini-3.8-live-extended-thinking",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-4-argon.md",
+    "target": "content/pages/models/gemini-4-argon.md",
+    "title": "Gemini 4 Argon",
+    "slug": "gemini-4-argon",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-4-carbon.md",
+    "target": "content/pages/models/gemini-4-carbon.md",
+    "title": "Gemini 4 Carbon",
+    "slug": "gemini-4-carbon",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-4-hydrogen.md",
+    "target": "content/pages/models/gemini-4-hydrogen.md",
+    "title": "Gemini 4 Hydrogen",
+    "slug": "gemini-4-hydrogen",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-4-live.md",
+    "target": "content/pages/models/gemini-4-live.md",
+    "title": "Gemini 4 Live",
+    "slug": "gemini-4-live",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-4-live-translate.md",
+    "target": "content/pages/models/gemini-4-live-translate.md",
+    "title": "Gemini 4 Live Translate",
+    "slug": "gemini-4-live-translate",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-4-neon.md",
+    "target": "content/pages/models/gemini-4-neon.md",
+    "title": "Gemini 4 Neon",
+    "slug": "gemini-4-neon",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-decision-1.md",
+    "target": "content/pages/models/gemini-decision-1.md",
+    "title": "Gemini Decision 1",
+    "slug": "gemini-decision-1",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-embedding-001.md",
+    "target": "content/pages/models/gemini-embedding-001.md",
+    "title": "Gemini Embedding model",
+    "slug": "gemini-embedding-001",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-embedding-2.md",
+    "target": "content/pages/models/gemini-embedding-2.md",
+    "title": "Gemini Embedding 2 model",
+    "slug": "gemini-embedding-2",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-embedding-2-preview.md",
+    "target": "content/pages/models/gemini-embedding-2-preview.md",
+    "title": "Gemini Embedding 2 preview model",
+    "slug": "gemini-embedding-2-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-nano-banana-2.1.md",
+    "target": "content/pages/models/gemini-nano-banana-2.1.md",
+    "title": "Gemini Nano Banana 2.1",
+    "slug": "gemini-nano-banana-2.1",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-nano-banana-3.md",
+    "target": "content/pages/models/gemini-nano-banana-3.md",
+    "title": "Gemini Nano Banana 3",
+    "slug": "gemini-nano-banana-3",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-omni-flash.md",
+    "target": "content/pages/models/gemini-omni-flash.md",
+    "title": "Gemini Omni Flash",
+    "slug": "gemini-omni-flash",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-robotics-er-1.5-preview.md",
+    "target": "content/pages/models/gemini-robotics-er-1.5-preview.md",
+    "title": "Gemini Robotics ER 1.5",
+    "slug": "gemini-robotics-er-1.5-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-robotics-er-1.6-preview.md",
+    "target": "content/pages/models/gemini-robotics-er-1.6-preview.md",
+    "title": "Gemini Robotics ER 1.6",
+    "slug": "gemini-robotics-er-1.6-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-robotics-er-2-preview.md",
+    "target": "content/pages/models/gemini-robotics-er-2-preview.md",
+    "title": "Gemini Robotics ER 2",
+    "slug": "gemini-robotics-er-2-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/gemini-robotics-er-2-streaming-preview.md",
+    "target": "content/pages/models/gemini-robotics-er-2-streaming-preview.md",
+    "title": "Gemini Robotics ER 2 streaming",
+    "slug": "gemini-robotics-er-2-streaming-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/genie-4.md",
+    "target": "content/pages/models/genie-4.md",
+    "title": "Genie 4",
+    "slug": "genie-4",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/imagen.md",
+    "target": "content/pages/models/imagen.md",
+    "title": "Imagen 4",
+    "slug": "imagen",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/lyria-3-clip-preview.md",
+    "target": "content/pages/models/lyria-3-clip-preview.md",
+    "title": "Lyria 3 Clip preview",
+    "slug": "lyria-3-clip-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/lyria-3-pro-preview.md",
+    "target": "content/pages/models/lyria-3-pro-preview.md",
+    "title": "Lyria 3 Pro preview",
+    "slug": "lyria-3-pro-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/lyria-3.5.md",
+    "target": "content/pages/models/lyria-3.5.md",
+    "title": "Lyria 3.5",
+    "slug": "lyria-3.5",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/lyria-realtime-exp.md",
+    "target": "content/pages/models/lyria-realtime-exp.md",
+    "title": "Lyria RealTime experimental",
+    "slug": "lyria-realtime-exp",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/veo-2.0-generate-001.md",
+    "target": "content/pages/models/veo-2.0-generate-001.md",
+    "title": "Veo 2.0",
+    "slug": "veo-2.0-generate-001",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/veo-3.1-generate-preview.md",
+    "target": "content/pages/models/veo-3.1-generate-preview.md",
+    "title": "Veo 3.1",
+    "slug": "veo-3.1-generate-preview",
+    "book": "models"
+  },
+  {
+    "staged": "staging/models/veo-3.1-lite-generate-preview.md",
+    "target": "content/pages/models/veo-3.1-lite-generate-preview.md",
+    "title": "Veo 3.1 Lite preview",
+    "slug": "veo-3.1-lite-generate-preview",
+    "book": "models"
+  }
+]

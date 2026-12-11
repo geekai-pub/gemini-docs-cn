@@ -1,0 +1,114 @@
+[
+  {
+    "staged": "staging/api/batch-api__update-generate-content-batch.md",
+    "target": "content/api-pages/batch-api/update-generate-content-batch.md",
+    "title": "更新内容批处理",
+    "slug": "batch-api/update-generate-content-batch",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/decisions.md",
+    "target": "content/api-pages/decisions.md",
+    "title": "决策概览",
+    "slug": "decisions",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/decisions__create-decision.md",
+    "target": "content/api-pages/decisions/create-decision.md",
+    "title": "创建决策",
+    "slug": "decisions/create-decision",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/environments__delete-environment.md",
+    "target": "content/api-pages/environments/delete-environment.md",
+    "title": "删除环境",
+    "slug": "environments/delete-environment",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/environments__get-environment-files.md",
+    "target": "content/api-pages/environments/get-environment-files.md",
+    "title": "获取环境文件列表",
+    "slug": "environments/get-environment-files",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/environments__start-environment-file-upload.md",
+    "target": "content/api-pages/environments/start-environment-file-upload.md",
+    "title": "开始上传环境文件",
+    "slug": "environments/start-environment-file-upload",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__documents.md",
+    "target": "content/api-pages/file-search/documents.md",
+    "title": "文件搜索文档概览",
+    "slug": "file-search/documents",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__documents__get-document.md",
+    "target": "content/api-pages/file-search/documents/get-document.md",
+    "title": "获取文档",
+    "slug": "file-search/documents/get-document",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__file-search-stores.md",
+    "target": "content/api-pages/file-search/file-search-stores.md",
+    "title": "文件搜索存储概览",
+    "slug": "file-search/file-search-stores",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/files__get-file.md",
+    "target": "content/api-pages/files/get-file.md",
+    "title": "获取文件",
+    "slug": "files/get-file",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/generate-content__create-token.md",
+    "target": "content/api-pages/generate-content/create-token.md",
+    "title": "创建临时令牌",
+    "slug": "generate-content/create-token",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/models.md",
+    "target": "content/api-pages/models.md",
+    "title": "模型服务概览",
+    "slug": "models",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/triggers__update-trigger.md",
+    "target": "content/api-pages/triggers/update-trigger.md",
+    "title": "更新触发器",
+    "slug": "triggers/update-trigger",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/voices__list-voices.md",
+    "target": "content/api-pages/voices/list-voices.md",
+    "title": "列出语音",
+    "slug": "voices/list-voices",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/webhooks__get-webhook.md",
+    "target": "content/api-pages/webhooks/get-webhook.md",
+    "title": "获取 Webhook",
+    "slug": "webhooks/get-webhook",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/webhooks__ping-webhook.md",
+    "target": "content/api-pages/webhooks/ping-webhook.md",
+    "title": "测试 Webhook",
+    "slug": "webhooks/ping-webhook",
+    "book": "api"
+  }
+]

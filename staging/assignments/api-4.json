@@ -1,0 +1,121 @@
+[
+  {
+    "staged": "staging/api/api-versions.md",
+    "target": "content/api-pages/api-versions.md",
+    "title": "API 版本",
+    "slug": "api-versions",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/batch-api.md",
+    "target": "content/api-pages/batch-api.md",
+    "title": "Batch API 概览",
+    "slug": "batch-api",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/batch-api__delete-batch.md",
+    "target": "content/api-pages/batch-api/delete-batch.md",
+    "title": "删除批处理任务",
+    "slug": "batch-api/delete-batch",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/batch-api__get-batch.md",
+    "target": "content/api-pages/batch-api/get-batch.md",
+    "title": "获取批处理任务",
+    "slug": "batch-api/get-batch",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/caching__update-cached-content.md",
+    "target": "content/api-pages/caching/update-cached-content.md",
+    "title": "更新缓存内容",
+    "slug": "caching/update-cached-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/credentials.md",
+    "target": "content/api-pages/credentials.md",
+    "title": "凭证概览",
+    "slug": "credentials",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/credentials__create-credential.md",
+    "target": "content/api-pages/credentials/create-credential.md",
+    "title": "创建凭证",
+    "slug": "credentials/create-credential",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/embeddings.md",
+    "target": "content/api-pages/embeddings.md",
+    "title": "嵌入概览",
+    "slug": "embeddings",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/embeddings__async-batch-embed-content.md",
+    "target": "content/api-pages/embeddings/async-batch-embed-content.md",
+    "title": "异步批量生成嵌入",
+    "slug": "embeddings/async-batch-embed-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__documents__list-documents.md",
+    "target": "content/api-pages/file-search/documents/list-documents.md",
+    "title": "列出文档",
+    "slug": "file-search/documents/list-documents",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__file-search-stores__upload-to-file-search-store.md",
+    "target": "content/api-pages/file-search/file-search-stores/upload-to-file-search-store.md",
+    "title": "上传到文件搜索存储",
+    "slug": "file-search/file-search-stores/upload-to-file-search-store",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/interactions-api__cancel-interaction-by-id.md",
+    "target": "content/api-pages/interactions-api/cancel-interaction-by-id.md",
+    "title": "取消交互",
+    "slug": "interactions-api/cancel-interaction-by-id",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/live-music.md",
+    "target": "content/api-pages/live-music.md",
+    "title": "Live Music API 概览",
+    "slug": "live-music",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/models__get-model.md",
+    "target": "content/api-pages/models/get-model.md",
+    "title": "获取模型",
+    "slug": "models/get-model",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/voices__create-voice.md",
+    "target": "content/api-pages/voices/create-voice.md",
+    "title": "创建语音",
+    "slug": "voices/create-voice",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/voices__delete-voice.md",
+    "target": "content/api-pages/voices/delete-voice.md",
+    "title": "删除语音",
+    "slug": "voices/delete-voice",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/webhooks__create-webhook.md",
+    "target": "content/api-pages/webhooks/create-webhook.md",
+    "title": "创建 Webhook",
+    "slug": "webhooks/create-webhook",
+    "book": "api"
+  }
+]

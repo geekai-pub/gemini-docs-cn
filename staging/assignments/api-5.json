@@ -1,0 +1,128 @@
+[
+  {
+    "staged": "staging/api/agents__list-agents.md",
+    "target": "content/api-pages/agents/list-agents.md",
+    "title": "列出智能体",
+    "slug": "agents/list-agents",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/batch-api__cancel-batch.md",
+    "target": "content/api-pages/batch-api/cancel-batch.md",
+    "title": "取消批处理任务",
+    "slug": "batch-api/cancel-batch",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/credentials__update-credential.md",
+    "target": "content/api-pages/credentials/update-credential.md",
+    "title": "更新凭证",
+    "slug": "credentials/update-credential",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/environments__create-environment.md",
+    "target": "content/api-pages/environments/create-environment.md",
+    "title": "创建环境",
+    "slug": "environments/create-environment",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/environments__list-environments.md",
+    "target": "content/api-pages/environments/list-environments.md",
+    "title": "列出环境",
+    "slug": "environments/list-environments",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__file-search-stores__create-file-search-store.md",
+    "target": "content/api-pages/file-search/file-search-stores/create-file-search-store.md",
+    "title": "创建文件搜索存储",
+    "slug": "file-search/file-search-stores/create-file-search-store",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__file-search-stores__import-file.md",
+    "target": "content/api-pages/file-search/file-search-stores/import-file.md",
+    "title": "导入文件",
+    "slug": "file-search/file-search-stores/import-file",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/generate-content.md",
+    "target": "content/api-pages/generate-content.md",
+    "title": "生成内容",
+    "slug": "generate-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/interactions-api__delete-interaction.md",
+    "target": "content/api-pages/interactions-api/delete-interaction.md",
+    "title": "删除交互",
+    "slug": "interactions-api/delete-interaction",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/interactions-api__get-interaction-by-id.md",
+    "target": "content/api-pages/interactions-api/get-interaction-by-id.md",
+    "title": "获取交互",
+    "slug": "interactions-api/get-interaction-by-id",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/live.md",
+    "target": "content/api-pages/live.md",
+    "title": "Live API 概览",
+    "slug": "live",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/models__list-models.md",
+    "target": "content/api-pages/models/list-models.md",
+    "title": "列出模型",
+    "slug": "models/list-models",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/tokens.md",
+    "target": "content/api-pages/tokens.md",
+    "title": "Token 计数概览",
+    "slug": "tokens",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/tokens__count-tokens.md",
+    "target": "content/api-pages/tokens/count-tokens.md",
+    "title": "计算 Token 数",
+    "slug": "tokens/count-tokens",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/triggers__create-trigger.md",
+    "target": "content/api-pages/triggers/create-trigger.md",
+    "title": "创建触发器",
+    "slug": "triggers/create-trigger",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/triggers__list-triggers.md",
+    "target": "content/api-pages/triggers/list-triggers.md",
+    "title": "列出触发器",
+    "slug": "triggers/list-triggers",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/webhooks.md",
+    "target": "content/api-pages/webhooks.md",
+    "title": "Webhooks 概览",
+    "slug": "webhooks",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/webhooks__rotate-signing-secret.md",
+    "target": "content/api-pages/webhooks/rotate-signing-secret.md",
+    "title": "轮换签名密钥",
+    "slug": "webhooks/rotate-signing-secret",
+    "book": "api"
+  }
+]

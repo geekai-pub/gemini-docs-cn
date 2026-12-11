@@ -1,0 +1,142 @@
+[
+  {
+    "staged": "staging/docs/ai-studio.md",
+    "target": "content/pages/ai-studio.md",
+    "title": "AI Studio 概览",
+    "slug": "ai-studio",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/audio.md",
+    "target": "content/pages/audio.md",
+    "title": "音频理解",
+    "slug": "audio",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/batch-api.md",
+    "target": "content/pages/batch-api.md",
+    "title": "Batch API",
+    "slug": "batch-api",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/embeddings.md",
+    "target": "content/pages/embeddings.md",
+    "title": "嵌入",
+    "slug": "embeddings",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/function-calling.md",
+    "target": "content/pages/function-calling.md",
+    "title": "函数调用",
+    "slug": "function-calling",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/google-ai-ultra-coding-app-interest.md",
+    "target": "content/pages/google-ai-ultra-coding-app-interest.md",
+    "title": "连接 Gemini 意向表",
+    "slug": "google-ai-ultra-coding-app-interest",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/langgraph-example.md",
+    "target": "content/pages/langgraph-example.md",
+    "title": "LangChain 与 LangGraph",
+    "slug": "langgraph-example",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__ephemeral-tokens.md",
+    "target": "content/pages/live-api/ephemeral-tokens.md",
+    "title": "Live 临时令牌",
+    "slug": "live-api/ephemeral-tokens",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__live-translate.md",
+    "target": "content/pages/live-api/live-translate.md",
+    "title": "Live 实时翻译",
+    "slug": "live-api/live-translate",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__thinking.md",
+    "target": "content/pages/live-api/thinking.md",
+    "title": "Live 思考",
+    "slug": "live-api/thinking",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/llama-index.md",
+    "target": "content/pages/llama-index.md",
+    "title": "LlamaIndex",
+    "slug": "llama-index",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/managed-agents-quickstart.md",
+    "target": "content/pages/managed-agents-quickstart.md",
+    "title": "托管智能体快速开始",
+    "slug": "managed-agents-quickstart",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/priority-inference.md",
+    "target": "content/pages/priority-inference.md",
+    "title": "优先推理",
+    "slug": "priority-inference",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/safety-guidance.md",
+    "target": "content/pages/safety-guidance.md",
+    "title": "安全指引",
+    "slug": "safety-guidance",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/structured-output.md",
+    "target": "content/pages/structured-output.md",
+    "title": "结构化输出",
+    "slug": "structured-output",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/troubleshoot-ai-studio.md",
+    "target": "content/pages/troubleshoot-ai-studio.md",
+    "title": "AI Studio 故障排查",
+    "slug": "troubleshoot-ai-studio",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/url-context.md",
+    "target": "content/pages/url-context.md",
+    "title": "URL 上下文",
+    "slug": "url-context",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/voice-replication.md",
+    "target": "content/pages/voice-replication.md",
+    "title": "语音复刻",
+    "slug": "voice-replication",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/whats-new-gemini-3.6.md",
+    "target": "content/pages/whats-new-gemini-3.6.md",
+    "title": "Gemini 3.6 与 3.5 Flash-Lite 新特性",
+    "slug": "whats-new-gemini-3.6",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/whats-new-gemini-4-hydrogen.md",
+    "target": "content/pages/whats-new-gemini-4-hydrogen.md",
+    "title": "Gemini 4 Hydrogen 新特性",
+    "slug": "whats-new-gemini-4-hydrogen",
+    "book": "docs"
+  }
+]

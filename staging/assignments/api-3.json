@@ -1,0 +1,114 @@
+[
+  {
+    "staged": "staging/api/agents__get-agent.md",
+    "target": "content/api-pages/agents/get-agent.md",
+    "title": "获取智能体",
+    "slug": "agents/get-agent",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/all-methods.md",
+    "target": "content/api-pages/all-methods.md",
+    "title": "全部方法",
+    "slug": "all-methods",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/caching__get-cached-content.md",
+    "target": "content/api-pages/caching/get-cached-content.md",
+    "title": "获取缓存内容",
+    "slug": "caching/get-cached-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/caching__list-cached-contents.md",
+    "target": "content/api-pages/caching/list-cached-contents.md",
+    "title": "列出缓存内容",
+    "slug": "caching/list-cached-contents",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/credentials__get-credential.md",
+    "target": "content/api-pages/credentials/get-credential.md",
+    "title": "获取凭证",
+    "slug": "credentials/get-credential",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/embeddings__batch-embed-contents.md",
+    "target": "content/api-pages/embeddings/batch-embed-contents.md",
+    "title": "批量生成嵌入",
+    "slug": "embeddings/batch-embed-contents",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__file-search-stores__get-file-search-store-operation.md",
+    "target": "content/api-pages/file-search/file-search-stores/get-file-search-store-operation.md",
+    "title": "获取存储操作状态",
+    "slug": "file-search/file-search-stores/get-file-search-store-operation",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__file-search-stores__get-file-search-store-upload-operation.md",
+    "target": "content/api-pages/file-search/file-search-stores/get-file-search-store-upload-operation.md",
+    "title": "获取上传操作状态",
+    "slug": "file-search/file-search-stores/get-file-search-store-upload-operation",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/files.md",
+    "target": "content/api-pages/files.md",
+    "title": "Files API 概览",
+    "slug": "files",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/files__register-files.md",
+    "target": "content/api-pages/files/register-files.md",
+    "title": "注册文件",
+    "slug": "files/register-files",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/generate-content__stream-generate-content.md",
+    "target": "content/api-pages/generate-content/stream-generate-content.md",
+    "title": "流式生成内容",
+    "slug": "generate-content/stream-generate-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/interactions-api__create-interaction.md",
+    "target": "content/api-pages/interactions-api/create-interaction.md",
+    "title": "创建交互",
+    "slug": "interactions-api/create-interaction",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/triggers__get-trigger.md",
+    "target": "content/api-pages/triggers/get-trigger.md",
+    "title": "获取触发器",
+    "slug": "triggers/get-trigger",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/triggers__run-trigger.md",
+    "target": "content/api-pages/triggers/run-trigger.md",
+    "title": "运行触发器",
+    "slug": "triggers/run-trigger",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/webhooks__delete-webhook.md",
+    "target": "content/api-pages/webhooks/delete-webhook.md",
+    "title": "删除 Webhook",
+    "slug": "webhooks/delete-webhook",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/webhooks__update-webhook.md",
+    "target": "content/api-pages/webhooks/update-webhook.md",
+    "title": "更新 Webhook",
+    "slug": "webhooks/update-webhook",
+    "book": "api"
+  }
+]

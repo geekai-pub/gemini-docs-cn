@@ -1,0 +1,142 @@
+[
+  {
+    "staged": "staging/docs/aistudio-fullstack.md",
+    "target": "content/pages/aistudio-fullstack.md",
+    "title": "全栈 Web 应用",
+    "slug": "aistudio-fullstack",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/api-key.md",
+    "target": "content/pages/api-key.md",
+    "title": "API 密钥",
+    "slug": "api-key",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/coding-agents.md",
+    "target": "content/pages/coding-agents.md",
+    "title": "编码智能体配置",
+    "slug": "coding-agents",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/custom-agents.md",
+    "target": "content/pages/custom-agents.md",
+    "title": "构建托管智能体",
+    "slug": "custom-agents",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/decisions-api.md",
+    "target": "content/pages/decisions-api.md",
+    "title": "决策 API",
+    "slug": "decisions-api",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/feedback-policies.md",
+    "target": "content/pages/feedback-policies.md",
+    "title": "反馈信息",
+    "slug": "feedback-policies",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/file-input-methods.md",
+    "target": "content/pages/file-input-methods.md",
+    "title": "文件输入方式",
+    "slug": "file-input-methods",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/genie-prompting.md",
+    "target": "content/pages/genie-prompting.md",
+    "title": "Genie 4 提示词指南",
+    "slug": "genie-prompting",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/interactions-breaking-changes-may-2026.md",
+    "target": "content/pages/interactions-breaking-changes-may-2026.md",
+    "title": "Interactions 破坏性变更（2026-05）",
+    "slug": "interactions-breaking-changes-may-2026",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api.md",
+    "target": "content/pages/live-api.md",
+    "title": "Live API 概览",
+    "slug": "live-api",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/live-api__capabilities.md",
+    "target": "content/pages/live-api/capabilities.md",
+    "title": "Live 能力",
+    "slug": "live-api/capabilities",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/logs-datasets.md",
+    "target": "content/pages/logs-datasets.md",
+    "title": "日志入门",
+    "slug": "logs-datasets",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/maps-grounding.md",
+    "target": "content/pages/maps-grounding.md",
+    "title": "Google 地图",
+    "slug": "maps-grounding",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/omni.md",
+    "target": "content/pages/omni.md",
+    "title": "Gemini Omni Flash",
+    "slug": "omni",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/pricing.md",
+    "target": "content/pages/pricing.md",
+    "title": "价格",
+    "slug": "pricing",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/rate-limits.md",
+    "target": "content/pages/rate-limits.md",
+    "title": "速率限制",
+    "slug": "rate-limits",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/robotics-streaming.md",
+    "target": "content/pages/robotics-streaming.md",
+    "title": "机器人流式处理",
+    "slug": "robotics-streaming",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/tools.md",
+    "target": "content/pages/tools.md",
+    "title": "工具概览",
+    "slug": "tools",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/usage-policies.md",
+    "target": "content/pages/usage-policies.md",
+    "title": "滥用监控",
+    "slug": "usage-policies",
+    "book": "docs"
+  },
+  {
+    "staged": "staging/docs/whats-new-gemini-4-carbon.md",
+    "target": "content/pages/whats-new-gemini-4-carbon.md",
+    "title": "Gemini 4 Carbon 新特性",
+    "slug": "whats-new-gemini-4-carbon",
+    "book": "docs"
+  }
+]

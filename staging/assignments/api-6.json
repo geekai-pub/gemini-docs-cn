@@ -1,0 +1,114 @@
+[
+  {
+    "staged": "staging/api/agents.md",
+    "target": "content/api-pages/agents.md",
+    "title": "智能体概览",
+    "slug": "agents",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/agents__delete-agent.md",
+    "target": "content/api-pages/agents/delete-agent.md",
+    "title": "删除智能体",
+    "slug": "agents/delete-agent",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/batch-api__async-batch-embed-content.md",
+    "target": "content/api-pages/batch-api/async-batch-embed-content.md",
+    "title": "异步批量生成嵌入",
+    "slug": "batch-api/async-batch-embed-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/batch-api__list-batches.md",
+    "target": "content/api-pages/batch-api/list-batches.md",
+    "title": "列出批处理任务",
+    "slug": "batch-api/list-batches",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/batch-api__update-embed-content-batch.md",
+    "target": "content/api-pages/batch-api/update-embed-content-batch.md",
+    "title": "更新嵌入批处理",
+    "slug": "batch-api/update-embed-content-batch",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/credentials__delete-credential.md",
+    "target": "content/api-pages/credentials/delete-credential.md",
+    "title": "删除凭证",
+    "slug": "credentials/delete-credential",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/embeddings__embed-content.md",
+    "target": "content/api-pages/embeddings/embed-content.md",
+    "title": "生成嵌入",
+    "slug": "embeddings/embed-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/environments__get-environment.md",
+    "target": "content/api-pages/environments/get-environment.md",
+    "title": "获取环境",
+    "slug": "environments/get-environment",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__file-search-stores__get-file-search-store.md",
+    "target": "content/api-pages/file-search/file-search-stores/get-file-search-store.md",
+    "title": "获取文件搜索存储",
+    "slug": "file-search/file-search-stores/get-file-search-store",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/file-search__file-search-stores__list-file-search-stores.md",
+    "target": "content/api-pages/file-search/file-search-stores/list-file-search-stores.md",
+    "title": "列出文件搜索存储",
+    "slug": "file-search/file-search-stores/list-file-search-stores",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/files__create-file.md",
+    "target": "content/api-pages/files/create-file.md",
+    "title": "创建文件",
+    "slug": "files/create-file",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/files__delete-file.md",
+    "target": "content/api-pages/files/delete-file.md",
+    "title": "删除文件",
+    "slug": "files/delete-file",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/generate-content__generate-content.md",
+    "target": "content/api-pages/generate-content/generate-content.md",
+    "title": "生成内容",
+    "slug": "generate-content/generate-content",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/interactions-api.md",
+    "target": "content/api-pages/interactions-api.md",
+    "title": "Interactions API 概览",
+    "slug": "interactions-api",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/triggers__list-trigger-executions.md",
+    "target": "content/api-pages/triggers/list-trigger-executions.md",
+    "title": "列出触发器执行记录",
+    "slug": "triggers/list-trigger-executions",
+    "book": "api"
+  },
+  {
+    "staged": "staging/api/voices.md",
+    "target": "content/api-pages/voices.md",
+    "title": "语音概览",
+    "slug": "voices",
+    "book": "api"
+  }
+]

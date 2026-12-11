@@ -1,0 +1,1055 @@
+{
+ "sections": [
+  {
+   "id": "start",
+   "title": "开始使用",
+   "items": [
+    {
+     "slug": "home",
+     "title": "概览",
+     "path": "/docs",
+     "source": "/docs.md",
+     "upstream_title": "Overview"
+    },
+    {
+     "slug": "get-started",
+     "title": "快速开始",
+     "path": "/docs/get-started",
+     "source": "/docs/get-started.md",
+     "upstream_title": "Get started"
+    },
+    {
+     "slug": "api-key",
+     "title": "API 密钥",
+     "path": "/docs/api-key",
+     "source": "/docs/api-key.md",
+     "upstream_title": "API keys"
+    },
+    {
+     "slug": "pricing",
+     "title": "价格",
+     "path": "/docs/pricing",
+     "source": "/docs/pricing.md",
+     "upstream_title": "Pricing"
+    },
+    {
+     "slug": "coding-agents",
+     "title": "编码智能体配置",
+     "path": "/docs/coding-agents",
+     "source": "/docs/coding-agents.md",
+     "upstream_title": "Coding agent setup"
+    },
+    {
+     "slug": "agent-setup-prompt",
+     "title": "智能体配置提示词",
+     "path": "/docs/agent-setup-prompt",
+     "source": "/docs/agent-setup-prompt.md",
+     "upstream_title": "Agent setup prompt"
+    },
+    {
+     "slug": "cli",
+     "title": "Gemini API CLI",
+     "path": "/docs/cli",
+     "source": "/docs/cli.md",
+     "upstream_title": "Gemini API CLI (`gemini-api`)"
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "title": "模型",
+   "items": [
+    {
+     "slug": "models",
+     "title": "全部模型",
+     "path": "/docs/models",
+     "source": "/docs/models.md",
+     "upstream_title": "All models"
+    },
+    {
+     "slug": "choosing-a-model",
+     "title": "选择模型",
+     "path": "/docs/choosing-a-model",
+     "source": "/docs/choosing-a-model.md",
+     "upstream_title": "Choosing a model"
+    },
+    {
+     "slug": "latest-model",
+     "title": "最新模型",
+     "path": "/docs/latest-model",
+     "source": "/docs/latest-model.md",
+     "upstream_title": "Latest Gemini models"
+    },
+    {
+     "slug": "whats-new-gemini-4-neon",
+     "title": "Gemini 4 Neon 新特性",
+     "path": "/docs/whats-new-gemini-4-neon",
+     "source": "/docs/whats-new-gemini-4-neon.md",
+     "upstream_title": "Gemini 4 Neon"
+    },
+    {
+     "slug": "whats-new-gemini-4-carbon",
+     "title": "Gemini 4 Carbon 新特性",
+     "path": "/docs/whats-new-gemini-4-carbon",
+     "source": "/docs/whats-new-gemini-4-carbon.md",
+     "upstream_title": "Gemini 4 Carbon"
+    },
+    {
+     "slug": "whats-new-gemini-4-hydrogen",
+     "title": "Gemini 4 Hydrogen 新特性",
+     "path": "/docs/whats-new-gemini-4-hydrogen",
+     "source": "/docs/whats-new-gemini-4-hydrogen.md",
+     "upstream_title": "Gemini 4 Hydrogen"
+    },
+    {
+     "slug": "whats-new-gemini-4-argon",
+     "title": "Gemini 4 Argon 新特性",
+     "path": "/docs/whats-new-gemini-4-argon",
+     "source": "/docs/whats-new-gemini-4-argon.md",
+     "upstream_title": "What's new in Gemini 4 Argon"
+    },
+    {
+     "slug": "whats-new-gemini-3.8",
+     "title": "Gemini 3.8 新特性",
+     "path": "/docs/whats-new-gemini-3.8",
+     "source": "/docs/whats-new-gemini-3.8.md",
+     "upstream_title": "What's new in Gemini 3.8"
+    },
+    {
+     "slug": "whats-new-gemini-3.7",
+     "title": "Gemini 3.7 新特性",
+     "path": "/docs/whats-new-gemini-3.7",
+     "source": "/docs/whats-new-gemini-3.7.md",
+     "upstream_title": "What's new in Gemini 3.7"
+    },
+    {
+     "slug": "whats-new-gemini-3.6",
+     "title": "Gemini 3.6 与 3.5 Flash-Lite 新特性",
+     "path": "/docs/whats-new-gemini-3.6",
+     "source": "/docs/whats-new-gemini-3.6.md",
+     "upstream_title": "What's new in Gemini 3.6 and 3.5 Flash-Lite"
+    },
+    {
+     "slug": "whats-new-gemini-3.5",
+     "title": "Gemini 3.5 新特性",
+     "path": "/docs/whats-new-gemini-3.5",
+     "source": "/docs/whats-new-gemini-3.5.md",
+     "upstream_title": "What's new in Gemini 3.5"
+    }
+   ]
+  },
+  {
+   "id": "capabilities",
+   "title": "核心能力",
+   "items": [
+    {
+     "slug": "text-generation",
+     "title": "文本生成",
+     "path": "/docs/text-generation",
+     "source": "/docs/text-generation.md",
+     "upstream_title": "Text"
+    },
+    {
+     "slug": "image-understanding",
+     "title": "图像理解",
+     "path": "/docs/image-understanding",
+     "source": "/docs/image-understanding.md",
+     "upstream_title": "Image — Image understanding"
+    },
+    {
+     "slug": "video",
+     "title": "视频概览",
+     "path": "/docs/video",
+     "source": "/docs/video.md",
+     "upstream_title": "Video — Video overview"
+    },
+    {
+     "slug": "video-understanding",
+     "title": "视频理解",
+     "path": "/docs/video-understanding",
+     "source": "/docs/video-understanding.md",
+     "upstream_title": "Video — Video understanding"
+    },
+    {
+     "slug": "document-processing",
+     "title": "文档理解",
+     "path": "/docs/document-processing",
+     "source": "/docs/document-processing.md",
+     "upstream_title": "Documents"
+    },
+    {
+     "slug": "audio",
+     "title": "音频理解",
+     "path": "/docs/audio",
+     "source": "/docs/audio.md",
+     "upstream_title": "Speech and audio — Audio understanding"
+    },
+    {
+     "slug": "thinking",
+     "title": "思考",
+     "path": "/docs/thinking",
+     "source": "/docs/thinking.md",
+     "upstream_title": "Thinking — Thinking"
+    },
+    {
+     "slug": "thought-signatures",
+     "title": "思考签名",
+     "path": "/docs/thought-signatures",
+     "source": "/docs/thought-signatures.md",
+     "upstream_title": "Thinking — Thought signatures"
+    },
+    {
+     "slug": "structured-output",
+     "title": "结构化输出",
+     "path": "/docs/structured-output",
+     "source": "/docs/structured-output.md",
+     "upstream_title": "Structured outputs"
+    },
+    {
+     "slug": "function-calling",
+     "title": "函数调用",
+     "path": "/docs/function-calling",
+     "source": "/docs/function-calling.md",
+     "upstream_title": "Function calling"
+    },
+    {
+     "slug": "long-context",
+     "title": "长上下文",
+     "path": "/docs/long-context",
+     "source": "/docs/long-context.md",
+     "upstream_title": "Long context"
+    },
+    {
+     "slug": "long-decode",
+     "title": "长解码",
+     "path": "/docs/long-decode",
+     "source": "/docs/long-decode.md",
+     "upstream_title": "Long decode"
+    },
+    {
+     "slug": "image-generation",
+     "title": "图像生成（Nano Banana）",
+     "path": "/docs/image-generation",
+     "source": "/docs/image-generation.md",
+     "upstream_title": "Nano Banana"
+    },
+    {
+     "slug": "imagen",
+     "title": "Imagen 图像生成",
+     "path": "/docs/imagen",
+     "source": "/docs/imagen.md",
+     "upstream_title": "Imagen"
+    },
+    {
+     "slug": "veo",
+     "title": "Veo 视频生成",
+     "path": "/docs/veo",
+     "source": "/docs/veo.md",
+     "upstream_title": "Veo"
+    },
+    {
+     "slug": "speech-generation",
+     "title": "文本转语音",
+     "path": "/docs/speech-generation",
+     "source": "/docs/speech-generation.md",
+     "upstream_title": "Text-to-speech — Overview"
+    },
+    {
+     "slug": "voice-design",
+     "title": "语音设计",
+     "path": "/docs/voice-design",
+     "source": "/docs/voice-design.md",
+     "upstream_title": "Text-to-speech — Voice design"
+    },
+    {
+     "slug": "voice-replication",
+     "title": "语音复刻",
+     "path": "/docs/voice-replication",
+     "source": "/docs/voice-replication.md",
+     "upstream_title": "Text-to-speech — Voice replication"
+    },
+    {
+     "slug": "voice-remixing",
+     "title": "语音混音",
+     "path": "/docs/voice-remixing",
+     "source": "/docs/voice-remixing.md",
+     "upstream_title": "Text-to-speech — Voice remixing"
+    },
+    {
+     "slug": "transcribe",
+     "title": "语音转写",
+     "path": "/docs/transcribe",
+     "source": "/docs/transcribe.md",
+     "upstream_title": "Transcribe"
+    },
+    {
+     "slug": "embeddings",
+     "title": "嵌入",
+     "path": "/docs/embeddings",
+     "source": "/docs/embeddings.md",
+     "upstream_title": "Embeddings"
+    },
+    {
+     "slug": "music-generation",
+     "title": "音乐生成",
+     "path": "/docs/music-generation",
+     "source": "/docs/music-generation.md",
+     "upstream_title": "Lyria 3.5 — Lyria 3.5 & Lyria Clip"
+    },
+    {
+     "slug": "realtime-music-generation",
+     "title": "实时音乐生成",
+     "path": "/docs/realtime-music-generation",
+     "source": "/docs/realtime-music-generation.md",
+     "upstream_title": "Lyria 3.5 — Lyria RealTime"
+    },
+    {
+     "slug": "lyria-prompt-guide",
+     "title": "Lyria 提示词指南",
+     "path": "/docs/lyria-prompt-guide",
+     "source": "/docs/lyria-prompt-guide.md",
+     "upstream_title": "Lyria 3.5 — Lyria prompt guide"
+    },
+    {
+     "slug": "omni",
+     "title": "Gemini Omni Flash",
+     "path": "/docs/omni",
+     "source": "/docs/omni.md",
+     "upstream_title": "Gemini Omni Flash"
+    },
+    {
+     "slug": "decisions-api",
+     "title": "决策 API",
+     "path": "/docs/decisions-api",
+     "source": "/docs/decisions-api.md",
+     "upstream_title": "Decisions"
+    },
+    {
+     "slug": "genie",
+     "title": "Genie 4 概览",
+     "path": "/docs/genie",
+     "source": "/docs/genie.md",
+     "upstream_title": "Genie 4 — Overview"
+    },
+    {
+     "slug": "genie-prompting",
+     "title": "Genie 4 提示词指南",
+     "path": "/docs/genie-prompting",
+     "source": "/docs/genie-prompting.md",
+     "upstream_title": "Genie 4 — Prompt guide"
+    },
+    {
+     "slug": "robotics-overview",
+     "title": "机器人概览",
+     "path": "/docs/robotics-overview",
+     "source": "/docs/robotics-overview.md",
+     "upstream_title": "Robotics — Overview"
+    },
+    {
+     "slug": "robotics-spatial",
+     "title": "机器人空间推理",
+     "path": "/docs/robotics-spatial",
+     "source": "/docs/robotics-spatial.md",
+     "upstream_title": "Robotics — Spatial reasoning"
+    },
+    {
+     "slug": "robotics-agentic",
+     "title": "机器人智能体视觉",
+     "path": "/docs/robotics-agentic",
+     "source": "/docs/robotics-agentic.md",
+     "upstream_title": "Robotics — Agentic vision"
+    },
+    {
+     "slug": "robotics-orchestration",
+     "title": "机器人任务编排",
+     "path": "/docs/robotics-orchestration",
+     "source": "/docs/robotics-orchestration.md",
+     "upstream_title": "Robotics — Task orchestration"
+    },
+    {
+     "slug": "robotics-streaming",
+     "title": "机器人流式处理",
+     "path": "/docs/robotics-streaming",
+     "source": "/docs/robotics-streaming.md",
+     "upstream_title": "Robotics — With streaming"
+    },
+    {
+     "slug": "robotics-video-progress",
+     "title": "机器人视频理解",
+     "path": "/docs/robotics-video-progress",
+     "source": "/docs/robotics-video-progress.md",
+     "upstream_title": "Robotics — Video understanding"
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "智能体",
+   "items": [
+    {
+     "slug": "agents",
+     "title": "智能体概览",
+     "path": "/docs/agents",
+     "source": "/docs/agents.md",
+     "upstream_title": "Overview"
+    },
+    {
+     "slug": "managed-agents-quickstart",
+     "title": "托管智能体快速开始",
+     "path": "/docs/managed-agents-quickstart",
+     "source": "/docs/managed-agents-quickstart.md",
+     "upstream_title": "Quickstart"
+    },
+    {
+     "slug": "antigravity-agent",
+     "title": "Antigravity 智能体",
+     "path": "/docs/antigravity-agent",
+     "source": "/docs/antigravity-agent.md",
+     "upstream_title": "Antigravity agent"
+    },
+    {
+     "slug": "custom-agents",
+     "title": "构建托管智能体",
+     "path": "/docs/custom-agents",
+     "source": "/docs/custom-agents.md",
+     "upstream_title": "Building managed agents"
+    },
+    {
+     "slug": "agent-environment",
+     "title": "智能体环境",
+     "path": "/docs/agent-environment",
+     "source": "/docs/agent-environment.md",
+     "upstream_title": "Environments"
+    },
+    {
+     "slug": "agent-credentials",
+     "title": "智能体凭证",
+     "path": "/docs/agent-credentials",
+     "source": "/docs/agent-credentials.md",
+     "upstream_title": "Credentials"
+    },
+    {
+     "slug": "agent-hooks",
+     "title": "智能体钩子",
+     "path": "/docs/agent-hooks",
+     "source": "/docs/agent-hooks.md",
+     "upstream_title": "Hooks"
+    },
+    {
+     "slug": "deep-research",
+     "title": "Deep Research 智能体",
+     "path": "/docs/deep-research",
+     "source": "/docs/deep-research.md",
+     "upstream_title": "Deep Research agent"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "工具",
+   "items": [
+    {
+     "slug": "tools",
+     "title": "工具概览",
+     "path": "/docs/tools",
+     "source": "/docs/tools.md",
+     "upstream_title": "Overview"
+    },
+    {
+     "slug": "google-search",
+     "title": "Google 搜索",
+     "path": "/docs/google-search",
+     "source": "/docs/google-search.md",
+     "upstream_title": "Google Search"
+    },
+    {
+     "slug": "maps-grounding",
+     "title": "Google 地图",
+     "path": "/docs/maps-grounding",
+     "source": "/docs/maps-grounding.md",
+     "upstream_title": "Google Maps"
+    },
+    {
+     "slug": "code-execution",
+     "title": "代码执行",
+     "path": "/docs/code-execution",
+     "source": "/docs/code-execution.md",
+     "upstream_title": "Code execution"
+    },
+    {
+     "slug": "url-context",
+     "title": "URL 上下文",
+     "path": "/docs/url-context",
+     "source": "/docs/url-context.md",
+     "upstream_title": "URL context"
+    },
+    {
+     "slug": "computer-use",
+     "title": "计算机使用",
+     "path": "/docs/computer-use",
+     "source": "/docs/computer-use.md",
+     "upstream_title": "Computer use"
+    },
+    {
+     "slug": "file-search",
+     "title": "文件搜索",
+     "path": "/docs/file-search",
+     "source": "/docs/file-search.md",
+     "upstream_title": "File search"
+    },
+    {
+     "slug": "tool-retrieval",
+     "title": "工具检索",
+     "path": "/docs/tool-retrieval",
+     "source": "/docs/tool-retrieval.md",
+     "upstream_title": "Tool retrieval"
+    },
+    {
+     "slug": "tool-combination",
+     "title": "工具组合与函数调用",
+     "path": "/docs/tool-combination",
+     "source": "/docs/tool-combination.md",
+     "upstream_title": "Combine tools and function calling"
+    }
+   ]
+  },
+  {
+   "id": "live",
+   "title": "Live API",
+   "items": [
+    {
+     "slug": "live-api",
+     "title": "Live API 概览",
+     "path": "/docs/live-api",
+     "source": "/docs/live-api.md",
+     "upstream_title": "Live"
+    },
+    {
+     "slug": "live-api/live-translate",
+     "title": "Live 实时翻译",
+     "path": "/docs/live-api/live-translate",
+     "source": "/docs/live-api/live-translate.md",
+     "upstream_title": "Live translate"
+    },
+    {
+     "slug": "live-api/get-started-sdk",
+     "title": "Live 开始（GenAI SDK）",
+     "path": "/docs/live-api/get-started-sdk",
+     "source": "/docs/live-api/get-started-sdk.md",
+     "upstream_title": "Get started — Using GenAI SDK"
+    },
+    {
+     "slug": "live-api/get-started-websocket",
+     "title": "Live 开始（WebSocket）",
+     "path": "/docs/live-api/get-started-websocket",
+     "source": "/docs/live-api/get-started-websocket.md",
+     "upstream_title": "Get started — Using WebSockets"
+    },
+    {
+     "slug": "live-api/capabilities",
+     "title": "Live 能力",
+     "path": "/docs/live-api/capabilities",
+     "source": "/docs/live-api/capabilities.md",
+     "upstream_title": "Capabilities"
+    },
+    {
+     "slug": "live-api/thinking",
+     "title": "Live 思考",
+     "path": "/docs/live-api/thinking",
+     "source": "/docs/live-api/thinking.md",
+     "upstream_title": "Thinking"
+    },
+    {
+     "slug": "live-api/live-transcribe",
+     "title": "Live 实时转写",
+     "path": "/docs/live-api/live-transcribe",
+     "source": "/docs/live-api/live-transcribe.md",
+     "upstream_title": "Live transcription"
+    },
+    {
+     "slug": "live-api/tools",
+     "title": "Live 工具调用",
+     "path": "/docs/live-api/tools",
+     "source": "/docs/live-api/tools.md",
+     "upstream_title": "Tool use"
+    },
+    {
+     "slug": "live-api/session-management",
+     "title": "Live 会话管理",
+     "path": "/docs/live-api/session-management",
+     "source": "/docs/live-api/session-management.md",
+     "upstream_title": "Session management"
+    },
+    {
+     "slug": "live-api/ephemeral-tokens",
+     "title": "Live 临时令牌",
+     "path": "/docs/live-api/ephemeral-tokens",
+     "source": "/docs/live-api/ephemeral-tokens.md",
+     "upstream_title": "Ephemeral tokens"
+    },
+    {
+     "slug": "live-api/best-practices",
+     "title": "Live 最佳实践",
+     "path": "/docs/live-api/best-practices",
+     "source": "/docs/live-api/best-practices.md",
+     "upstream_title": "Best practices"
+    }
+   ]
+  },
+  {
+   "id": "optimization",
+   "title": "优化",
+   "items": [
+    {
+     "slug": "optimization",
+     "title": "优化概览",
+     "path": "/docs/optimization",
+     "source": "/docs/optimization.md",
+     "upstream_title": "Overview"
+    },
+    {
+     "slug": "batch-api",
+     "title": "Batch API",
+     "path": "/docs/batch-api",
+     "source": "/docs/batch-api.md",
+     "upstream_title": "Batch API"
+    },
+    {
+     "slug": "webhooks",
+     "title": "Webhooks",
+     "path": "/docs/webhooks",
+     "source": "/docs/webhooks.md",
+     "upstream_title": "Webhooks"
+    },
+    {
+     "slug": "flex-inference",
+     "title": "Flex 推理",
+     "path": "/docs/flex-inference",
+     "source": "/docs/flex-inference.md",
+     "upstream_title": "Flex inference"
+    },
+    {
+     "slug": "priority-inference",
+     "title": "优先推理",
+     "path": "/docs/priority-inference",
+     "source": "/docs/priority-inference.md",
+     "upstream_title": "Priority inference"
+    },
+    {
+     "slug": "caching",
+     "title": "上下文缓存",
+     "path": "/docs/caching",
+     "source": "/docs/caching.md",
+     "upstream_title": "Context caching"
+    }
+   ]
+  },
+  {
+   "id": "guides",
+   "title": "指南",
+   "items": [
+    {
+     "slug": "interactions-overview",
+     "title": "Interactions API",
+     "path": "/docs/interactions-overview",
+     "source": "/docs/interactions-overview.md",
+     "upstream_title": "Interactions API"
+    },
+    {
+     "slug": "streaming",
+     "title": "流式输出",
+     "path": "/docs/streaming",
+     "source": "/docs/streaming.md",
+     "upstream_title": "Streaming"
+    },
+    {
+     "slug": "background-execution",
+     "title": "后台执行",
+     "path": "/docs/background-execution",
+     "source": "/docs/background-execution.md",
+     "upstream_title": "Background execution"
+    },
+    {
+     "slug": "mid-conversation-instructions",
+     "title": "对话中系统指令",
+     "path": "/docs/mid-conversation-instructions",
+     "source": "/docs/mid-conversation-instructions.md",
+     "upstream_title": "Mid-conversation system instructions"
+    },
+    {
+     "slug": "file-input-methods",
+     "title": "文件输入方式",
+     "path": "/docs/file-input-methods",
+     "source": "/docs/file-input-methods.md",
+     "upstream_title": "File input — Input methods"
+    },
+    {
+     "slug": "files",
+     "title": "Files API",
+     "path": "/docs/files",
+     "source": "/docs/files.md",
+     "upstream_title": "File input — Files API"
+    },
+    {
+     "slug": "openai",
+     "title": "OpenAI 兼容",
+     "path": "/docs/openai",
+     "source": "/docs/openai.md",
+     "upstream_title": "OpenAI compatibility"
+    },
+    {
+     "slug": "media-resolution",
+     "title": "媒体分辨率",
+     "path": "/docs/media-resolution",
+     "source": "/docs/media-resolution.md",
+     "upstream_title": "Media resolution"
+    },
+    {
+     "slug": "tokens",
+     "title": "Token 计数",
+     "path": "/docs/tokens",
+     "source": "/docs/tokens.md",
+     "upstream_title": "Token counting"
+    },
+    {
+     "slug": "prompting-strategies",
+     "title": "提示词工程",
+     "path": "/docs/prompting-strategies",
+     "source": "/docs/prompting-strategies.md",
+     "upstream_title": "Prompt engineering"
+    }
+   ]
+  },
+  {
+   "id": "logs-safety",
+   "title": "日志与安全",
+   "items": [
+    {
+     "slug": "logs-datasets",
+     "title": "日志入门",
+     "path": "/docs/logs-datasets",
+     "source": "/docs/logs-datasets.md",
+     "upstream_title": "Logs — Get started with logs"
+    },
+    {
+     "slug": "logs-policy",
+     "title": "日志与数据共享",
+     "path": "/docs/logs-policy",
+     "source": "/docs/logs-policy.md",
+     "upstream_title": "Logs — Data logs and sharing"
+    },
+    {
+     "slug": "safety-settings",
+     "title": "安全设置",
+     "path": "/docs/safety-settings",
+     "source": "/docs/safety-settings.md",
+     "upstream_title": "Safety — Safety settings"
+    },
+    {
+     "slug": "safety-guidance",
+     "title": "安全指引",
+     "path": "/docs/safety-guidance",
+     "source": "/docs/safety-guidance.md",
+     "upstream_title": "Safety — Safety guidance"
+    }
+   ]
+  },
+  {
+   "id": "frameworks",
+   "title": "框架集成",
+   "items": [
+    {
+     "slug": "langgraph-example",
+     "title": "LangChain 与 LangGraph",
+     "path": "/docs/langgraph-example",
+     "source": "/docs/langgraph-example.md",
+     "upstream_title": "Frameworks — LangChain & LangGraph"
+    },
+    {
+     "slug": "crewai-example",
+     "title": "CrewAI",
+     "path": "/docs/crewai-example",
+     "source": "/docs/crewai-example.md",
+     "upstream_title": "Frameworks — CrewAI"
+    },
+    {
+     "slug": "llama-index",
+     "title": "LlamaIndex",
+     "path": "/docs/llama-index",
+     "source": "/docs/llama-index.md",
+     "upstream_title": "Frameworks — LlamaIndex"
+    },
+    {
+     "slug": "vercel-ai-sdk-example",
+     "title": "Vercel AI SDK",
+     "path": "/docs/vercel-ai-sdk-example",
+     "source": "/docs/vercel-ai-sdk-example.md",
+     "upstream_title": "Frameworks — Vercel AI SDK"
+    },
+    {
+     "slug": "temporal-example",
+     "title": "Temporal",
+     "path": "/docs/temporal-example",
+     "source": "/docs/temporal-example.md",
+     "upstream_title": "Frameworks — Temporal"
+    }
+   ]
+  },
+  {
+   "id": "studio",
+   "title": "Google AI Studio",
+   "items": [
+    {
+     "slug": "ai-studio",
+     "title": "AI Studio 概览",
+     "path": "/docs/ai-studio",
+     "source": "/docs/ai-studio.md",
+     "upstream_title": "Overview"
+    },
+    {
+     "slug": "ai-studio-quickstart",
+     "title": "Playground 快速开始",
+     "path": "/docs/ai-studio-quickstart",
+     "source": "/docs/ai-studio-quickstart.md",
+     "upstream_title": "Playground quickstart"
+    },
+    {
+     "slug": "aistudio-agents",
+     "title": "AI Studio 智能体",
+     "path": "/docs/aistudio-agents",
+     "source": "/docs/aistudio-agents.md",
+     "upstream_title": "Agents in AI Studio"
+    },
+    {
+     "slug": "aistudio-build-mode",
+     "title": "构建应用概览",
+     "path": "/docs/aistudio-build-mode",
+     "source": "/docs/aistudio-build-mode.md",
+     "upstream_title": "Build apps — Overview"
+    },
+    {
+     "slug": "aistudio-fullstack",
+     "title": "全栈 Web 应用",
+     "path": "/docs/aistudio-fullstack",
+     "source": "/docs/aistudio-fullstack.md",
+     "upstream_title": "Build apps — Full-stack web apps"
+    },
+    {
+     "slug": "aistudio-android",
+     "title": "Android 应用",
+     "path": "/docs/aistudio-android",
+     "source": "/docs/aistudio-android.md",
+     "upstream_title": "Build apps — Android apps"
+    },
+    {
+     "slug": "aistudio-deploying",
+     "title": "发布应用",
+     "path": "/docs/aistudio-deploying",
+     "source": "/docs/aistudio-deploying.md",
+     "upstream_title": "Build apps — Publish your app"
+    },
+    {
+     "slug": "aistudio-custom-domains",
+     "title": "自定义域名",
+     "path": "/docs/aistudio-custom-domains",
+     "source": "/docs/aistudio-custom-domains.md",
+     "upstream_title": "Build apps — Custom domains"
+    },
+    {
+     "slug": "google-ai-plans",
+     "title": "Google AI 套餐",
+     "path": "/docs/google-ai-plans",
+     "source": "/docs/google-ai-plans.md",
+     "upstream_title": "Plans and access — Google AI plans"
+    },
+    {
+     "slug": "google-ai-plan-in-other-apps",
+     "title": "编码智能体中的 Google AI Ultra",
+     "path": "/docs/google-ai-plan-in-other-apps",
+     "source": "/docs/google-ai-plan-in-other-apps.md",
+     "upstream_title": "Plans and access — Google AI Ultra in coding agents"
+    },
+    {
+     "slug": "google-ai-ultra-coding-app-interest",
+     "title": "连接 Gemini 意向表",
+     "path": "/docs/google-ai-ultra-coding-app-interest",
+     "source": "/docs/google-ai-ultra-coding-app-interest.md",
+     "upstream_title": "Plans and access — Connect with Gemini interest form"
+    },
+    {
+     "slug": "workspace",
+     "title": "Google Workspace 访问",
+     "path": "/docs/workspace",
+     "source": "/docs/workspace.md",
+     "upstream_title": "Plans and access — Google Workspace access"
+    },
+    {
+     "slug": "troubleshoot-ai-studio",
+     "title": "AI Studio 故障排查",
+     "path": "/docs/troubleshoot-ai-studio",
+     "source": "/docs/troubleshoot-ai-studio.md",
+     "upstream_title": "Troubleshoot AI Studio"
+    },
+    {
+     "slug": "learnlm",
+     "title": "LearnLM",
+     "path": "/docs/learnlm",
+     "source": "/docs/learnlm.md",
+     "upstream_title": "Try out LearnLM"
+    }
+   ]
+  },
+  {
+   "id": "resources",
+   "title": "资源",
+   "items": [
+    {
+     "slug": "changelog",
+     "title": "发布说明",
+     "path": "/docs/changelog",
+     "source": "/docs/changelog.md",
+     "upstream_title": "Release notes"
+    },
+    {
+     "slug": "deprecations",
+     "title": "弃用",
+     "path": "/docs/deprecations",
+     "source": "/docs/deprecations.md",
+     "upstream_title": "Deprecations"
+    },
+    {
+     "slug": "libraries",
+     "title": "库",
+     "path": "/docs/libraries",
+     "source": "/docs/libraries.md",
+     "upstream_title": "Libraries"
+    },
+    {
+     "slug": "migrate",
+     "title": "迁移到 GenAI SDK",
+     "path": "/docs/migrate",
+     "source": "/docs/migrate.md",
+     "upstream_title": "Migration — To GenAI SDK"
+    },
+    {
+     "slug": "migrate-to-interactions",
+     "title": "迁移到 Interactions API",
+     "path": "/docs/migrate-to-interactions",
+     "source": "/docs/migrate-to-interactions.md",
+     "upstream_title": "Migration — To Interactions API"
+    },
+    {
+     "slug": "interactions-breaking-changes-may-2026",
+     "title": "Interactions 破坏性变更（2026-05）",
+     "path": "/docs/interactions-breaking-changes-may-2026",
+     "source": "/docs/interactions-breaking-changes-may-2026.md",
+     "upstream_title": "Migration — Interactions breaking changes (May 2026)"
+    },
+    {
+     "slug": "rate-limits",
+     "title": "速率限制",
+     "path": "/docs/rate-limits",
+     "source": "/docs/rate-limits.md",
+     "upstream_title": "Rate limits"
+    },
+    {
+     "slug": "billing",
+     "title": "计费信息",
+     "path": "/docs/billing",
+     "source": "/docs/billing.md",
+     "upstream_title": "Billing info"
+    },
+    {
+     "slug": "verification",
+     "title": "项目与账号验证",
+     "path": "/docs/verification",
+     "source": "/docs/verification.md",
+     "upstream_title": "Project and account verification"
+    },
+    {
+     "slug": "troubleshooting",
+     "title": "API 故障排查",
+     "path": "/docs/troubleshooting",
+     "source": "/docs/troubleshooting.md",
+     "upstream_title": "API troubleshooting"
+    },
+    {
+     "slug": "api-errors",
+     "title": "API 错误",
+     "path": "/docs/api-errors",
+     "source": "/docs/api-errors.md",
+     "upstream_title": "API errors"
+    },
+    {
+     "slug": "partner-integration",
+     "title": "合作伙伴与库集成",
+     "path": "/docs/partner-integration",
+     "source": "/docs/partner-integration.md",
+     "upstream_title": "Partner and library integrations"
+    },
+    {
+     "slug": "migrate-to-cloud",
+     "title": "Gemini Enterprise Agent Platform",
+     "path": "/docs/migrate-to-cloud",
+     "source": "/docs/migrate-to-cloud.md",
+     "upstream_title": "Google Cloud Platform — Gemini Enterprise Agent Platform Gemini API"
+    },
+    {
+     "slug": "oauth",
+     "title": "OAuth 认证",
+     "path": "/docs/oauth",
+     "source": "/docs/oauth.md",
+     "upstream_title": "Google Cloud Platform — OAuth authentication"
+    },
+    {
+     "slug": "terms",
+     "title": "服务条款",
+     "path": "/docs/terms",
+     "source": "/docs/terms.md",
+     "upstream_title": "Terms of service"
+    },
+    {
+     "slug": "terms-archive",
+     "title": "历史服务条款",
+     "path": "/docs/terms-archive",
+     "source": "/docs/terms-archive/index.md",
+     "upstream_title": "Additional Terms of Service archive"
+    }
+   ]
+  },
+  {
+   "id": "policies",
+   "title": "政策",
+   "items": [
+    {
+     "slug": "available-regions",
+     "title": "可用地区",
+     "path": "/docs/available-regions",
+     "source": "/docs/available-regions.md",
+     "upstream_title": "Available regions"
+    },
+    {
+     "slug": "usage-policies",
+     "title": "滥用监控",
+     "path": "/docs/usage-policies",
+     "source": "/docs/usage-policies.md",
+     "upstream_title": "Abuse monitoring"
+    },
+    {
+     "slug": "feedback-policies",
+     "title": "反馈信息",
+     "path": "/docs/feedback-policies",
+     "source": "/docs/feedback-policies.md",
+     "upstream_title": "Feedback information"
+    },
+    {
+     "slug": "documentation-policy",
+     "title": "文档政策",
+     "path": "/docs/documentation-policy",
+     "source": "/docs/documentation-policy.md",
+     "upstream_title": "Documentation policy"
+    }
+   ]
+  }
+ ]
+}
