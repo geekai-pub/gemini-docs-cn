@@ -1,0 +1,19 @@
+--- upstream/previous/docs__changelog
++++ upstream/current/docs__changelog
+@@ -7,6 +7,16 @@
+ # Release notes
+ 
+ This page documents updates to the Gemini API.
++
++## December 11, 2026  {% id="12-11-2026" %}
++
++*   **Upcoming Gemini 4 prompt caching updates and pricing changes (effective
++    January 12, 2027)**: Starting January 12, 2027, cache writes on all Gemini
++    4 models cost 1.25x your service tier's base input rate. In exchange,
++    prompt caching becomes more predictable with a default minimum 5-minute TTL
++    for the 95% read discount (0.05x). See
++    [Upcoming Gemini 4 caching and pricing changes](/docs/caching#gemini-4-caching-pricing-changes)
++    for details and how to opt out ahead of time.
+ 
+ ## December 10, 2026  {% id="12-10-2026" %}
+ 

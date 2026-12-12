@@ -1,0 +1,78 @@
+--- upstream/previous/api__batch-api
++++ upstream/current/api__batch-api
+@@ -952,6 +952,10 @@
+ 
+   {% /details %}
+ 
++  **languageCode**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this audio segment (e.g. "en", "es"). Populated automatically in `VERBATIM` transcription mode.
++
+   {% /details %}
+ 
+   {% details %}
+@@ -1807,6 +1811,10 @@
+   Optional. End offset in time of the word relative to the start of the audio.
+ 
+   {% /details %}
++
++  **languageCode**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this audio segment (e.g. "en", "es"). Populated automatically in `VERBATIM` transcription mode.
+ 
+   {% /details %}
+ 
+@@ -3157,6 +3165,31 @@
+ 
+   - Safety identifiers from aggregators: Use the key `safety_identifier` (e.g. `{"safety_identifier": "user_session_123"}`)
+ 
++  {% details %}
++  {% summary %}
++  **cacheControl**: `RequestCacheControl`
++
++  Optional. Request-level prefix caching controls. When omitted, the project or platform default applies. Cannot be combined with `cached_content` unless `mode` is `OFF` (returns `INVALID_ARGUMENT`).
++
++  {% /summary %}
++
++  {% details %}
++  {% summary %}
++  **mode**: {% mark %}required{% /mark %} `string enum`
++
++  Request-level prefix caching mode. Omitting `cache_control` applies the project or platform default.
++
++  {% /summary %}
++
++  Possible values:
++
++  - `MODE_UNSPECIFIED`: Unspecified caching mode. Set `mode` explicitly when `cache_control` is provided on the request.
++  - `OFF`: Disables all cache writes for this request while still allowing cached-read lookups.
++
++  {% /details %}
++
++  {% /details %}
++
+   {% /details %}
+ 
+   **metadata**: `object`
+@@ -4070,6 +4103,10 @@
+   Optional. End offset in time of the word relative to the start of the audio.
+ 
+   {% /details %}
++
++  **languageCode**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this audio segment (e.g. "en", "es"). Populated automatically in `VERBATIM` transcription mode.
+ 
+   {% /details %}
+ 
+@@ -5122,6 +5159,10 @@
+ 
+   {% /details %}
+ 
++  **languageCode**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this audio segment (e.g. "en", "es"). Populated automatically in `VERBATIM` transcription mode.
++
+   {% /details %}
+ 
+   {% details %}

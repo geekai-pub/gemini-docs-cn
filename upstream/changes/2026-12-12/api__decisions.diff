@@ -1,0 +1,266 @@
+--- upstream/previous/api__decisions
++++ upstream/current/api__decisions
+@@ -456,6 +456,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -494,6 +498,10 @@
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
+ 
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -686,6 +694,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -724,6 +736,10 @@
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
+ 
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -957,6 +973,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -995,6 +1015,10 @@
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
+ 
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -1187,6 +1211,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -1224,6 +1252,10 @@
+   **speaker**: `string`
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
++
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
+ 
+   **start_index**: `integer`
+ 
+@@ -1484,6 +1516,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -1522,6 +1558,10 @@
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
+ 
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -1714,6 +1754,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -1752,6 +1796,10 @@
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
+ 
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -1983,6 +2031,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -2021,6 +2073,10 @@
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
+ 
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -2213,6 +2269,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -2250,6 +2310,10 @@
+   **speaker**: `string`
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
++
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
+ 
+   **start_index**: `integer`
+ 
+@@ -2507,6 +2571,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -2545,6 +2613,10 @@
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
+ 
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -2737,6 +2809,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -2774,6 +2850,10 @@
+   **speaker**: `string`
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
++
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
+ 
+   **start_index**: `integer`
+ 
+@@ -3010,6 +3090,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -3048,6 +3132,10 @@
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
+ 
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -3240,6 +3328,10 @@
+ 
+   The title of the URL.
+ 
++  **image_url**: `string`
++
++  The URL of the image from the source used for grounding.
++
+   **start_index**: `integer`
+ 
+   Start of segment of the response that is attributed to this source. Index indicates the start of the segment, measured in bytes.
+@@ -3277,6 +3369,10 @@
+   **speaker**: `string`
+ 
+   Optional. Speaker label for this word (e.g. "spk_1", "spk_2"). Present when diarization_mode is set in TranscriptionConfig.
++
++  **language_code**: `string`
++
++  Optional. Represents the [IETF BCP-47](https://en.wikipedia.org/wiki/IETF_language_tag) language code of the detected language for this word or segment (e.g. "en", "es"). Populated automatically in `verbatim` transcription mode.
+ 
+   **start_index**: `integer`
+ 

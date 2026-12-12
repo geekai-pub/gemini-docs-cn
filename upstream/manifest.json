@@ -1,0 +1,2406 @@
+{
+  "version": 1,
+  "pages": {
+    "docs:home": {
+      "sha256": "472014874cb86e5b4666390a59edf8997fefc8e93df478fd31b1c2283bd67651",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs.md",
+      "snapshot": "upstream/src/docs.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:get-started": {
+      "sha256": "36be5901d51dab5b9a5ce128594e79400aa132d0efcb43900012bef19f58024a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/get-started.md",
+      "snapshot": "upstream/src/docs/get-started.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:api-key": {
+      "sha256": "dca49ec38799dab6e17e6406291d617a05f5cfbe81966f171bc73e6c5ad60c86",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/api-key.md",
+      "snapshot": "upstream/src/docs/api-key.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:pricing": {
+      "sha256": "67972ed3c51956a349d29d6b90467f875a23e776657930753cd12a8b93bf6602",
+      "fetched_at": "2026-12-12T15:22:13+00:00",
+      "source_url": "https://aistudio.google.com/docs/pricing.md",
+      "snapshot": "upstream/snapshots/docs/pricing.md",
+      "kind": "md"
+    },
+    "docs:coding-agents": {
+      "sha256": "bb25f8a0892f6914c0cc26968cdf0aa76a2b2160bccf7f646135851414517608",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/coding-agents.md",
+      "snapshot": "upstream/src/docs/coding-agents.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:agent-setup-prompt": {
+      "sha256": "6a22b776700e0d56ffa66dc1b41e31840a2ed251e7f1675d0474e0f7ed6afdf9",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/agent-setup-prompt.md",
+      "snapshot": "upstream/src/docs/agent-setup-prompt.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:cli": {
+      "sha256": "12fb4026673080b335ce803444522eabc7980cf66631ec5936a0d016cc895641",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/cli.md",
+      "snapshot": "upstream/src/docs/cli.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models": {
+      "sha256": "907479aca8acf021c71f33e13e35f320f8d0f063137be778f293aefda9eb059e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models.md",
+      "snapshot": "upstream/src/docs/models.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:choosing-a-model": {
+      "sha256": "f2b130d061a0b4102cebea8af2d9715db3668085754456f0ffebc5d673ab8baf",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/choosing-a-model.md",
+      "snapshot": "upstream/src/docs/choosing-a-model.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:latest-model": {
+      "sha256": "2e7184c224cf61ecec16ea7d980d5806250a2161f7ff33154f257a68ac2ee8f1",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/latest-model.md",
+      "snapshot": "upstream/src/docs/latest-model.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:whats-new-gemini-4-neon": {
+      "sha256": "bdad882d34d2c31572acba8fce1c837ae12498e6ee9b4a115261c63743e39abb",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-neon.md",
+      "snapshot": "upstream/src/docs/whats-new-gemini-4-neon.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:whats-new-gemini-4-carbon": {
+      "sha256": "3212b35558905b18a54fd8cc647e79d16e802e5e8297c06e602a1df12c17f938",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md",
+      "snapshot": "upstream/src/docs/whats-new-gemini-4-carbon.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:whats-new-gemini-4-hydrogen": {
+      "sha256": "74ee1b0b3daeb9ed5c5c4f2f2a17eba9e759ea2ce578bd48d6e909c493d51584",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md",
+      "snapshot": "upstream/src/docs/whats-new-gemini-4-hydrogen.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:whats-new-gemini-4-argon": {
+      "sha256": "3373538114c696b1b52df840db6a8ef4e80a734a59e08fc03a46c33404752e04",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon.md",
+      "snapshot": "upstream/src/docs/whats-new-gemini-4-argon.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:whats-new-gemini-3.8": {
+      "sha256": "6926f0a5ae1708a820210e759eb3f93ddabb7527e7ef96022e4841106fc83dc6",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.8.md",
+      "snapshot": "upstream/src/docs/whats-new-gemini-3.8.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:whats-new-gemini-3.7": {
+      "sha256": "2905af65e5c02ecf9d48438bc7231b63b5bae904f9600e85568a7b36078208eb",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.7.md",
+      "snapshot": "upstream/src/docs/whats-new-gemini-3.7.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:whats-new-gemini-3.6": {
+      "sha256": "11c95578be244709045537a13e67d732407690b45cf9ec2bc8ed7b310781652a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.6.md",
+      "snapshot": "upstream/src/docs/whats-new-gemini-3.6.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:whats-new-gemini-3.5": {
+      "sha256": "85f4ca0abb54a699bde4edeb7b2a7a0154917bd02132858edf98ff869a82205e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.5.md",
+      "snapshot": "upstream/src/docs/whats-new-gemini-3.5.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:text-generation": {
+      "sha256": "842c12f97a0b12e76f2b0efe30c4832613fc441eff290d7aae35bcb3feff6d0a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/text-generation.md",
+      "snapshot": "upstream/src/docs/text-generation.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:image-understanding": {
+      "sha256": "bacea36515b01655eae99ba2d25492f522a31e497af328d43765fed6a8f5477e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/image-understanding.md",
+      "snapshot": "upstream/src/docs/image-understanding.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:video": {
+      "sha256": "5fae0b346c572c3592f1c273095fc90a2080a11bb5038212e5d737c536a39fb6",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/video.md",
+      "snapshot": "upstream/src/docs/video.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:video-understanding": {
+      "sha256": "5881c927d08afd813ce528431e6a865d22e57f98f3d5d804c0fe2a83a3765920",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/video-understanding.md",
+      "snapshot": "upstream/src/docs/video-understanding.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:document-processing": {
+      "sha256": "ec75fa9dab32089e55fda176ddbf97a76d2c4da145bf989ad50e2fb5179100ea",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/document-processing.md",
+      "snapshot": "upstream/src/docs/document-processing.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:audio": {
+      "sha256": "7ce374ba8d29260390182edcc874dfa0f470078cc2117714b5b42f92afc87517",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/audio.md",
+      "snapshot": "upstream/src/docs/audio.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:thinking": {
+      "sha256": "7d4faa82a89444dd58435db71233bcab2b830a31bd07884f275c14d9a1f1d652",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/thinking.md",
+      "snapshot": "upstream/src/docs/thinking.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:thought-signatures": {
+      "sha256": "5e64a49359ea035da2416a2e3d5749d7e4c1a515fe98964b588e020ffd2f04ad",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/thought-signatures.md",
+      "snapshot": "upstream/src/docs/thought-signatures.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:structured-output": {
+      "sha256": "bd61e54eb7000fa3e61f36f2d08da5a00f880bdc497683e63fee9826728b3cfb",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/structured-output.md",
+      "snapshot": "upstream/src/docs/structured-output.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:function-calling": {
+      "sha256": "32b74282fe45ac38749790fff1100a9bc085ab92787f3a50c926cd780da1c9ea",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/function-calling.md",
+      "snapshot": "upstream/src/docs/function-calling.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:long-context": {
+      "sha256": "1ce558f4952ab696aab7e21a9163599b3808ddfd900030c4ae6eba0675d2de8a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/long-context.md",
+      "snapshot": "upstream/src/docs/long-context.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:long-decode": {
+      "sha256": "4044512e20fee36b9518e9eb7455e1b3d142aedd9a17eb8f5dd17eddc0331e46",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/long-decode.md",
+      "snapshot": "upstream/src/docs/long-decode.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:image-generation": {
+      "sha256": "768dd8c622599d216732efb27ebae3650bcdd21c49f9199d8022edc7cfde0e4d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/image-generation.md",
+      "snapshot": "upstream/src/docs/image-generation.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:imagen": {
+      "sha256": "5e8fc35ac665b9b4c11f12920a27ad007a0deef0084faf98b2d85ba0e0c10eff",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/imagen.md",
+      "snapshot": "upstream/src/docs/imagen.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:veo": {
+      "sha256": "876328bd1d72e9819def5721352fb4fc4e3f0bf36f581d5e9a094b0ff4ae107e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/veo.md",
+      "snapshot": "upstream/src/docs/veo.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:speech-generation": {
+      "sha256": "7869ad49443b07e32ebc356224312e4fa9ff9445be9bc2c2f90c12606cc81b14",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/speech-generation.md",
+      "snapshot": "upstream/src/docs/speech-generation.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:voice-design": {
+      "sha256": "f3ca3636b6ff69b66b1f3a94dfe9423e29fe3e81d43c62b4c2ab5ea516877dc2",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/voice-design.md",
+      "snapshot": "upstream/src/docs/voice-design.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:voice-replication": {
+      "sha256": "783abbe48bbd79a9b60c98aae3b38869decfe6de056bf825f835def454069ffa",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/voice-replication.md",
+      "snapshot": "upstream/src/docs/voice-replication.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:voice-remixing": {
+      "sha256": "3c6ad2ee4bc7bbe470f7e62174748fab4db67da16b0b88816554a1916ebecef0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/voice-remixing.md",
+      "snapshot": "upstream/src/docs/voice-remixing.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:transcribe": {
+      "sha256": "b8c649c2db8eb4f2282001938308afb36342c9cf34bad6f4fc2ed361acaf6753",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/transcribe.md",
+      "snapshot": "upstream/src/docs/transcribe.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:embeddings": {
+      "sha256": "63770c65c20d83ab872573299ab37aa806a291575c5091feabe65e67e915930c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/embeddings.md",
+      "snapshot": "upstream/src/docs/embeddings.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:music-generation": {
+      "sha256": "293bec86a9d980e011b73117261bc38b7027870be12f61c5612a5d0ca3c9c7d2",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/music-generation.md",
+      "snapshot": "upstream/src/docs/music-generation.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:realtime-music-generation": {
+      "sha256": "3ec07eff5d3d6ba217c6ceb497c35d0b14c024403f14720f190545cbdf76afef",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/realtime-music-generation.md",
+      "snapshot": "upstream/src/docs/realtime-music-generation.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:lyria-prompt-guide": {
+      "sha256": "a211f2e9b34c71dee7ec4c1cfaa1c9f153cb241c46071c6edc314ff3d82365e2",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/lyria-prompt-guide.md",
+      "snapshot": "upstream/src/docs/lyria-prompt-guide.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:omni": {
+      "sha256": "ee42e74cdeae519f48781084b36e3f5410118f2735b1f736fc67c7fac9e5c83a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/omni.md",
+      "snapshot": "upstream/src/docs/omni.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:decisions-api": {
+      "sha256": "03023aeecf9277cbfb8c389215cfbcdb6db9aa8dbeac5f5c279ef102484f924b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/decisions-api.md",
+      "snapshot": "upstream/src/docs/decisions-api.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:genie": {
+      "sha256": "b0ab00b474465933317296fa418aa422f2166f9e20a4f466f333066a05de64b7",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/genie.md",
+      "snapshot": "upstream/src/docs/genie.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:genie-prompting": {
+      "sha256": "2f819ea97363e124f18d00861fb36ea707fdac709957de4df62a217f24d6b0d6",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/genie-prompting.md",
+      "snapshot": "upstream/src/docs/genie-prompting.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:robotics-overview": {
+      "sha256": "4ab4cf7efa83e034e7e3e8ac2855452a8388d9eba2cd9bb57063c4e8bc6fe3cd",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/robotics-overview.md",
+      "snapshot": "upstream/src/docs/robotics-overview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:robotics-spatial": {
+      "sha256": "a4914fd982b4313a5245149fa9b7f58504a194ebe0973249609a114f1a57abe2",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/robotics-spatial.md",
+      "snapshot": "upstream/src/docs/robotics-spatial.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:robotics-agentic": {
+      "sha256": "cc35c530e40abed39f7b1c456cb25fd285e7a3487b6cc91a472056c0b3ce7490",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/robotics-agentic.md",
+      "snapshot": "upstream/src/docs/robotics-agentic.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:robotics-orchestration": {
+      "sha256": "dd3d64c9e7db4a0081da91e1b3449a507cdf62b3fc295c519fc9dc8e42d650ab",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/robotics-orchestration.md",
+      "snapshot": "upstream/src/docs/robotics-orchestration.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:robotics-streaming": {
+      "sha256": "1ee54324c0662a8f831ec0597d5b0fc931182d99050d6f8c886237d5f41af862",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/robotics-streaming.md",
+      "snapshot": "upstream/src/docs/robotics-streaming.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:robotics-video-progress": {
+      "sha256": "67910e4e06cef84bd085e159aba4760c3b12330408d1724da218fe11a292233e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/robotics-video-progress.md",
+      "snapshot": "upstream/src/docs/robotics-video-progress.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:agents": {
+      "sha256": "fb1c3770e0b6ff0d4fe70bf97e8cdce83a10ece86a8375009390f3c11fe97728",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/agents.md",
+      "snapshot": "upstream/src/docs/agents.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:managed-agents-quickstart": {
+      "sha256": "34d7ee19e305d9665deb6fa9898d0527cb254ddba17af6f4a5ac5d5f93cf4dee",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/managed-agents-quickstart.md",
+      "snapshot": "upstream/src/docs/managed-agents-quickstart.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:antigravity-agent": {
+      "sha256": "f09a9ef4f4139946d0d39bd918424d47df0dee279eacc78b0af8837d7983c3d3",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/antigravity-agent.md",
+      "snapshot": "upstream/src/docs/antigravity-agent.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:custom-agents": {
+      "sha256": "5b354037834915f2e6f09b56001b0ce64f4f735809012c037d0a2c12e8e0f806",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/custom-agents.md",
+      "snapshot": "upstream/src/docs/custom-agents.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:agent-environment": {
+      "sha256": "210e5406a7ab1b264d1c686460d76544f1aacc46d7092b6af1a40d17927e35a2",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/agent-environment.md",
+      "snapshot": "upstream/src/docs/agent-environment.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:agent-credentials": {
+      "sha256": "85a3065520319de91e4e750a16b56bad79200f402aa535ef278454ab266b7ba3",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/agent-credentials.md",
+      "snapshot": "upstream/src/docs/agent-credentials.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:agent-hooks": {
+      "sha256": "4f8f7d7210be85ed25a3e1a97c4dc14f182d62b4354c5b3bf5677c85dca6335e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/agent-hooks.md",
+      "snapshot": "upstream/src/docs/agent-hooks.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:deep-research": {
+      "sha256": "16b5c211cadabcab1dc28872e0b7eb894f27359f1d25f6f03fed2905c15ed21d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/deep-research.md",
+      "snapshot": "upstream/src/docs/deep-research.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:tools": {
+      "sha256": "e6044a8466e8d3ec140acb104c78dc41846fea15006246f7ce6229edde142cca",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/tools.md",
+      "snapshot": "upstream/src/docs/tools.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:google-search": {
+      "sha256": "c9b97aaf459142192283f0d1ac1a87042202bd19cfd9fabde83860e74931bce1",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/google-search.md",
+      "snapshot": "upstream/src/docs/google-search.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:maps-grounding": {
+      "sha256": "0aa4263de3449273b7863a0fdc2121c5b2d9d2355fc2cd49942d70cbaa84ca0b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/maps-grounding.md",
+      "snapshot": "upstream/src/docs/maps-grounding.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:code-execution": {
+      "sha256": "798b04b7ea2c52ccdcdd7332e00a74eee9d68a8b02078fece5d3f2b8478e35c0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/code-execution.md",
+      "snapshot": "upstream/src/docs/code-execution.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:url-context": {
+      "sha256": "35a84cec18ef2c11a7def5a9f3fa015ea32a88cefe7cd1f05ad1c9d7ec63531d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/url-context.md",
+      "snapshot": "upstream/src/docs/url-context.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:computer-use": {
+      "sha256": "1abdbe159603d1189dc316ada65304db64b91d47dc9bf7ca847fe76bda8a6e74",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/computer-use.md",
+      "snapshot": "upstream/src/docs/computer-use.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:file-search": {
+      "sha256": "0117b1b5e8259533fbdb544dea65e222db1485016958bd9505bc4832150b5ad0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/file-search.md",
+      "snapshot": "upstream/src/docs/file-search.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:tool-retrieval": {
+      "sha256": "dbb313dfa249de9523293c55f54db1bf88eca6f26f865a598c96598c0b87e2e0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/tool-retrieval.md",
+      "snapshot": "upstream/src/docs/tool-retrieval.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:tool-combination": {
+      "sha256": "5abd49151883406d54314412b620b7829c79156f77f16c329f298a06847b9525",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/tool-combination.md",
+      "snapshot": "upstream/src/docs/tool-combination.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api": {
+      "sha256": "f19f522fab651e6744e84172fe9f8b812db1eefa923478ad0cc5629e9dfd9e8d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api.md",
+      "snapshot": "upstream/src/docs/live-api.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/live-translate": {
+      "sha256": "df5e79614dcf6129c3d7c317f532ea45c0d40e969e7832fbac450d9190b9fa34",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/live-translate.md",
+      "snapshot": "upstream/src/docs/live-api/live-translate.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/get-started-sdk": {
+      "sha256": "45260b0c66d368adb6444958790883b7239992134223ab5c8dbcc3b9be711111",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/get-started-sdk.md",
+      "snapshot": "upstream/src/docs/live-api/get-started-sdk.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/get-started-websocket": {
+      "sha256": "41ef84bd808815d2b26226e6941d4937fca470512c3fc74b977870f2b17d0912",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/get-started-websocket.md",
+      "snapshot": "upstream/src/docs/live-api/get-started-websocket.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/capabilities": {
+      "sha256": "47d1e74213ea23d7954c5026c6c4ceed19e61ec79f88fd1e42981baa9144b1f9",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/capabilities.md",
+      "snapshot": "upstream/src/docs/live-api/capabilities.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/thinking": {
+      "sha256": "b34fb2bcbebb585a78458b2c901a064d570d8ff8c0eaffb53bd7074d7b9da918",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/thinking.md",
+      "snapshot": "upstream/src/docs/live-api/thinking.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/live-transcribe": {
+      "sha256": "e161458eb7b63dd82967455acddb8aadaa384f28dcce642864f57790868bba81",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/live-transcribe.md",
+      "snapshot": "upstream/src/docs/live-api/live-transcribe.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/tools": {
+      "sha256": "0682c42b7a7d78e1e2876bea16f27f2398073422e27e3bbdc84bc503872ef8e9",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/tools.md",
+      "snapshot": "upstream/src/docs/live-api/tools.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/session-management": {
+      "sha256": "13be2c7c49677e019ac591f6f04f69b8f05427d7632d2c529e1d6c909f148798",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/session-management.md",
+      "snapshot": "upstream/src/docs/live-api/session-management.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/ephemeral-tokens": {
+      "sha256": "4cf1ba13cf7d03cd560474d84fb310daff14a644e7be981edf014c26c2f82bfe",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/ephemeral-tokens.md",
+      "snapshot": "upstream/src/docs/live-api/ephemeral-tokens.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:live-api/best-practices": {
+      "sha256": "4c6f1bacc9bef7f5298f406750f3d74dd071450aeedd2f3741a89fc2862d2662",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/live-api/best-practices.md",
+      "snapshot": "upstream/src/docs/live-api/best-practices.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:optimization": {
+      "sha256": "c9f7e3aaffdb2455a60563284a799aacf45e29e51e5af459601e180a781e8430",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/optimization.md",
+      "snapshot": "upstream/src/docs/optimization.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:batch-api": {
+      "sha256": "695b76c63a185fca90eabbdfb80f5f3013b864b0d9b148d94ddd09820cd377f3",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/batch-api.md",
+      "snapshot": "upstream/src/docs/batch-api.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:webhooks": {
+      "sha256": "a48987c51f1a0c9c44bed230ffd62f619360c9b47ba532d03d1360a9ac708fd4",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/webhooks.md",
+      "snapshot": "upstream/src/docs/webhooks.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:flex-inference": {
+      "sha256": "4c677d1e9e83c72802e722cddb187cb733396c4efc3ae4f54bdbb7086db465f0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/flex-inference.md",
+      "snapshot": "upstream/src/docs/flex-inference.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:priority-inference": {
+      "sha256": "e74da089267a2fd7727c5b7d5996ffdeb37b1e90dce3c4986937c3e8d20da1da",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/priority-inference.md",
+      "snapshot": "upstream/src/docs/priority-inference.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:caching": {
+      "sha256": "868ea7f7e27d2fcb16d3c70487303280a059d334b7fb3e33f6d6cfa79a86e18f",
+      "fetched_at": "2026-12-12T15:23:09+00:00",
+      "source_url": "https://aistudio.google.com/docs/caching.md",
+      "snapshot": "upstream/snapshots/docs/caching.md",
+      "kind": "md"
+    },
+    "docs:interactions-overview": {
+      "sha256": "00e4755f427ff65a5fb36c42547664c1eec28e1fdac06f1ca60414d7902b5229",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/interactions-overview.md",
+      "snapshot": "upstream/src/docs/interactions-overview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:streaming": {
+      "sha256": "54be8bfaef053414f62f0ab18f061b50bb3e39f4d9ba44ffc104bb27e7518520",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/streaming.md",
+      "snapshot": "upstream/src/docs/streaming.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:background-execution": {
+      "sha256": "17f1c7789e6e0693748cd11b0c610f7d22b24a6a9e35b1b6695c470397392f56",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/background-execution.md",
+      "snapshot": "upstream/src/docs/background-execution.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:mid-conversation-instructions": {
+      "sha256": "0a0b521cf192bd32c3c0404633b98934da0e56e8d116e3a44a9eb8e382d8d9a1",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/mid-conversation-instructions.md",
+      "snapshot": "upstream/src/docs/mid-conversation-instructions.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:file-input-methods": {
+      "sha256": "5a4be595e9aa8a1be95c04a019a7f29f2d6d73148a64e5994d5feb475871be9c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/file-input-methods.md",
+      "snapshot": "upstream/src/docs/file-input-methods.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:files": {
+      "sha256": "9e279282ef651b402809a907b785af528c56c613e7f9094d35a84239584b18f5",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/files.md",
+      "snapshot": "upstream/src/docs/files.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:openai": {
+      "sha256": "962c950c19ad7771b42571e884f6fb0d9f11922dd9ee5413fc9afca2a3ea4142",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/openai.md",
+      "snapshot": "upstream/src/docs/openai.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:media-resolution": {
+      "sha256": "55c1a2d6e440f8d0f3d889b5dc043f6464cc428c59564577aea307dd8d83a456",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/media-resolution.md",
+      "snapshot": "upstream/src/docs/media-resolution.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:tokens": {
+      "sha256": "3fc403997229c35beb548e9e29d4aa792fa054c3b48bb218e60ac5c8ad2d58ab",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/tokens.md",
+      "snapshot": "upstream/src/docs/tokens.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:prompting-strategies": {
+      "sha256": "c954cedb1648f9a57cf003fa5f19f246013fb4adfc7be605896cf41b646ba4e3",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/prompting-strategies.md",
+      "snapshot": "upstream/src/docs/prompting-strategies.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:logs-datasets": {
+      "sha256": "b2e4307e242474679d5b39882e91e24114cb14b73f61041404ce59e7af465c7c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/logs-datasets.md",
+      "snapshot": "upstream/src/docs/logs-datasets.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:logs-policy": {
+      "sha256": "b21b991ddc581b5f38b357c70ca7fa8a819bf5073dd0e87ef6a939a914c47c45",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/logs-policy.md",
+      "snapshot": "upstream/src/docs/logs-policy.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:safety-settings": {
+      "sha256": "a12c80225fae4e633a1c92e7f98f08692a79994f59c28652fd6fe9f8fe704f5f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/safety-settings.md",
+      "snapshot": "upstream/src/docs/safety-settings.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:safety-guidance": {
+      "sha256": "65e383344e45254757fa1b068167eac13ece896cd7f01b856fb43d6a3a0e5eae",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/safety-guidance.md",
+      "snapshot": "upstream/src/docs/safety-guidance.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:langgraph-example": {
+      "sha256": "14717d74930b37698e496ebbd5bd61c190b91764995e4723e298aa5e2d8c19e3",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/langgraph-example.md",
+      "snapshot": "upstream/src/docs/langgraph-example.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:crewai-example": {
+      "sha256": "9ef1092bbab0ce33cc999780021a19e1e9f8dcb50f6a645edb326cd7fac8a38f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/crewai-example.md",
+      "snapshot": "upstream/src/docs/crewai-example.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:llama-index": {
+      "sha256": "9d6e3fcb3912f1e470f06af6a08ec448f0e191da8c21749a1a59f9901907edcf",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/llama-index.md",
+      "snapshot": "upstream/src/docs/llama-index.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:vercel-ai-sdk-example": {
+      "sha256": "f3f94e3ae48ea05aa9f81331b610189a9f6df5644ce796b97034c7df4816a84b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/vercel-ai-sdk-example.md",
+      "snapshot": "upstream/src/docs/vercel-ai-sdk-example.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:temporal-example": {
+      "sha256": "f1c15ee0ac7064f39c87f541ff69df2f0035d07323302d3eb26d477988da738f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/temporal-example.md",
+      "snapshot": "upstream/src/docs/temporal-example.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:ai-studio": {
+      "sha256": "d2e98dcda3f0ccce09f24292ee7c55e9b8c0696125728d422062bc6e65fee8d0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/ai-studio.md",
+      "snapshot": "upstream/src/docs/ai-studio.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:ai-studio-quickstart": {
+      "sha256": "5dd3796dcaeb52facd35b5f8adaf90810bf5a426922940901f6ceb38bffced5b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/ai-studio-quickstart.md",
+      "snapshot": "upstream/src/docs/ai-studio-quickstart.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:aistudio-agents": {
+      "sha256": "4331133944cbefa836a907c1e35de6d687c475ba9c3b26ac7b1dabf973dc5a7a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/aistudio-agents.md",
+      "snapshot": "upstream/src/docs/aistudio-agents.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:aistudio-build-mode": {
+      "sha256": "d30709a7df483697135c5f6bef8d615d6cdfbc9f1dd8b28b36b2895eb39e42d7",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/aistudio-build-mode.md",
+      "snapshot": "upstream/src/docs/aistudio-build-mode.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:aistudio-fullstack": {
+      "sha256": "0e1227c320a85f04b6a1390dba2d69a62073729d7a71563f21b725e51adccb72",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/aistudio-fullstack.md",
+      "snapshot": "upstream/src/docs/aistudio-fullstack.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:aistudio-android": {
+      "sha256": "e48d4f0f22cf51184b21887070b826996d3df2cc15dfff5fe402dc752dfe7437",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/aistudio-android.md",
+      "snapshot": "upstream/src/docs/aistudio-android.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:aistudio-deploying": {
+      "sha256": "72cfb0ae6d0515631f1d623c9a956366fac539b4a96e2953207c3472a45285cc",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/aistudio-deploying.md",
+      "snapshot": "upstream/src/docs/aistudio-deploying.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:aistudio-custom-domains": {
+      "sha256": "bea134460a163eb43a95cf61a1fcf725cd387b4acf4bb8d43e9b200f4ea2be3b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/aistudio-custom-domains.md",
+      "snapshot": "upstream/src/docs/aistudio-custom-domains.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:google-ai-plans": {
+      "sha256": "b2d5843f4368eb912401338c896bc555809eeae46c03e5d0ef062e3c7d108463",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/google-ai-plans.md",
+      "snapshot": "upstream/src/docs/google-ai-plans.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:google-ai-plan-in-other-apps": {
+      "sha256": "74d63fe8f7470ee960c4a21db46da3abce514cce80502b9b55a6926a5f299942",
+      "fetched_at": "2026-12-12T15:23:28+00:00",
+      "source_url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps.md",
+      "snapshot": "upstream/snapshots/docs/google-ai-plan-in-other-apps.md",
+      "kind": "md"
+    },
+    "docs:google-ai-ultra-coding-app-interest": {
+      "sha256": "33f289d35224a711f3c8c4e627158e2c33f27c635bec644276992d3abdeb4e99",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest.md",
+      "snapshot": "upstream/src/docs/google-ai-ultra-coding-app-interest.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:workspace": {
+      "sha256": "b28ffd7493df32e3d1cb5df57c16a3c31a7538574edcac3d0cde1728bf31bc0d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/workspace.md",
+      "snapshot": "upstream/src/docs/workspace.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:troubleshoot-ai-studio": {
+      "sha256": "c14ab736fd5b8080660cf81e732e84eafb38c6d8bb46a86aaf6c35731e0d82ab",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/troubleshoot-ai-studio.md",
+      "snapshot": "upstream/src/docs/troubleshoot-ai-studio.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:learnlm": {
+      "sha256": "74f718d7b7b3fc104caafdd4e3f57f50f6b03b4c614d21b17cdec0725779e985",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/learnlm.md",
+      "snapshot": "upstream/src/docs/learnlm.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:changelog": {
+      "sha256": "1a60d2adf25df92d5588147ab064525b0c4002c995b6069facc895647ce51220",
+      "fetched_at": "2026-12-12T15:23:31+00:00",
+      "source_url": "https://aistudio.google.com/docs/changelog.md",
+      "snapshot": "upstream/snapshots/docs/changelog.md",
+      "kind": "md"
+    },
+    "docs:deprecations": {
+      "sha256": "6c65cb95251de7b18119fbab9e29d6e85f18a8af5d52abe798d7979ad000130d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/deprecations.md",
+      "snapshot": "upstream/src/docs/deprecations.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:libraries": {
+      "sha256": "7aef9e211266da69f67843906d8af40e022605b0ee8a9926643e304249b23da4",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/libraries.md",
+      "snapshot": "upstream/src/docs/libraries.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:migrate": {
+      "sha256": "8b8e63b9a126247e0a52e795bffdaaedfbba618dc84ddab95fc362787970af96",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/migrate.md",
+      "snapshot": "upstream/src/docs/migrate.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:migrate-to-interactions": {
+      "sha256": "a1f0484dfcc04eecc3191d2d18cbcb3736c7e6b5adad7d2919c42e8717a70a30",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/migrate-to-interactions.md",
+      "snapshot": "upstream/src/docs/migrate-to-interactions.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:interactions-breaking-changes-may-2026": {
+      "sha256": "f05c054202b86c7c4f5bef822702182c16e986876ab0562b2de8c99cfb7ec2ad",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/interactions-breaking-changes-may-2026.md",
+      "snapshot": "upstream/src/docs/interactions-breaking-changes-may-2026.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:rate-limits": {
+      "sha256": "02af94c2b930e5039df9448215bf0ba1ce2632f6b4f15bfff8db2236fd942c68",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/rate-limits.md",
+      "snapshot": "upstream/src/docs/rate-limits.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:billing": {
+      "sha256": "54c2cd87f4193aace4401b0d0c19d216047fc5fe09e9f63bb7018f94b7c85d4f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/billing.md",
+      "snapshot": "upstream/src/docs/billing.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:verification": {
+      "sha256": "6f13d80102468f66768078f5ff6610ae6e2b3d108f2af9e4688f4f91fd921eb9",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/verification.md",
+      "snapshot": "upstream/src/docs/verification.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:troubleshooting": {
+      "sha256": "07eb7b82265d38bc37c32888f930660ba9d0079caa3b71d069d876480e3e6f5f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/troubleshooting.md",
+      "snapshot": "upstream/src/docs/troubleshooting.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:api-errors": {
+      "sha256": "6efea95c4f9d2b284043bb663db0c7058fb477faaf3bb7811993059a8d53f8a2",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/api-errors.md",
+      "snapshot": "upstream/src/docs/api-errors.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:partner-integration": {
+      "sha256": "71dcfd9f41ba078484b7656af347fce2d0a423483a230ef18ef754342a6235be",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/partner-integration.md",
+      "snapshot": "upstream/src/docs/partner-integration.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:migrate-to-cloud": {
+      "sha256": "817f77970d7187b2a144da456e7169de83300b95e6e175b8597c9c1f8a42006d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/migrate-to-cloud.md",
+      "snapshot": "upstream/src/docs/migrate-to-cloud.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:oauth": {
+      "sha256": "25a28b9a6fc8e0922f1f265e32a4696515e01384b153c3801790e6ff2c733d71",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/oauth.md",
+      "snapshot": "upstream/src/docs/oauth.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:terms": {
+      "sha256": "626a16abadf335685607ea493d982a9a253274b01e8bcd4161e5af42149a2d6e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/terms.md",
+      "snapshot": "upstream/src/docs/terms.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:terms-archive": {
+      "sha256": "4244bb7608f44dae2413906f3d4b2b7c44a3c5d1a543c738c0e6ca9a895af729",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/terms-archive/index.md",
+      "snapshot": "upstream/src/docs/terms-archive/index.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:available-regions": {
+      "sha256": "dbda9b63062f3d2d83b1e9ca8162d1b076543ef6bc876229d11fbcde40304bfe",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/available-regions.md",
+      "snapshot": "upstream/src/docs/available-regions.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:usage-policies": {
+      "sha256": "b7c6e9bb2a70a968744f972ff008d2bc0beefdb6d78bd19dbe799065afbb5774",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/usage-policies.md",
+      "snapshot": "upstream/src/docs/usage-policies.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:feedback-policies": {
+      "sha256": "7f7c0e13f42b41fda2970578b474723f9404998f4b4ae0f6d6af466dd10cad01",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/feedback-policies.md",
+      "snapshot": "upstream/src/docs/feedback-policies.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:documentation-policy": {
+      "sha256": "e8c8f528408c811efceac27fef1d14ad0e1c4ae8e591b8df182ab20c5c5a1f2e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/documentation-policy.md",
+      "snapshot": "upstream/src/docs/documentation-policy.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/antigravity-preview-05-2026": {
+      "sha256": "326fc396c9dc64b4155b17223f61468299e8d773d1a7e319c8db5fa93d89ca1e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/antigravity-preview-05-2026.md",
+      "snapshot": "upstream/src/docs/models/antigravity-preview-05-2026.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/antigravity-preview-09-2026": {
+      "sha256": "1a2f878ee9ad29d4fc431a483d416fef8d874be165a8670f69692eab1e9980c3",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/antigravity-preview-09-2026.md",
+      "snapshot": "upstream/src/docs/models/antigravity-preview-09-2026.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/deep-research-max-preview-04-2026": {
+      "sha256": "f00bc39bdc84a44c1010bc4e0d7b8a3b228625703549cf184982e4b0a72e8180",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/deep-research-max-preview-04-2026.md",
+      "snapshot": "upstream/src/docs/models/deep-research-max-preview-04-2026.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/deep-research-preview-04-2026": {
+      "sha256": "7cbc3f9822fd10a79afb46c977bdd490e62960443c0ba09850e7724d1e1df114",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/deep-research-preview-04-2026.md",
+      "snapshot": "upstream/src/docs/models/deep-research-preview-04-2026.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/deep-research-pro-preview-12-2025": {
+      "sha256": "90c9b1aaf037df125f09f8460eb0bc104102e4b954b2bf451d646807f32bbf8e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/deep-research-pro-preview-12-2025.md",
+      "snapshot": "upstream/src/docs/models/deep-research-pro-preview-12-2025.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.0-flash": {
+      "sha256": "f554f84136df2bb6c6b28d63c18853be1733e0b4a5ec0f6800f9209f375e1ca1",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.0-flash.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.0-flash.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.0-flash-lite": {
+      "sha256": "b50bae6a8a1a7842b74e94f0ef173755342017ee2431b54112b80b68699efc9d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.0-flash-lite.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.0-flash-lite.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-computer-use-preview-10-2025": {
+      "sha256": "a34bda65096a8a19e1211ea2ba2ae6a6f716ff841a6e38332bcbb04a0ef0eae6",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-computer-use-preview-10-2025.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-computer-use-preview-10-2025.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-flash": {
+      "sha256": "5f557b0f89abf9b2ca7ec7cb069b81e1c4e9717efb05b099497c21161e7bf81f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-flash.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-flash-image": {
+      "sha256": "1866df38bf940afee37c874b002356175c0bbdb0c887dfefcf38f9892fde30bf",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-image.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-flash-image.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-flash-lite": {
+      "sha256": "5ca9fbd76ad41b63c6f075015749940abb543c3c7582319c85182dde918539a7",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-flash-lite.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-flash-lite-preview-09-2025": {
+      "sha256": "bebdde33dd29d5b52bdf87dec530f544be2884826fe874b6a6d5b41823b45e0f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite-preview-09-2025.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-flash-lite-preview-09-2025.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-flash-native-audio-preview-12-2025": {
+      "sha256": "632c12e005ef98704d89c1742f0398d38bde3af5cdfa7f056bd16ee296659ee9",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-flash-preview-09-2025": {
+      "sha256": "4ff93d9f647331bb74a54d523e87c257bb1545581a34dd98a47411fd2d4d7646",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-09-2025.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-flash-preview-09-2025.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-flash-preview-tts": {
+      "sha256": "c7dd11f2431ae0cdf37fabf3f137e8f4d98ed130319cb97612999a95f53014e7",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-tts.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-flash-preview-tts.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-pro": {
+      "sha256": "3ca26d3959eba6d5f8c37e636f0187d86ef8853e66e524b521c09ebc90156ff7",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-pro.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-pro.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-2.5-pro-preview-tts": {
+      "sha256": "c6748acd743d314a90c096829f893e2fc458b4ec59fd503b681349c76d04bd06",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-pro-preview-tts.md",
+      "snapshot": "upstream/src/docs/models/gemini-2.5-pro-preview-tts.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3-flash-preview": {
+      "sha256": "78d4f888da1afcfc6724b0092b5ea0a78ccb39686aa75870e80fb368cb283a36",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3-flash-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-3-flash-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3-pro-image": {
+      "sha256": "6ded4d2a1f75de19b64fcca5b186b4036f2019493f049b65cb85faf6b7bf91e9",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3-pro-image.md",
+      "snapshot": "upstream/src/docs/models/gemini-3-pro-image.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3-pro-preview": {
+      "sha256": "62b553e798a9cf75cc235882653aa70c171873816181c2faeb319d838ba43d24",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3-pro-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-3-pro-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.1-flash-image": {
+      "sha256": "5bf3447ca0ee248cc5a8b696caea50e9884501351327d4b8d7e24a3553310608",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-image.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.1-flash-image.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.1-flash-lite": {
+      "sha256": "9e11dbfc85e749abb654cf1dd8531a9536973ab49b6ca8309fc830c669149223",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.1-flash-lite.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.1-flash-lite-image": {
+      "sha256": "7d140b372850ef825949aa53f8de78a86f7f80a211678f5344855c6f19bd3ea0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-image.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.1-flash-lite-image.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.1-flash-lite-preview": {
+      "sha256": "b25516b0eabc2a690bef4a1fae9b7836e510cb9f8cb4423c9e316a8f0f75f196",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.1-flash-lite-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.1-flash-live-preview": {
+      "sha256": "ad143870b5c2976597d3bdbb845e2f605d63a34f6b8e0027473218cd372c5a72",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-live-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.1-flash-live-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.1-flash-tts-preview": {
+      "sha256": "ab4c5c23be9b62e0f8dbe05a6fc8f3ead2aa5285c616a85890387a7ba43e147b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-tts-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.1-flash-tts-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.1-pro-preview": {
+      "sha256": "1f8e52ccb74e9b7e7ef3b9a864ad61d8680059ac5df31ea8ead143a0ed8ea40f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.1-pro-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.5-flash": {
+      "sha256": "f41f2ce80d32b9d74b368f4abc5061d5e32051ec95fcd8105dfa38f5421d3c45",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.5-flash.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.5-flash.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.5-flash-lite": {
+      "sha256": "5a4c7ee333639d3f885204f421a1ec91ea6572231d9c6672b005c5ebac0de882",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.5-flash-lite.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.5-live-translate-preview": {
+      "sha256": "58567555321fad31530649fd81b20f6e7bba654a81048eea7a2355983b40f53d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.5-live-translate-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.5-live-translate-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.5-transcribe": {
+      "sha256": "cbf61bdc21fd15561ac31f2e5d8f0d76f64d26e6935069e58f25e2a133397acc",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.5-transcribe.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.6-flash": {
+      "sha256": "d40723fade4cfcea702f8c2dfc82d9b1cc7b389a7a4f66a4e4ef086e7cad1a6a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.6-flash.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.6-flash.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.7-flash": {
+      "sha256": "1561710c0acbcc0bcac2d555400be16c60e1a5220abaa107b608bd549635dff2",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.7-flash.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.7-flash.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.8-flash": {
+      "sha256": "ee7d84b6c9b9f25e61fb78a72b33f7193f857939d82da759960c1fb30e78f811",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.8-flash.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.8-flash-lite-tts": {
+      "sha256": "837e29cf9aa69714f29fe03539c38abf4d0afdbef5eada150257fc0f9df252b0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.8-flash-lite-tts.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.8-flash-tts": {
+      "sha256": "f0b511e27b8c2c72cc9f8abc48c6c206d0ad78a15352d358502fa2d4750fa046",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash-tts.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.8-flash-tts.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.8-live": {
+      "sha256": "b121bf3e93a626352995f1c90c647bde65c88fff725703ba34fca08094e5e0ff",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-live.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.8-live.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-3.8-live-extended-thinking": {
+      "sha256": "d2737ff212a45a7fe4d27ba5ac08e35b0dedaea4066f0b386e00de577abc05f5",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking.md",
+      "snapshot": "upstream/src/docs/models/gemini-3.8-live-extended-thinking.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-4-argon": {
+      "sha256": "2dd99db294f832735ee57fbab343c26907d3688c73595eefe7b6866fc7890e6a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-4-argon.md",
+      "snapshot": "upstream/src/docs/models/gemini-4-argon.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-4-carbon": {
+      "sha256": "61e2ccb63a420c34c48bfd0b49294f4abef5cb32a9f3f5764a98b6687882976e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-4-carbon.md",
+      "snapshot": "upstream/src/docs/models/gemini-4-carbon.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-4-hydrogen": {
+      "sha256": "e910d7c10b185a85404f6a6a39da36dc300930f2898f15aacfd8822e87fb439b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen.md",
+      "snapshot": "upstream/src/docs/models/gemini-4-hydrogen.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-4-live": {
+      "sha256": "7bcc4e5169843df06add948d0ecf5f05d18e7053edfbf82c975260857f2fac4c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-4-live.md",
+      "snapshot": "upstream/src/docs/models/gemini-4-live.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-4-live-translate": {
+      "sha256": "1c0097b80504eb96cbcf5f50026ce56448c0efa59fa9fb0f64a7c2498717cfd0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-4-live-translate.md",
+      "snapshot": "upstream/src/docs/models/gemini-4-live-translate.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-4-neon": {
+      "sha256": "e302597b2698b97f09a263d83fbcdfe2aff72b310be8dd18aa410d747f08d43c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-4-neon.md",
+      "snapshot": "upstream/src/docs/models/gemini-4-neon.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-decision-1": {
+      "sha256": "fd5a3d53cf91baff4aabcc51bb3e05ed8493ca0314995240402a782a80e4f4ae",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-decision-1.md",
+      "snapshot": "upstream/src/docs/models/gemini-decision-1.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-embedding-001": {
+      "sha256": "d47ca3e693a0992dcf96219923b831ae1ee9607be92da698ca12294d79f98fdd",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-embedding-001.md",
+      "snapshot": "upstream/src/docs/models/gemini-embedding-001.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-embedding-2": {
+      "sha256": "ccdcd25256cfba5fa530daf11560c95145414fb9be26a608ea5651cecd6f0209",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-embedding-2.md",
+      "snapshot": "upstream/src/docs/models/gemini-embedding-2.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-embedding-2-preview": {
+      "sha256": "face07ae2e1aa0acefc34c0cac72d85eb4338c4afdec813b0e4c88b1fefdd219",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-embedding-2-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-embedding-2-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-nano-banana-2.1": {
+      "sha256": "a0f65c3196914e72e76af804bfe738bf4666f04ba3ea0e763393daa2e954e446",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md",
+      "snapshot": "upstream/src/docs/models/gemini-nano-banana-2.1.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-nano-banana-3": {
+      "sha256": "f047c5eed13aaeebdd3feae18397fe22075abe0080886900a1a3d844bfe4865f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3.md",
+      "snapshot": "upstream/src/docs/models/gemini-nano-banana-3.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-omni-flash": {
+      "sha256": "b301678477e75b3babecf3bc0404ca996ae82768a3aad79de4075b4fbb0654a7",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-omni-flash.md",
+      "snapshot": "upstream/src/docs/models/gemini-omni-flash.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-robotics-er-1.5-preview": {
+      "sha256": "6a802e2ae179fa36ead79b50c24d088853e7989ba0aa4f12e0021f06b6741690",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-robotics-er-1.5-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-robotics-er-1.5-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-robotics-er-1.6-preview": {
+      "sha256": "655418e0515667e52c2a764f0adbf0a414e82e3d1d716d712865919739ebced1",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-robotics-er-1.6-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-robotics-er-1.6-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-robotics-er-2-preview": {
+      "sha256": "6095e50f13029b0364b84e3b1bd56e93c3279d2bdad31ba1b84bae9079651064",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-robotics-er-2-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/gemini-robotics-er-2-streaming-preview": {
+      "sha256": "e8dc9516aae31cf7989b72774f6cff08e43453957744e646e1247157d49d8c53",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-streaming-preview.md",
+      "snapshot": "upstream/src/docs/models/gemini-robotics-er-2-streaming-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/genie-4": {
+      "sha256": "322b31b3417f58cb886fef7430efa9d6c97e6ecc59e8694b5b8dfd0286fe56de",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/genie-4.md",
+      "snapshot": "upstream/src/docs/models/genie-4.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/imagen": {
+      "sha256": "b4aed1b2a3d60d0a3ae5007a6f4da3fbc775e0dc284f846854dafd7be2391c89",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/imagen.md",
+      "snapshot": "upstream/src/docs/models/imagen.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/lyria-3-clip-preview": {
+      "sha256": "4de58b5b8f603c715e654e814ae751c8bdc56039a8c190ab336aaf104cddb9d8",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/lyria-3-clip-preview.md",
+      "snapshot": "upstream/src/docs/models/lyria-3-clip-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/lyria-3-pro-preview": {
+      "sha256": "f71a118c8fe4025ca90882dd5d99dde97bf9c48f8be06512c05d8d2d0b9141ae",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/lyria-3-pro-preview.md",
+      "snapshot": "upstream/src/docs/models/lyria-3-pro-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/lyria-3.5": {
+      "sha256": "1ceb3a3634c982f9d3ca78b5ea0bd5eb4131e574f316f20c57246b10b7b2f0b0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/lyria-3.5.md",
+      "snapshot": "upstream/src/docs/models/lyria-3.5.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/lyria-realtime-exp": {
+      "sha256": "8b67ca6088c67a53e568c260dd28df23be6f1aedd80bf36ad82beaa6bd39b987",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/lyria-realtime-exp.md",
+      "snapshot": "upstream/src/docs/models/lyria-realtime-exp.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/veo-2.0-generate-001": {
+      "sha256": "3a880a777b9d7ca3602a96197266bb82be92d4268aa0a5269aa896a578ce6284",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/veo-2.0-generate-001.md",
+      "snapshot": "upstream/src/docs/models/veo-2.0-generate-001.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/veo-3.1-generate-preview": {
+      "sha256": "d8300c96751c7fd2cb9d8c2b5669f6891b1d4d31d76141166b1691ce5959d2c0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/veo-3.1-generate-preview.md",
+      "snapshot": "upstream/src/docs/models/veo-3.1-generate-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "docs:models/veo-3.1-lite-generate-preview": {
+      "sha256": "7a1015db25947674555feea3a42ea5d73105a80e4d0587e02f5d31ec6ed52dd4",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/docs/models/veo-3.1-lite-generate-preview.md",
+      "snapshot": "upstream/src/docs/models/veo-3.1-lite-generate-preview.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:home": {
+      "sha256": "5cdb333d464a5471100e01f322d49161e3175f6cd08ed28f923146bc89ae014d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference.md",
+      "snapshot": "upstream/src/api-reference.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:all-methods": {
+      "sha256": "3dabf187660807bed2a82dbea7081fb3ce895fcfb82f3b9d606a2c69970917d5",
+      "fetched_at": "2026-12-12T15:24:25+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/all-methods.md",
+      "snapshot": "upstream/snapshots/api/all-methods.md",
+      "kind": "md"
+    },
+    "api:api-versions": {
+      "sha256": "30e531f09186d9c05333d12afcd2ddde2812eac21607b749a0d560eacea68e3a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/api-versions.md",
+      "snapshot": "upstream/src/api-reference/api-versions.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:interactions-api": {
+      "sha256": "8167e1107c3cfe82c3410dbaabed4748920e8a0dca0d0e39dc4c120c9abfc9b6",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/interactions-api.md",
+      "snapshot": "upstream/src/api-reference/interactions-api.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:interactions-api/cancel-interaction-by-id": {
+      "sha256": "8abe04bfdf8b27fb93eb3b9c6311872e9c27a19f95119c7258f6a98cf1bd6b39",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/interactions-api/cancel-interaction-by-id.md",
+      "snapshot": "upstream/src/api-reference/interactions-api/cancel-interaction-by-id.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:interactions-api/create-interaction": {
+      "sha256": "4e23f741f030ad122f188ea0c3947d8da331d3a2541cabdd0844feac6885a344",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/interactions-api/create-interaction.md",
+      "snapshot": "upstream/src/api-reference/interactions-api/create-interaction.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:interactions-api/delete-interaction": {
+      "sha256": "2af6093e381438a9bc09857dfa73bce2994ae6058ac16c9c2c4d8b941482579c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/interactions-api/delete-interaction.md",
+      "snapshot": "upstream/src/api-reference/interactions-api/delete-interaction.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:interactions-api/get-interaction-by-id": {
+      "sha256": "3dd3c66d15415fed02130677b36a922fca0bd39790acbe16ad680edae754de92",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/interactions-api/get-interaction-by-id.md",
+      "snapshot": "upstream/src/api-reference/interactions-api/get-interaction-by-id.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:generate-content": {
+      "sha256": "9e562c385c25f981c4c7250c2ad6da0b59e4f66f8137bd85a7694e7a52075033",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/generate-content.md",
+      "snapshot": "upstream/src/api-reference/generate-content.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:generate-content/create-token": {
+      "sha256": "a5ea322e25a163906ddf1f754425547205ac1b59f5f00ec9bed1f6842f1c04d7",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/generate-content/create-token.md",
+      "snapshot": "upstream/src/api-reference/generate-content/create-token.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:generate-content/generate-content": {
+      "sha256": "ad97a154c2eaf60a77d5ad9854a7608c27daffb5884f469d2289e74e468b0fe5",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/generate-content/generate-content.md",
+      "snapshot": "upstream/src/api-reference/generate-content/generate-content.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:generate-content/stream-generate-content": {
+      "sha256": "bbeefd31750eb08ded5a0eaa61f347cc46f4fdd75d7347be14fbdbc0b7005241",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/generate-content/stream-generate-content.md",
+      "snapshot": "upstream/src/api-reference/generate-content/stream-generate-content.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:live": {
+      "sha256": "ad338af871d92cc4bbedd1484eb86434fb4d25fabd5109a93d210fcf157cc972",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/live.md",
+      "snapshot": "upstream/src/api-reference/live.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:live/bidi-generate-content": {
+      "sha256": "7823498d5a87f28b9a57dc429a8db68fc38b8c37d4a19f55fe2b72e795ecd4e0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/live/bidi-generate-content.md",
+      "snapshot": "upstream/src/api-reference/live/bidi-generate-content.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:live-music": {
+      "sha256": "ebc93d7c19289c30b14790879144939532ef29757d87981d345b6169f90f098a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/live-music.md",
+      "snapshot": "upstream/src/api-reference/live-music.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:live-music/bidi-generate-music": {
+      "sha256": "1b9b3056c2e55d4389c4da8e06565af508685d3490e2bc7e790f21eb035f522d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/live-music/bidi-generate-music.md",
+      "snapshot": "upstream/src/api-reference/live-music/bidi-generate-music.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:agents": {
+      "sha256": "25beb2d900b87b003b902ff9a03f46f7b143c5c4c8f274587075efd5ae0c3e9a",
+      "fetched_at": "2026-12-12T15:24:35+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/agents.md",
+      "snapshot": "upstream/snapshots/api/agents.md",
+      "kind": "md"
+    },
+    "api:agents/create-agent": {
+      "sha256": "6aea71b70232d2b302e3841e597e943863bc651e40f331a26b1c85d4264545ee",
+      "fetched_at": "2026-12-12T15:24:36+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/agents/create-agent.md",
+      "snapshot": "upstream/snapshots/api/agents/create-agent.md",
+      "kind": "md"
+    },
+    "api:agents/delete-agent": {
+      "sha256": "9cc4e55a67fd65330ca23cd135cd7870699b0096eb2ce76539fcf9ac414723cf",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/agents/delete-agent.md",
+      "snapshot": "upstream/src/api-reference/agents/delete-agent.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:agents/get-agent": {
+      "sha256": "bc6474d2c5d3d58f43dd4c4edbe04a7d2bbca48813e7843735d65c2f1600ddb5",
+      "fetched_at": "2026-12-12T15:24:37+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/agents/get-agent.md",
+      "snapshot": "upstream/snapshots/api/agents/get-agent.md",
+      "kind": "md"
+    },
+    "api:agents/list-agents": {
+      "sha256": "79a7e331a361b906ae4dcf410f1002611b45f059d57e56da739d4b38f3e4eb5b",
+      "fetched_at": "2026-12-12T15:24:37+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/agents/list-agents.md",
+      "snapshot": "upstream/snapshots/api/agents/list-agents.md",
+      "kind": "md"
+    },
+    "api:environments": {
+      "sha256": "2cdb31c6449a8be9f6821a505ba15d8dfb6c6c24ff17d2188ed15e2b7733af7f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/environments.md",
+      "snapshot": "upstream/src/api-reference/environments.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:environments/create-environment": {
+      "sha256": "1fa3488cc705728e2be87ef781b2169c88c3c361d37754bed3c0e4ad1413346b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/environments/create-environment.md",
+      "snapshot": "upstream/src/api-reference/environments/create-environment.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:environments/delete-environment": {
+      "sha256": "a606824a70d6777597f5eff29d3e4073bdf6a28b9f0ea3444500e7cbc9d5fd33",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/environments/delete-environment.md",
+      "snapshot": "upstream/src/api-reference/environments/delete-environment.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:environments/get-environment": {
+      "sha256": "e36d07e3752add7cdb57ee51ae17f27654bb703209f0eca60f00bd985b8c8f59",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/environments/get-environment.md",
+      "snapshot": "upstream/src/api-reference/environments/get-environment.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:environments/get-environment-files": {
+      "sha256": "b9b84a4d79ee2daf1de08867a60e55bb3e7748f05536bb8de9008a38ee9f7e9e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/environments/get-environment-files.md",
+      "snapshot": "upstream/src/api-reference/environments/get-environment-files.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:environments/list-environments": {
+      "sha256": "5dab93a2ec4aa44d2b03e84b682ec8554a61f012154d3590f3b4022c7e162f4d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/environments/list-environments.md",
+      "snapshot": "upstream/src/api-reference/environments/list-environments.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:environments/start-environment-file-upload": {
+      "sha256": "81e21359c94ed22a6a6a6910013fa51ed5e4e82be82d2095cb5028c7fb363c5e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/environments/start-environment-file-upload.md",
+      "snapshot": "upstream/src/api-reference/environments/start-environment-file-upload.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:triggers": {
+      "sha256": "2fe147eeeb0924c7d31b36a1d1144427a5b23ed122af6cb4f20ed4aba48d332b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/triggers.md",
+      "snapshot": "upstream/src/api-reference/triggers.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:triggers/create-trigger": {
+      "sha256": "9de9e18f24e5a250c08ac2ce752ff55460077b63a593648e02f78ae61455d6ca",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/triggers/create-trigger.md",
+      "snapshot": "upstream/src/api-reference/triggers/create-trigger.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:triggers/delete-trigger": {
+      "sha256": "5abbd220d37308ce164f25c0957c96bd85df3cf4ea1f9a944400b57503c2befb",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/triggers/delete-trigger.md",
+      "snapshot": "upstream/src/api-reference/triggers/delete-trigger.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:triggers/get-trigger": {
+      "sha256": "64016194e87982e1a4c12ed940ed052daba70bd353a1d6e123f7cd2d3662ab13",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/triggers/get-trigger.md",
+      "snapshot": "upstream/src/api-reference/triggers/get-trigger.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:triggers/list-trigger-executions": {
+      "sha256": "01222ccb9cc04f21c6327602a98f7ac1b2c9b910d28e10f26b34fc76fff07c6a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/triggers/list-trigger-executions.md",
+      "snapshot": "upstream/src/api-reference/triggers/list-trigger-executions.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:triggers/list-triggers": {
+      "sha256": "35e4a9ae58d5c3c3513f526daaa1023e0a040822f32b5415c1f3c49aa383e4a8",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/triggers/list-triggers.md",
+      "snapshot": "upstream/src/api-reference/triggers/list-triggers.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:triggers/run-trigger": {
+      "sha256": "866f60e8a9262dc614b834b8a08eaf7d8e9307097e1b0b5cfb5b9196574a5736",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/triggers/run-trigger.md",
+      "snapshot": "upstream/src/api-reference/triggers/run-trigger.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:triggers/update-trigger": {
+      "sha256": "7b2c42887e9a5dba2046d57d6b293888129e92524f5537a2c01e6fab7aa98c79",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/triggers/update-trigger.md",
+      "snapshot": "upstream/src/api-reference/triggers/update-trigger.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:webhooks": {
+      "sha256": "156c82651d72621e6ea3b1fc69d663170b1b22b92a0193d9d838f84f99343a6e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/webhooks.md",
+      "snapshot": "upstream/src/api-reference/webhooks.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:webhooks/create-webhook": {
+      "sha256": "0d9a8253bc1699d35fbb5526cf46fc2db2a282a00bd248bb4e84f0d392448621",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/webhooks/create-webhook.md",
+      "snapshot": "upstream/src/api-reference/webhooks/create-webhook.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:webhooks/delete-webhook": {
+      "sha256": "9eaf4e7ae6a95d859c29dc35af691f5760ffba93b8a82c4ebd68289c2484deca",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/webhooks/delete-webhook.md",
+      "snapshot": "upstream/src/api-reference/webhooks/delete-webhook.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:webhooks/get-webhook": {
+      "sha256": "c9d2c6b1b4726bf48ce884ac5e68168469af20556e10df5fa2406f0d131b29d0",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/webhooks/get-webhook.md",
+      "snapshot": "upstream/src/api-reference/webhooks/get-webhook.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:webhooks/list-webhooks": {
+      "sha256": "6a77d207b0a0fef13aa653157a5046c4fb9e167604a46e0fb2d469acf3cb137b",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/webhooks/list-webhooks.md",
+      "snapshot": "upstream/src/api-reference/webhooks/list-webhooks.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:webhooks/ping-webhook": {
+      "sha256": "479fd6756a09a2e0499f1cd20f020e2b5bf4898784fedeff9c1a0133eeffcc08",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/webhooks/ping-webhook.md",
+      "snapshot": "upstream/src/api-reference/webhooks/ping-webhook.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:webhooks/rotate-signing-secret": {
+      "sha256": "37bd01e0f527d26aa0106c63c7a1da7437c6ca4803e0859f911bffb3c7da775e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/webhooks/rotate-signing-secret.md",
+      "snapshot": "upstream/src/api-reference/webhooks/rotate-signing-secret.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:webhooks/update-webhook": {
+      "sha256": "013fce6a9a0efdbe14db0074fde485b2427fb6b579c659d3b3dec9c76a12418c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/webhooks/update-webhook.md",
+      "snapshot": "upstream/src/api-reference/webhooks/update-webhook.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:credentials": {
+      "sha256": "8a0eb4cc42b680bbfa2c146660fc7bc0aeea1ddc5f5de2cc0c68729657bce87a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/credentials.md",
+      "snapshot": "upstream/src/api-reference/credentials.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:credentials/create-credential": {
+      "sha256": "00f4625ea27d0b4de1b8c939f45d018c39f95976816d2619dd0b2ae0596aa0ec",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/credentials/create-credential.md",
+      "snapshot": "upstream/src/api-reference/credentials/create-credential.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:credentials/delete-credential": {
+      "sha256": "78f00ed8e07b02d96502e723c06654880bee1e25bdca7b11d9012b8b3ec3888e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/credentials/delete-credential.md",
+      "snapshot": "upstream/src/api-reference/credentials/delete-credential.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:credentials/get-credential": {
+      "sha256": "3234db37d08010ef2b2d0aa2cbbc12580bc5da16f491e8feda11f5299e1170f6",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/credentials/get-credential.md",
+      "snapshot": "upstream/src/api-reference/credentials/get-credential.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:credentials/list-credentials": {
+      "sha256": "f6808e00ad1d6f5c29c92d4fc4f0b62d0ce1ad4de7069011641fb3618c5a39b3",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/credentials/list-credentials.md",
+      "snapshot": "upstream/src/api-reference/credentials/list-credentials.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:credentials/update-credential": {
+      "sha256": "41e9437917cdd885bfe0e6c1a58de29aed2e530d99427b3efeca545bf41ed120",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/credentials/update-credential.md",
+      "snapshot": "upstream/src/api-reference/credentials/update-credential.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:files": {
+      "sha256": "904dd96212be44523cbd21ef0b3994b9cd4aa6ed11fcb7d0c5a48e621c4015be",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/files.md",
+      "snapshot": "upstream/src/api-reference/files.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:files/create-file": {
+      "sha256": "32be03c99368e26a127d113586364e63b1a7d720fafa63debb59c9e952d8472f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/files/create-file.md",
+      "snapshot": "upstream/src/api-reference/files/create-file.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:files/delete-file": {
+      "sha256": "8b1d717d7bf8c1c9d5fb64252e101b4a61c4cd853bc893c21a297fa0a00eac75",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/files/delete-file.md",
+      "snapshot": "upstream/src/api-reference/files/delete-file.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:files/get-file": {
+      "sha256": "b2b4759f615e0ae028cd4ab31e6180e515eb7ae31df54b4c1e186d775e5d8438",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/files/get-file.md",
+      "snapshot": "upstream/src/api-reference/files/get-file.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:files/list-files": {
+      "sha256": "6a8de4030ad69ad942fbdbe749f13e4141270b14e87774fb3d28f1b294fecbc7",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/files/list-files.md",
+      "snapshot": "upstream/src/api-reference/files/list-files.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:files/register-files": {
+      "sha256": "f650ce0e25152f705b3d55d24edbfc8b77255107e9d0a71fb15e0b8bbeb8fdce",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/files/register-files.md",
+      "snapshot": "upstream/src/api-reference/files/register-files.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/documents": {
+      "sha256": "abcabf7e009ae3bc1fbf0ea7ce18dc0ca81d3308ab456f93ba48380c317f3c21",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/documents.md",
+      "snapshot": "upstream/src/api-reference/file-search/documents.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/documents/delete-document": {
+      "sha256": "c4ebe19b444dc7871d54ba3993df2e79118532c0964b61a6ecab0a100f2c444f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/documents/delete-document.md",
+      "snapshot": "upstream/src/api-reference/file-search/documents/delete-document.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/documents/get-document": {
+      "sha256": "3c25e3a857e197f5f3c306b5bc890cd36735af49eac29c366649ff4da0d2b7e2",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/documents/get-document.md",
+      "snapshot": "upstream/src/api-reference/file-search/documents/get-document.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/documents/list-documents": {
+      "sha256": "f564db8d9e771143083bf689e067acfd0a93b2f11e6faea58d561412beb4a344",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/documents/list-documents.md",
+      "snapshot": "upstream/src/api-reference/file-search/documents/list-documents.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/file-search-stores": {
+      "sha256": "0fba518ddc416c7e7b8b5f8a9b02145b021d3e16e048815fc3fdc5d2b9e216ba",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores.md",
+      "snapshot": "upstream/src/api-reference/file-search/file-search-stores.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/file-search-stores/create-file-search-store": {
+      "sha256": "ab003dd337c90e76f8a47f00a00e96a691ba8c453af81be8aa2a5dbd0e79ea41",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores/create-file-search-store.md",
+      "snapshot": "upstream/src/api-reference/file-search/file-search-stores/create-file-search-store.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/file-search-stores/delete-file-search-store": {
+      "sha256": "eae2caf724dd4fd78e8eac8be54c55d8f6b58658f94386f79c1fe89a1e9f6d48",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores/delete-file-search-store.md",
+      "snapshot": "upstream/src/api-reference/file-search/file-search-stores/delete-file-search-store.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/file-search-stores/get-file-search-store": {
+      "sha256": "5df66d2a55322b51ff4714b7fffee9f81a9cbe87088d0760e4ccb0efb7c57926",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores/get-file-search-store.md",
+      "snapshot": "upstream/src/api-reference/file-search/file-search-stores/get-file-search-store.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/file-search-stores/get-file-search-store-operation": {
+      "sha256": "5b2ef224c175b7a56554c97952766dda0d08298979f65f30c1040ba907797b93",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores/get-file-search-store-operation.md",
+      "snapshot": "upstream/src/api-reference/file-search/file-search-stores/get-file-search-store-operation.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/file-search-stores/get-file-search-store-upload-operation": {
+      "sha256": "0aa0e7da36445a9e05ff78442fe52ff0cbc02300cc085e3ed3428d9ae2142398",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores/get-file-search-store-upload-operation.md",
+      "snapshot": "upstream/src/api-reference/file-search/file-search-stores/get-file-search-store-upload-operation.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/file-search-stores/import-file": {
+      "sha256": "5c5fb15c97b7ccc1f4827e4b70341b5b1218dcf7a8ef8574556b5f12f3dbaa02",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores/import-file.md",
+      "snapshot": "upstream/src/api-reference/file-search/file-search-stores/import-file.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/file-search-stores/list-file-search-stores": {
+      "sha256": "39f0e3946191cd5c32b9757e41a0b968de8cbb96b24a1c0c820af357c7d3679c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores/list-file-search-stores.md",
+      "snapshot": "upstream/src/api-reference/file-search/file-search-stores/list-file-search-stores.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:file-search/file-search-stores/upload-to-file-search-store": {
+      "sha256": "c7710d4ecffa98f28afa215c0980093867d0e453c1785565cf23bf9086f47bb7",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/file-search/file-search-stores/upload-to-file-search-store.md",
+      "snapshot": "upstream/src/api-reference/file-search/file-search-stores/upload-to-file-search-store.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:caching": {
+      "sha256": "f006086bf0cec54b97e3bd70c913b6339c83ad254bc4bb47c5987eeab563884f",
+      "fetched_at": "2026-12-12T15:25:08+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/caching.md",
+      "snapshot": "upstream/snapshots/api/caching.md",
+      "kind": "md"
+    },
+    "api:caching/create-cached-content": {
+      "sha256": "932c241073259357a5948c2783ae8d7a99edfb5b33418ca1039c928ecd7191d7",
+      "fetched_at": "2026-12-12T15:25:09+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/caching/create-cached-content.md",
+      "snapshot": "upstream/snapshots/api/caching/create-cached-content.md",
+      "kind": "md"
+    },
+    "api:caching/delete-cached-content": {
+      "sha256": "ee37927de11962c47724c7e89ff01af4f4e45b2c27a3998aed83a234c432ea6e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/caching/delete-cached-content.md",
+      "snapshot": "upstream/src/api-reference/caching/delete-cached-content.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:caching/get-cached-content": {
+      "sha256": "02ba725d2e80072d37c808eff1f29cd49027fa6f1ade3f9b91415e62614a122f",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/caching/get-cached-content.md",
+      "snapshot": "upstream/src/api-reference/caching/get-cached-content.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:caching/list-cached-contents": {
+      "sha256": "967dc99e871e2635cca7add8cb4a28637c6296ec6f5534cccb25f2eb2967c6cf",
+      "fetched_at": "2026-12-12T15:25:11+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/caching/list-cached-contents.md",
+      "snapshot": "upstream/snapshots/api/caching/list-cached-contents.md",
+      "kind": "md"
+    },
+    "api:caching/update-cached-content": {
+      "sha256": "49125d030fe970f1ccdf00542967ba12cc51ca44879914020c9c0ff706cd8704",
+      "fetched_at": "2026-12-12T15:25:12+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/caching/update-cached-content.md",
+      "snapshot": "upstream/snapshots/api/caching/update-cached-content.md",
+      "kind": "md"
+    },
+    "api:embeddings": {
+      "sha256": "65060d4fc1bacd7f308c072bb634054b2248e303473597ce5bd39dd65c3a5552",
+      "fetched_at": "2026-12-12T15:25:13+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/embeddings.md",
+      "snapshot": "upstream/snapshots/api/embeddings.md",
+      "kind": "md"
+    },
+    "api:embeddings/async-batch-embed-content": {
+      "sha256": "cb3e46e6d984ad89f2e9bbcec4888585d4f1a4ac898b9f87abce3477a152665a",
+      "fetched_at": "2026-12-12T15:25:13+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/embeddings/async-batch-embed-content.md",
+      "snapshot": "upstream/snapshots/api/embeddings/async-batch-embed-content.md",
+      "kind": "md"
+    },
+    "api:embeddings/batch-embed-contents": {
+      "sha256": "4a751cb83abe097abc726b1a34c7e6ee461423658fda7a1c636768e9b9c2938a",
+      "fetched_at": "2026-12-12T15:25:14+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/embeddings/batch-embed-contents.md",
+      "snapshot": "upstream/snapshots/api/embeddings/batch-embed-contents.md",
+      "kind": "md"
+    },
+    "api:embeddings/embed-content": {
+      "sha256": "fe9bebe73950187f48f9050fac691ebf3f6d0056b2ee111f91bf1e5f9c22a737",
+      "fetched_at": "2026-12-12T15:25:15+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/embeddings/embed-content.md",
+      "snapshot": "upstream/snapshots/api/embeddings/embed-content.md",
+      "kind": "md"
+    },
+    "api:batch-api": {
+      "sha256": "c052556d20e3100f5fc339bcac92c5e0c0ecc54886e48bc0653b8125caf166a4",
+      "fetched_at": "2026-12-12T15:25:15+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/batch-api.md",
+      "snapshot": "upstream/snapshots/api/batch-api.md",
+      "kind": "md"
+    },
+    "api:batch-api/async-batch-embed-content": {
+      "sha256": "28375f1dbcecaa9fa66fced3a96d8403cd381c7d18010b9e11810427b50b2092",
+      "fetched_at": "2026-12-12T15:25:16+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/batch-api/async-batch-embed-content.md",
+      "snapshot": "upstream/snapshots/api/batch-api/async-batch-embed-content.md",
+      "kind": "md"
+    },
+    "api:batch-api/batch-generate-content": {
+      "sha256": "5becaf6938d527ab6312d593b98e7abb986481f8375b687d64478d3a34ef86a2",
+      "fetched_at": "2026-12-12T15:25:17+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/batch-api/batch-generate-content.md",
+      "snapshot": "upstream/snapshots/api/batch-api/batch-generate-content.md",
+      "kind": "md"
+    },
+    "api:batch-api/cancel-batch": {
+      "sha256": "655166a58c1f681e42009b3686535c4974ecf9040ff765b2b5edf94947f0de29",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/batch-api/cancel-batch.md",
+      "snapshot": "upstream/src/api-reference/batch-api/cancel-batch.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:batch-api/delete-batch": {
+      "sha256": "b381a9d393ebe0788ebed52e4643facedd846539e885f80fb87c9446053fe00e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/batch-api/delete-batch.md",
+      "snapshot": "upstream/src/api-reference/batch-api/delete-batch.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:batch-api/get-batch": {
+      "sha256": "0f589183868c709858550015982edeeacad0543fea6bed555a6f25f7b8757eed",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/batch-api/get-batch.md",
+      "snapshot": "upstream/src/api-reference/batch-api/get-batch.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:batch-api/list-batches": {
+      "sha256": "bfef47509145dca4535e37b0d5eb4edfeaeefaa519bab994713ec53e7bcb4e4c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/batch-api/list-batches.md",
+      "snapshot": "upstream/src/api-reference/batch-api/list-batches.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:batch-api/update-embed-content-batch": {
+      "sha256": "d8662db70252e8ccaaee864a4e22560fe28906900671eb68afd4aa190c7463fd",
+      "fetched_at": "2026-12-12T15:25:19+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/batch-api/update-embed-content-batch.md",
+      "snapshot": "upstream/snapshots/api/batch-api/update-embed-content-batch.md",
+      "kind": "md"
+    },
+    "api:batch-api/update-generate-content-batch": {
+      "sha256": "7975d9e093e1d93fcd0272dddae3072ec7907b3aa9e30c2c8bc4d07fb94357b3",
+      "fetched_at": "2026-12-12T15:25:20+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/batch-api/update-generate-content-batch.md",
+      "snapshot": "upstream/snapshots/api/batch-api/update-generate-content-batch.md",
+      "kind": "md"
+    },
+    "api:tokens": {
+      "sha256": "d38594cb9b4be976cedef4d8c045071b48071844f1facfebc60de31ebf79fdf9",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/tokens.md",
+      "snapshot": "upstream/src/api-reference/tokens.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:tokens/count-tokens": {
+      "sha256": "c1faf8ed56011538434e6c6a62fd1e9e7542d246242f4c704a398d71c89feec9",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/tokens/count-tokens.md",
+      "snapshot": "upstream/src/api-reference/tokens/count-tokens.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:voices": {
+      "sha256": "45737a1c82f136eec73ea9546b8fce1b9c024e95f51dec1bb85a33141025d57d",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/voices.md",
+      "snapshot": "upstream/src/api-reference/voices.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:voices/create-voice": {
+      "sha256": "62d60832669c6770ab022567917cf3dc3bbc23162c7cb1300fa7b213057fcab4",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/voices/create-voice.md",
+      "snapshot": "upstream/src/api-reference/voices/create-voice.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:voices/delete-voice": {
+      "sha256": "4bc064a47e2e9c1ce202e61cd9fa1ec32be84eed96ae53678395c6182c25d13e",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/voices/delete-voice.md",
+      "snapshot": "upstream/src/api-reference/voices/delete-voice.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:voices/get-voice": {
+      "sha256": "0844e12518a1d29aa09f676be5ebd7f6cd24d823ffed4f561c8b69b16ae56cb8",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/voices/get-voice.md",
+      "snapshot": "upstream/src/api-reference/voices/get-voice.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:voices/list-voices": {
+      "sha256": "95ef38e54594c52967514613fdba8b8eaefacd7e2bf5e5a0226a08b2e1c0221c",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/voices/list-voices.md",
+      "snapshot": "upstream/src/api-reference/voices/list-voices.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:models": {
+      "sha256": "9efb7213f63a02378f58945817a2e283cc785e3cd0eeaf8af2ad39f7b8e7c570",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/models.md",
+      "snapshot": "upstream/src/api-reference/models.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:models/get-model": {
+      "sha256": "8a73efdbab9b8994c8d8893a0d7840aeab1b9534fe32215895b0ffbab9055c93",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/models/get-model.md",
+      "snapshot": "upstream/src/api-reference/models/get-model.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:models/list-models": {
+      "sha256": "fbe93c08a6f8f88c2bbce2991012f9810c28ead583cabcc8bb66e7165e3fef0a",
+      "fetched_at": "2026-12-12T15:22:10+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/models/list-models.md",
+      "snapshot": "upstream/src/api-reference/models/list-models.md",
+      "kind": "md",
+      "seeded": true
+    },
+    "api:decisions": {
+      "sha256": "eac88aa5a44604f7f0d41dbcd929aa9b3b67308fa8094697be30273e9c7d2390",
+      "fetched_at": "2026-12-12T15:25:27+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/decisions.md",
+      "snapshot": "upstream/snapshots/api/decisions.md",
+      "kind": "md"
+    },
+    "api:decisions/create-decision": {
+      "sha256": "520a606d5e030c36e2cdc0cd8c61ae3ccaa33169969493a556f5e303827edd5c",
+      "fetched_at": "2026-12-12T15:25:28+00:00",
+      "source_url": "https://aistudio.google.com/api-reference/decisions/create-decision.md",
+      "snapshot": "upstream/snapshots/api/decisions/create-decision.md",
+      "kind": "md"
+    }
+  },
+  "last_run": "2026-12-12T15:25:29+00:00"
+}
