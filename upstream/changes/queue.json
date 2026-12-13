@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:25:29+00:00",
+  "updated_at": "2026-12-13T14:11:57+00:00",
   "items": {
     "docs:pricing": {
       "type": "page_changed",
@@ -413,7 +413,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
       "title": "Gemini Transcribe 1",
-      "last_detected_at": "2026-12-12T15:25:29+00:00",
+      "last_detected_at": "2026-12-13T14:11:57+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:25:29+00:00"
     },
@@ -421,7 +421,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
       "title": "Gemini Transcribe Live 1",
-      "last_detected_at": "2026-12-12T15:25:29+00:00",
+      "last_detected_at": "2026-12-13T14:11:57+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:25:29+00:00"
     }
