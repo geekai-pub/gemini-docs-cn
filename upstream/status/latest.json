@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:11:57+00:00",
+  "generated_at": "2026-12-14T15:20:53+00:00",
   "dry_run": false,
   "summary": {
     "total": 303,
@@ -11,10 +11,16 @@
   },
   "added_upstream": [
     "/docs/models/gemini-transcribe-1",
-    "/docs/models/gemini-transcribe-live-1"
+    "/docs/models/gemini-transcribe-live-1",
+    "/api-reference/agents/create-agent-template",
+    "/api-reference/agents/list-agent-templates",
+    "/api-reference/agents/get-agent-template",
+    "/api-reference/agents/update-agent-template",
+    "/api-reference/agents/update-agent",
+    "/api-reference/agents/delete-agent-template"
   ],
   "removed_upstream": [],
-  "queue_pending": 26,
+  "queue_pending": 32,
   "pages": {
     "docs:home": {
       "status": "unchanged",
