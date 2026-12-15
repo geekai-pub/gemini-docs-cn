@@ -1,0 +1,482 @@
+--- upstream/previous/docs__models__lyria-3.5
++++ upstream/current/docs__models__lyria-3.5
+@@ -6,230 +6,256 @@
+ 
+ # Lyria 3.5
+ 
+-Lyria 3.5 is Google's flagship music generation model. It is
+-optimized for generating full-length songs with complex structural coherence,
+-including multiple verses, choruses, and bridges. It generates high-quality,
+-44.1 kHz stereo audio from text prompts or image inputs.
+-
+-{% button href="https://aistudio.google.com/prompts/new_chat?model=lyria-3.5" variant="ais" %}Try in Google AI Studio{% /button %}
+-
+-## Documentation  {% id="documentation" %}
++Lyria 3.5 is a previous-generation music generation model optimized for
++generating full-length songs with complex structural coherence, including
++multiple verses, choruses, and bridges. It generates 44.1 kHz stereo audio from
++text prompts or image inputs. For 48 kHz audio, instrumental audio references,
++and multi-turn song and stem editing, see [Lyria 4](/docs/models/lyria-4).
++
++[Try in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=lyria-3.5)
++
++## Documentation {#documentation}
+ 
+ Visit the [Music Generation](/docs/music-generation) guide for full coverage of
+ features and capabilities.
+ 
+-## lyria-3.5  {% id="lyria-35" %}
+-
+-{% table variant="model" %}
+-  * Property
+-  * Description
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="id_card" /%}Model code
+-
+-    {% /section %}
+-
+-  * `lyria-3.5`
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="save" /%}Supported data types
+-
+-    {% /section %}
+-
+-  *     **Inputs** Text and Image
+-
+-    **Output** Audio (MP3), Text (Lyrics)
+-
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="token_auto" /%}Token limits{% sup %}[[*]](/docs/tokens){% /sup %}
+-
+-    {% /section %}
+-
+-  * **Input token limit**
+-    131,072
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="handyman" /%}Capabilities
+-
+-    {% /section %}
+-
+-  *     {% section class="three-column-grid" %}
+-  {% section %}
+-  [**Audio generation**](/docs/speech-generation)
+-
+-  {% badge type="supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Code execution**](/docs/code-execution)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Context caching**](/docs/caching)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**File search**](/docs/file-search)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Function calling**](/docs/function-calling)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Grounding with Google Maps**](/docs/maps-grounding)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Grounding with Google Search**](/docs/google-search)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Image generation**](/docs/image-generation)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Live API**](/docs/live-api)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Structured outputs**](/docs/structured-output)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Thinking**](/docs/thinking)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**URL context**](/docs/url-context)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-    {% /section %}
+-
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="speed" /%}Consumption options
+-
+-    {% /section %}
+-
+-  *     {% section class="three-column-grid" %}
+-  {% section %}
+-  [**Batch API**](/docs/batch-api)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Flex inference**](/docs/flex-inference)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Priority inference**](/docs/priority-inference)
+-
+-  {% badge type="not-supported" /%}
+-
+-  {% /section %}
+-
+-    {% /section %}
+-
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="123" /%}Versions
+-
+-    {% /section %}
+-
+-  *     Read the [model version patterns](/docs/models#model-versions) for more details.
+-
+-    *   Stable: `lyria-3.5`
+-
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="calendar_month" /%}Latest update
+-
+-    {% /section %}
+-
+-  * September 2026
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="paid" /%}Pricing
+-
+-    {% /section %}
+-
+-  * See [Pricing](/docs/models/lyria-3.5#pricing) below.
+-{% /table %}
+-
+-## Pricing  {% id="pricing" %}
+-
+-{% table %}
+-  * Feature
+-  * Free Tier
+-  * Paid Tier, per request in USD
+-
+-  ---
+-
+-  * Lyria 3.5 (Full Song)
+-  * Not available
+-  * $0.08 per song
+-
+-  ---
+-
+-  * Used to improve our products
+-  * [Yes](/docs/terms)
+-  * [No](/docs/terms)
+-{% /table %}
+-
++## lyria-3.5 {#lyria-35}
++
++<table>
++<thead>
++<tr>
++<th>
++
++Property
++
++</th>
++<th>
++
++Description
++
++</th>
++</tr>
++</thead>
++<tbody>
++<tr>
++<th>
++
++Model code
++
++</th>
++<th>
++
++`lyria-3.5`
++
++</th>
++</tr>
++<tr>
++<td>
++
++Supported data types
++
++</td>
++<td>
++
++**Inputs**
++Text and Image
++
++**Output**
++Audio (MP3), Text (Lyrics)
++
++</td>
++</tr>
++<tr>
++<td>
++
++Token limits[[*]](/docs/tokens)
++
++</td>
++<td>
++
++**Input token limit**
++131,072
++
++</td>
++</tr>
++<tr>
++<td>
++
++Capabilities
++
++</td>
++<td>
++
++[**Audio generation**](/docs/speech-generation)
++
++supported
++
++[**Code execution**](/docs/code-execution)
++
++not-supported
++
++[**Context caching**](/docs/caching)
++
++not-supported
++
++[**File search**](/docs/file-search)
++
++not-supported
++
++[**Function calling**](/docs/function-calling)
++
++not-supported
++
++[**Grounding with Google Maps**](/docs/maps-grounding)
++
++not-supported
++
++[**Grounding with Google Search**](/docs/google-search)
++
++not-supported
++
++[**Image generation**](/docs/image-generation)
++
++not-supported
++
++[**Live API**](/docs/live-api)
++
++not-supported
++
++[**Structured outputs**](/docs/structured-output)
++
++not-supported
++
++[**Thinking**](/docs/thinking)
++
++not-supported
++
++[**URL context**](/docs/url-context)
++
++not-supported
++
++</td>
++</tr>
++<tr>
++<td>
++
++Consumption options
++
++</td>
++<td>
++
++[**Batch API**](/docs/batch-api)
++
++not-supported
++
++[**Flex inference**](/docs/flex-inference)
++
++not-supported
++
++[**Priority inference**](/docs/priority-inference)
++
++not-supported
++
++</td>
++</tr>
++<tr>
++<td>
++
++Versions
++
++</td>
++<td>
++
++Read the [model version patterns](/docs/models#model-versions) for more details.
++
++*   Stable: `lyria-3.5`
++
++</td>
++</tr>
++<tr>
++<td>
++
++Latest update
++
++</td>
++<td>
++
++September 2026
++
++</td>
++</tr>
++<tr>
++<td>
++
++Pricing
++
++</td>
++<td>
++
++See [Pricing](/docs/models/lyria-3.5#pricing) below.
++
++</td>
++</tr>
++</tbody>
++</table>
++
++## Pricing {#pricing}
++
++<table>
++<thead>
++<tr>
++<th>
++
++Feature
++
++</th>
++<th>
++
++Free Tier
++
++</th>
++<th>
++
++Paid Tier, per request in USD
++
++</th>
++</tr>
++</thead>
++<tbody>
++<tr>
++<th>
++
++Lyria 3.5 (Full Song)
++
++</th>
++<th>
++
++Not available
++
++</th>
++<th>
++
++$0.08 per song
++
++</th>
++</tr>
++<tr>
++<td>
++
++Used to improve our products
++
++</td>
++<td>
++
++[Yes](/docs/terms)
++
++</td>
++<td>
++
++[No](/docs/terms)
++
++</td>
++</tr>
++</tbody>
++</table>
++

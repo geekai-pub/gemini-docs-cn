@@ -1,0 +1,447 @@
+--- upstream/previous/docs__models__lyria-3-pro-preview
++++ upstream/current/docs__models__lyria-3-pro-preview
+@@ -11,200 +11,251 @@
+ including multiple verses, choruses, and bridges. It generates high-quality,
+ 48kHz stereo audio from text prompts or image inputs.
+ 
+-{% button href="https://aistudio.google.com/prompts/new_chat?model=lyria-3-pro-preview" variant="ais" %}Try in Google AI Studio{% /button %}
+-
+-## Documentation  {% id="documentation" %}
++[Try in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=lyria-3-pro-preview)
++
++## Documentation {#documentation}
+ 
+ Visit the [Music Generation](/docs/music-generation) guide for full
+ coverage of features and capabilities.
+ 
+-## lyria-3-pro-preview  {% id="lyria-3-pro-preview" %}
+-
+-{% table variant="model" %}
+-  * Property
+-  * Description
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="id_card" /%}Model code
+-
+-    {% /section %}
+-
+-  * `lyria-3-clip-preview`
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="save" /%}Supported data types
+-
+-    {% /section %}
+-
+-  * **Inputs**
+-    Text and Image
+-    **Output**
+-    Audio (MP3), Text (Lyrics)
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="token_auto" /%}Token limits[[*]](/docs/tokens)
+-
+-    {% /section %}
+-
+-  * **Input token limit**
+-    131,072
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="handyman" /%}Capabilities
+-
+-    {% /section %}
+-
+-  *     {% section class="three-column-grid" %}
+-  {% section %}
+-  [**Audio generation**](/docs/speech-generation) Supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Code execution**](/docs/code-execution) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Context caching**](/docs/caching) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**File search**](/docs/file-search) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Function calling**](/docs/function-calling) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Grounding with Google Maps**](/docs/maps-grounding) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Grounding with Google Search**](/docs/google-search) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Image generation**](/docs/image-generation) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Live API**](/docs/live-api) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Structured outputs**](/docs/structured-output) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Thinking**](/docs/thinking) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**URL context**](/docs/url-context) Not supported
+-
+-  {% /section %}
+-
+-    {% /section %}
+-
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="speed" /%}Consumption options
+-
+-    {% /section %}
+-
+-  *     {% section class="three-column-grid" %}
+-  {% section %}
+-  [**Batch API**](/docs/batch-api) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Flex inference**](/docs/flex-inference) Not supported
+-
+-  {% /section %}
+-
+-  {% section %}
+-  [**Priority inference**](/docs/priority-inference) Not supported
+-
+-  {% /section %}
+-
+-    {% /section %}
+-
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="123" /%}Versions
+-
+-    {% /section %}
+-
+-  * Read the [model version patterns](/docs/models#model-versions) for more details.
+-    Preview: `lyria-3-clip-preview`
+-    Preview: `lyria-3-pro-preview`
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="calendar_month" /%}Latest update
+-
+-    {% /section %}
+-
+-  * March 2026
+-
+-  ---
+-
+-  *     {% section class="model-property" %}
+-  {% icon name="paid" /%}Pricing
+-
+-    {% /section %}
+-
+-  * See Pricing below.
+-{% /table %}
+-
+-## Pricing  {% id="pricing" %}
+-
+-{% table %}
+-  * Feature
+-  * Free Tier
+-  * Paid Tier, per request in USD
+-
+-  ---
+-
+-  * Lyria 3 Clip Preview (30s)
+-  * Not available
+-  * $0.04 per song
+-
+-  ---
+-
+-  * Lyria 3 Pro Preview (Full Song)
+-  * Not available
+-  * $0.08 per song
+-
+-  ---
+-
+-  * Used to improve our products
+-  * [Yes](/docs/terms)
+-  * [No](/docs/terms)
+-{% /table %}
+-
++## lyria-3-pro-preview {#lyria-3-pro-preview}
++
++<table>
++<thead>
++<tr>
++<th>
++
++Property
++
++</th>
++<th>
++
++Description
++
++</th>
++</tr>
++</thead>
++<tbody>
++<tr>
++<th>
++
++Model code
++
++</th>
++<th>
++
++`lyria-3-clip-preview`
++
++</th>
++</tr>
++<tr>
++<td>
++
++Supported data types
++
++</td>
++<td>
++
++**Inputs**
++Text and Image
++**Output**
++Audio (MP3), Text (Lyrics)
++
++</td>
++</tr>
++<tr>
++<td>
++
++Token limits[[*]](/docs/tokens)
++
++</td>
++<td>
++
++**Input token limit**
++131,072
++
++</td>
++</tr>
++<tr>
++<td>
++
++Capabilities
++
++</td>
++<td>
++
++[**Audio generation**](/docs/speech-generation)
++Supported
++
++[**Code execution**](/docs/code-execution)
++Not supported
++
++[**Context caching**](/docs/caching)
++Not supported
++
++[**File search**](/docs/file-search)
++Not supported
++
++[**Function calling**](/docs/function-calling)
++Not supported
++
++[**Grounding with Google Maps**](/docs/maps-grounding)
++Not supported
++
++[**Grounding with Google Search**](/docs/google-search)
++Not supported
++
++[**Image generation**](/docs/image-generation)
++Not supported
++
++[**Live API**](/docs/live-api)
++Not supported
++
++[**Structured outputs**](/docs/structured-output)
++Not supported
++
++[**Thinking**](/docs/thinking)
++Not supported
++
++[**URL context**](/docs/url-context)
++Not supported
++
++</td>
++</tr>
++<tr>
++<td>
++
++Consumption options
++
++</td>
++<td>
++
++[**Batch API**](/docs/batch-api)
++Not supported
++
++[**Flex inference**](/docs/flex-inference)
++Not supported
++
++[**Priority inference**](/docs/priority-inference)
++Not supported
++
++</td>
++</tr>
++<tr>
++<td>
++
++Versions
++
++</td>
++<td>
++
++Read the [model version patterns](/docs/models#model-versions) for more details.
++Preview: `lyria-3-clip-preview`
++Preview: `lyria-3-pro-preview`
++
++</td>
++</tr>
++<tr>
++<td>
++
++Latest update
++
++</td>
++<td>
++
++March 2026
++
++</td>
++</tr>
++<tr>
++<td>
++
++Pricing
++
++</td>
++<td>
++
++See Pricing below.
++
++</td>
++</tr>
++</tbody>
++</table>
++
++## Pricing {#pricing}
++
++<table>
++<thead>
++<tr>
++<th>
++
++Feature
++
++</th>
++<th>
++
++Free Tier
++
++</th>
++<th>
++
++Paid Tier, per request in USD
++
++</th>
++</tr>
++</thead>
++<tbody>
++<tr>
++<th>
++
++Lyria 3 Clip Preview (30s)
++
++</th>
++<th>
++
++Not available
++
++</th>
++<th>
++
++$0.04 per song
++
++</th>
++</tr>
++<tr>
++<td>
++
++Lyria 3 Pro Preview (Full Song)
++
++</td>
++<td>
++
++Not available
++
++</td>
++<td>
++
++$0.08 per song
++
++</td>
++</tr>
++<tr>
++<td>
++
++Used to improve our products
++
++</td>
++<td>
++
++[Yes](/docs/terms)
++
++</td>
++<td>
++
++[No](/docs/terms)
++
++</td>
++</tr>
++</tbody>
++</table>
++
