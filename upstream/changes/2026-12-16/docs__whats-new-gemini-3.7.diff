@@ -1,0 +1,10 @@
+--- upstream/previous/docs__whats-new-gemini-3.7
++++ upstream/current/docs__whats-new-gemini-3.7
+@@ -144,7 +144,6 @@
+ *   [Gemini 4 Neon](/docs/whats-new-gemini-4-neon)
+ *   [Gemini 4 Hydrogen](/docs/whats-new-gemini-4-hydrogen)
+ *   [Gemini 4 Carbon](/docs/whats-new-gemini-4-carbon)
+-*   [Gemini 4 Argon](/docs/whats-new-gemini-4-argon)
+ *   [Gemini 3.8 Flash](/docs/whats-new-gemini-3.8)
+ *   [Gemini 3.6 Flash and 3.5 Flash-Lite](/docs/whats-new-gemini-3.6)
+ *   [See all models](/docs/models)
