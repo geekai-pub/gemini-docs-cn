@@ -4,7 +4,7 @@
 > - Coding agent skills & setup guide: https://aistudio.google.com/docs/coding-agents.md
 > - Step-by-step agent setup instructions: https://aistudio.google.com/docs/agent-setup-prompt.md
 
-# Connect with Gemini interest form {.h0}
+# AI Ultra in 3P coding agents: Partner interest form {.h0}
 
 Let people sign in to your app with their personal Google Account and use their
 Google AI Ultra plan to access Gemini models. When a user connects their plan,
@@ -12,7 +12,7 @@ Gemini API requests from your app draw from a separate monthly allowance
 included with their Google AI Ultra subscription instead of your Google Cloud
 project.
 
-[One sign-in](/docs/google-ai-ultra-coding-app-interest#how-it-works) — Users connect the personal Google Account linked to their Google AI Ultra plan directly in your app.
+[One sign-in](/docs/google-ai-ultra-coding-agent-interest#how-it-works) — Users connect the personal Google Account linked to their Google AI Ultra plan directly in your app.
 
 [Separate monthly allowance](/docs/google-ai-plan-in-other-apps#plan-limits) — Google AI Ultra subscribers bring a separate monthly allowance, with no impact on their Gemini app, Google AI Studio, or Google Antigravity limits.
 
@@ -41,7 +41,7 @@ include:
 
 Open-source projects and commercial apps are both welcome. Building another type
 of app? Register your interest in the [following
-form](/docs/google-ai-ultra-coding-app-interest#register-interest) to help
+form](/docs/google-ai-ultra-coding-agent-interest#register-interest) to help
 inform future waves. If you build tools for other developers, see [Partner and
 library integrations](/docs/partner-integration) too.
 

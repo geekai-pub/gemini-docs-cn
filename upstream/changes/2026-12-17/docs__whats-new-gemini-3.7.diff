@@ -1,0 +1,28 @@
+--- upstream/previous/docs__whats-new-gemini-3.7
++++ upstream/current/docs__whats-new-gemini-3.7
+@@ -86,6 +86,25 @@
+     System.out.println(interaction.outputText().orElse(""));
+ ```
+ 
++
++
++C#
++
++```csharp
++using Google.GenAI;
++using Google.GenAI.Interactions.Models.Interactions;
++
++var client = new Client();
++
++var response = await client.Interactions.CreateAsync(new CreateModelInteraction
++{
++    Model = "gemini-3.7-flash",
++    Input = InteractionsInput.CreateStr("Write a responsive navigation component in React with smooth animations and dark mode toggle."),
++});
++
++Console.WriteLine(response.Interaction?.OutputText);
++```
++
+ REST
+ 
+ ```bash

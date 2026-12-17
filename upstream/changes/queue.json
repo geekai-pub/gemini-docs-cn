@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:09:01+00:00",
+  "updated_at": "2026-12-17T06:56:31+00:00",
   "items": {
     "docs:pricing": {
       "type": "page_changed",
@@ -9,14 +9,14 @@
       "section": "开始使用",
       "page_url": "https://aistudio.google.com/docs/pricing",
       "markdown_url": "https://aistudio.google.com/docs/pricing.md",
-      "old_sha256": "0d666647804545f54d6d19aabd4fba7fb0ce3a44200cecb7d1f54fd225e95658",
-      "new_sha256": "010353242a73fa5739bbfb3be8b0a89cab12e197629e7abc8ecb79adf0f3508d",
-      "diff_file": "upstream/changes/2026-12-16/docs__pricing.diff",
+      "old_sha256": "010353242a73fa5739bbfb3be8b0a89cab12e197629e7abc8ecb79adf0f3508d",
+      "new_sha256": "20dbf3e997e12910b4d4d0fa51d8c12715ec8c2401e0e78d7e22b0a01d0fec37",
+      "diff_file": "upstream/changes/2026-12-17/docs__pricing.diff",
       "snapshot": "upstream/snapshots/docs/pricing.md",
-      "last_detected_at": "2026-12-16T12:05:06+00:00",
+      "last_detected_at": "2026-12-17T06:52:49+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:22:13+00:00",
-      "detected_count": 3
+      "detected_count": 4
     },
     "docs:caching": {
       "type": "page_changed",
@@ -26,14 +26,14 @@
       "section": "优化",
       "page_url": "https://aistudio.google.com/docs/caching",
       "markdown_url": "https://aistudio.google.com/docs/caching.md",
-      "old_sha256": "acb9a37cb6c018cdf9bc1d625d50e224541f1699936f8c6e5a1f7182d8eb7b6c",
-      "new_sha256": "dbe090baf08b647398eb328f1786d6ffb7a13ba0139c679c90b16a0bf8cd4859",
-      "diff_file": "upstream/changes/2026-12-16/docs__caching.diff",
+      "old_sha256": "dbe090baf08b647398eb328f1786d6ffb7a13ba0139c679c90b16a0bf8cd4859",
+      "new_sha256": "fa9bc57fdbe938caf311c54e78c612460e1105d5153c380e894d78cd5517dd33",
+      "diff_file": "upstream/changes/2026-12-17/docs__caching.diff",
       "snapshot": "upstream/snapshots/docs/caching.md",
-      "last_detected_at": "2026-12-16T12:06:13+00:00",
+      "last_detected_at": "2026-12-17T06:53:54+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:23:09+00:00",
-      "detected_count": 3
+      "detected_count": 4
     },
     "docs:google-ai-plan-in-other-apps": {
       "type": "page_changed",
@@ -60,14 +60,14 @@
       "section": "资源",
       "page_url": "https://aistudio.google.com/docs/changelog",
       "markdown_url": "https://aistudio.google.com/docs/changelog.md",
-      "old_sha256": "b6ef0fb4c561ddd288eea41c87479156b21eaa580ad2285f795344dbf5285f80",
-      "new_sha256": "685afe550c9baa6ca8a5f9842afa58765b1c15a94d878734283a075f18fd8619",
-      "diff_file": "upstream/changes/2026-12-16/docs__changelog.diff",
+      "old_sha256": "685afe550c9baa6ca8a5f9842afa58765b1c15a94d878734283a075f18fd8619",
+      "new_sha256": "85abc1a4f447446a42ef98b06a7a28466006d8da9a72e15d0946c8cdd55bbe4f",
+      "diff_file": "upstream/changes/2026-12-17/docs__changelog.diff",
       "snapshot": "upstream/snapshots/docs/changelog.md",
-      "last_detected_at": "2026-12-16T12:06:40+00:00",
+      "last_detected_at": "2026-12-17T06:54:20+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:23:31+00:00",
-      "detected_count": 3
+      "detected_count": 4
     },
     "api:all-methods": {
       "type": "page_changed",
@@ -111,14 +111,14 @@
       "section": "智能体（Agents）",
       "page_url": "https://aistudio.google.com/api-reference/agents/create-agent",
       "markdown_url": "https://aistudio.google.com/api-reference/agents/create-agent.md",
-      "old_sha256": "6aea71b70232d2b302e3841e597e943863bc651e40f331a26b1c85d4264545ee",
-      "new_sha256": "000fb7a33ab6578840cd90960cc2228c2df6930ddd917aa02176ee8dccf7d638",
-      "diff_file": "upstream/changes/2026-12-15/api__agents__create-agent.diff",
+      "old_sha256": "000fb7a33ab6578840cd90960cc2228c2df6930ddd917aa02176ee8dccf7d638",
+      "new_sha256": "8a6586fa0b9cf251e3f99be75caf4c23e68efaa40888f71469739fcb06369d9b",
+      "diff_file": "upstream/changes/2026-12-17/api__agents__create-agent.diff",
       "snapshot": "upstream/snapshots/api/agents/create-agent.md",
-      "last_detected_at": "2026-12-15T20:02:16+00:00",
+      "last_detected_at": "2026-12-17T06:55:33+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:24:36+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "api:agents/get-agent": {
       "type": "page_changed",
@@ -128,14 +128,14 @@
       "section": "智能体（Agents）",
       "page_url": "https://aistudio.google.com/api-reference/agents/get-agent",
       "markdown_url": "https://aistudio.google.com/api-reference/agents/get-agent.md",
-      "old_sha256": "bc6474d2c5d3d58f43dd4c4edbe04a7d2bbca48813e7843735d65c2f1600ddb5",
-      "new_sha256": "4db9894528de7ac87a744b8f56426756da5766a3c93d076d3725d22cc1b4bec3",
-      "diff_file": "upstream/changes/2026-12-15/api__agents__get-agent.diff",
+      "old_sha256": "4db9894528de7ac87a744b8f56426756da5766a3c93d076d3725d22cc1b4bec3",
+      "new_sha256": "2cc8a28870e0aca6ef151ff46ca46dd3ede02c4d15a1df9806b3a51ea777ee1f",
+      "diff_file": "upstream/changes/2026-12-17/api__agents__get-agent.diff",
       "snapshot": "upstream/snapshots/api/agents/get-agent.md",
-      "last_detected_at": "2026-12-15T20:02:18+00:00",
+      "last_detected_at": "2026-12-17T06:55:34+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:24:37+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "api:agents/list-agents": {
       "type": "page_changed",
@@ -145,14 +145,14 @@
       "section": "智能体（Agents）",
       "page_url": "https://aistudio.google.com/api-reference/agents/list-agents",
       "markdown_url": "https://aistudio.google.com/api-reference/agents/list-agents.md",
-      "old_sha256": "79a7e331a361b906ae4dcf410f1002611b45f059d57e56da739d4b38f3e4eb5b",
-      "new_sha256": "26ad73603622ce3c24ca1a944704a27f76be0e89a9f925a8f0da28ab9362ed3d",
-      "diff_file": "upstream/changes/2026-12-15/api__agents__list-agents.diff",
+      "old_sha256": "26ad73603622ce3c24ca1a944704a27f76be0e89a9f925a8f0da28ab9362ed3d",
+      "new_sha256": "be501b8f4f1ad7e2bb597ae559060fcd9c85ecfc064590b870f4df8442c2db26",
+      "diff_file": "upstream/changes/2026-12-17/api__agents__list-agents.diff",
       "snapshot": "upstream/snapshots/api/agents/list-agents.md",
-      "last_detected_at": "2026-12-15T20:02:18+00:00",
+      "last_detected_at": "2026-12-17T06:55:34+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:24:37+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "api:caching": {
       "type": "page_changed",
@@ -400,20 +400,20 @@
       "section": "决策（Decisions）",
       "page_url": "https://aistudio.google.com/api-reference/decisions/create-decision",
       "markdown_url": "https://aistudio.google.com/api-reference/decisions/create-decision.md",
-      "old_sha256": "84623e0dbcab98d741c4556ab95fdf68cb82f53f8c9c886aaefc53f06ec45983",
-      "new_sha256": "1fac09bb387e6ca72bb400afd06f594b90ce3ee48212fb260fb4ad8c702256fb",
-      "diff_file": "upstream/changes/2026-12-16/api__decisions__create-decision.diff",
+      "old_sha256": "1fac09bb387e6ca72bb400afd06f594b90ce3ee48212fb260fb4ad8c702256fb",
+      "new_sha256": "266fccf85bcae08af1fd7f95a12e351ee6427c257ffa6adb00b6785e260bc252",
+      "diff_file": "upstream/changes/2026-12-17/api__decisions__create-decision.diff",
       "snapshot": "upstream/snapshots/api/decisions/create-decision.md",
-      "last_detected_at": "2026-12-16T12:09:01+00:00",
+      "last_detected_at": "2026-12-17T06:56:30+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:25:28+00:00",
-      "detected_count": 3
+      "detected_count": 4
     },
     "new:/docs/models/gemini-transcribe-1": {
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
       "title": "Gemini Transcribe 1",
-      "last_detected_at": "2026-12-16T12:09:01+00:00",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:25:29+00:00"
     },
@@ -421,7 +421,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
       "title": "Gemini Transcribe Live 1",
-      "last_detected_at": "2026-12-16T12:09:01+00:00",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:25:29+00:00"
     },
@@ -429,7 +429,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/create-agent-template",
       "title": "Agents — createAgentTemplate",
-      "last_detected_at": "2026-12-16T12:09:01+00:00",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -437,7 +437,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/list-agent-templates",
       "title": "Agents — listAgentTemplates",
-      "last_detected_at": "2026-12-16T12:09:01+00:00",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -445,7 +445,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/get-agent-template",
       "title": "Agents — getAgentTemplate",
-      "last_detected_at": "2026-12-16T12:09:01+00:00",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -453,7 +453,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/update-agent-template",
       "title": "Agents — updateAgentTemplate",
-      "last_detected_at": "2026-12-16T12:09:01+00:00",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -461,7 +461,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/update-agent",
       "title": "Agents — update",
-      "last_detected_at": "2026-12-16T12:09:01+00:00",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -469,7 +469,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/delete-agent-template",
       "title": "Agents — deleteAgentTemplate",
-      "last_detected_at": "2026-12-16T12:09:01+00:00",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -481,14 +481,14 @@
       "section": "开始使用",
       "page_url": "https://aistudio.google.com/docs",
       "markdown_url": "https://aistudio.google.com/docs.md",
-      "old_sha256": "985b4a6f64aa74c341c89e1824dc46d77bfb791674fed6dc7328e1a5489ad9f4",
-      "new_sha256": "dd2d628c5ffc1ddabe5d7d3ea9c92f19cbb638116886a621b01aee30ce1eff7c",
-      "diff_file": "upstream/changes/2026-12-16/docs__home.diff",
+      "old_sha256": "dd2d628c5ffc1ddabe5d7d3ea9c92f19cbb638116886a621b01aee30ce1eff7c",
+      "new_sha256": "1479598a8a9c9dd3728bef5c147be256e701978ff27c6bb297b227afe4eeef4a",
+      "diff_file": "upstream/changes/2026-12-17/docs__home.diff",
       "snapshot": "upstream/snapshots/docs/home.md",
-      "last_detected_at": "2026-12-16T12:05:04+00:00",
+      "last_detected_at": "2026-12-17T06:52:46+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:11+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:get-started": {
       "type": "page_changed",
@@ -498,14 +498,14 @@
       "section": "开始使用",
       "page_url": "https://aistudio.google.com/docs/get-started",
       "markdown_url": "https://aistudio.google.com/docs/get-started.md",
-      "old_sha256": "36be5901d51dab5b9a5ce128594e79400aa132d0efcb43900012bef19f58024a",
-      "new_sha256": "b9b8837cc5f63fb7af4fa4146a09cd293862c2439244ace51b86e86cd85614a9",
-      "diff_file": "upstream/changes/2026-12-15/docs__get-started.diff",
+      "old_sha256": "b9b8837cc5f63fb7af4fa4146a09cd293862c2439244ace51b86e86cd85614a9",
+      "new_sha256": "1d125f171f2143b852ab9f74e4cfbb2d015a6fe110e8607223d7b47d7489e67c",
+      "diff_file": "upstream/changes/2026-12-17/docs__get-started.diff",
       "snapshot": "upstream/snapshots/docs/get-started.md",
-      "last_detected_at": "2026-12-15T20:00:11+00:00",
+      "last_detected_at": "2026-12-17T06:52:47+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:11+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:api-key": {
       "type": "page_changed",
@@ -515,14 +515,14 @@
       "section": "开始使用",
       "page_url": "https://aistudio.google.com/docs/api-key",
       "markdown_url": "https://aistudio.google.com/docs/api-key.md",
-      "old_sha256": "89aed5a338535b04fd507d481eb8673fa924c5a290827f0346f7c737a6055fd8",
-      "new_sha256": "95eeff0eeab02ab7ed67b045a5c55c53f9f607fe0e95aba8e5b687daf8309c37",
-      "diff_file": "upstream/changes/2026-12-16/docs__api-key.diff",
+      "old_sha256": "95eeff0eeab02ab7ed67b045a5c55c53f9f607fe0e95aba8e5b687daf8309c37",
+      "new_sha256": "cc9a0589e1a4ad077ca529fdb9525bf273527a02f39dd310600fbc6c7874f6ef",
+      "diff_file": "upstream/changes/2026-12-17/docs__api-key.diff",
       "snapshot": "upstream/snapshots/docs/api-key.md",
-      "last_detected_at": "2026-12-16T12:05:06+00:00",
+      "last_detected_at": "2026-12-17T06:52:48+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:12+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:coding-agents": {
       "type": "page_changed",
@@ -583,14 +583,14 @@
       "section": "模型",
       "page_url": "https://aistudio.google.com/docs/models",
       "markdown_url": "https://aistudio.google.com/docs/models.md",
-      "old_sha256": "649ffde78599e2b855b49bb03000297f1bc37a7e6060677e26a21fd8dc05d86a",
-      "new_sha256": "33570bfb3a53e01448e7586cfef039a2a1f3cdb5c5417eead8dca21f98db4ec0",
-      "diff_file": "upstream/changes/2026-12-16/docs__models.diff",
+      "old_sha256": "33570bfb3a53e01448e7586cfef039a2a1f3cdb5c5417eead8dca21f98db4ec0",
+      "new_sha256": "340a1006d7e2b4b9f1dad29a63e5074af2a71408f5e9d85c0a39f829e4684ba3",
+      "diff_file": "upstream/changes/2026-12-17/docs__models.diff",
       "snapshot": "upstream/snapshots/docs/models.md",
-      "last_detected_at": "2026-12-16T12:05:10+00:00",
+      "last_detected_at": "2026-12-17T06:52:52+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:15+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:choosing-a-model": {
       "type": "page_changed",
@@ -600,14 +600,14 @@
       "section": "模型",
       "page_url": "https://aistudio.google.com/docs/choosing-a-model",
       "markdown_url": "https://aistudio.google.com/docs/choosing-a-model.md",
-      "old_sha256": "d8f96adf4508dd9b2b214563f5c12684c2a4b5a3efe3c87b673e7f2ac70ccc0f",
-      "new_sha256": "012c587efc648874bb0ff3b46e748deb03ad4a484aff5665cc7062c0e6e4e2a5",
-      "diff_file": "upstream/changes/2026-12-16/docs__choosing-a-model.diff",
+      "old_sha256": "012c587efc648874bb0ff3b46e748deb03ad4a484aff5665cc7062c0e6e4e2a5",
+      "new_sha256": "046a4a8d3f0cc16d8f283e10d84aea3e0bfd44f7d38aca8d12d12ccf5b96c8df",
+      "diff_file": "upstream/changes/2026-12-17/docs__choosing-a-model.diff",
       "snapshot": "upstream/snapshots/docs/choosing-a-model.md",
-      "last_detected_at": "2026-12-16T12:05:10+00:00",
+      "last_detected_at": "2026-12-17T06:52:52+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:15+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:latest-model": {
       "type": "page_changed",
@@ -617,14 +617,14 @@
       "section": "模型",
       "page_url": "https://aistudio.google.com/docs/latest-model",
       "markdown_url": "https://aistudio.google.com/docs/latest-model.md",
-      "old_sha256": "672df81d17d636ce96b1559a9b82c6eb22db6b285afdb6b60ae67109b28b7e01",
-      "new_sha256": "8e861499defd94ea1c0ae62de258fee3bae670e0f04b57ee47d13109050ef984",
-      "diff_file": "upstream/changes/2026-12-16/docs__latest-model.diff",
+      "old_sha256": "8e861499defd94ea1c0ae62de258fee3bae670e0f04b57ee47d13109050ef984",
+      "new_sha256": "4ec0efab82f20a45a0838657135ff11af02007be4346e99b012be87327541271",
+      "diff_file": "upstream/changes/2026-12-17/docs__latest-model.diff",
       "snapshot": "upstream/snapshots/docs/latest-model.md",
-      "last_detected_at": "2026-12-16T12:05:11+00:00",
+      "last_detected_at": "2026-12-17T06:52:53+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:16+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:whats-new-gemini-4-neon": {
       "type": "page_changed",
@@ -651,14 +651,14 @@
       "section": "模型",
       "page_url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
       "markdown_url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md",
-      "old_sha256": "57a879c2b4d1af99b648f7006d2282be4121a3708515577a7eb67f082c8c0d23",
-      "new_sha256": "da7ad7b32c700d0b371bb6cd993b6c3c33889d54ff8ce1267467c94acac71e47",
-      "diff_file": "upstream/changes/2026-12-16/docs__whats-new-gemini-4-carbon.diff",
+      "old_sha256": "da7ad7b32c700d0b371bb6cd993b6c3c33889d54ff8ce1267467c94acac71e47",
+      "new_sha256": "a1f25a4041552625235537d9402039379e53e748e4a23b2595e1842fec1a6616",
+      "diff_file": "upstream/changes/2026-12-17/docs__whats-new-gemini-4-carbon.diff",
       "snapshot": "upstream/snapshots/docs/whats-new-gemini-4-carbon.md",
-      "last_detected_at": "2026-12-16T12:05:13+00:00",
+      "last_detected_at": "2026-12-17T06:52:55+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:17+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:whats-new-gemini-4-hydrogen": {
       "type": "page_changed",
@@ -685,14 +685,14 @@
       "section": "模型",
       "page_url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon",
       "markdown_url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon.md",
-      "old_sha256": "d145ca6adb0313d485870d44b8c58e004c1f3cfbd3e9dcab78567f6afa2691ac",
-      "new_sha256": "bc49c6dc7cf980118d25f6c08963687c4cd64519ea3fa3ccc7a94e06f784d884",
-      "diff_file": "upstream/changes/2026-12-16/docs__whats-new-gemini-4-argon.diff",
+      "old_sha256": "bc49c6dc7cf980118d25f6c08963687c4cd64519ea3fa3ccc7a94e06f784d884",
+      "new_sha256": "b909c5332fae50aa2a8521b9ecb77432e640b6c580334a6a4e9b62bfa96d93dc",
+      "diff_file": "upstream/changes/2026-12-17/docs__whats-new-gemini-4-argon.diff",
       "snapshot": "upstream/snapshots/docs/whats-new-gemini-4-argon.md",
-      "last_detected_at": "2026-12-16T12:05:15+00:00",
+      "last_detected_at": "2026-12-17T06:52:56+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:18+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:whats-new-gemini-3.8": {
       "type": "page_changed",
@@ -702,14 +702,14 @@
       "section": "模型",
       "page_url": "https://aistudio.google.com/docs/whats-new-gemini-3.8",
       "markdown_url": "https://aistudio.google.com/docs/whats-new-gemini-3.8.md",
-      "old_sha256": "12daca2c19062d7fc3d45a3c76eca3eecc5f7bdd3157ac353213411b218586d5",
-      "new_sha256": "d2fbe39a2377a99c40d484c214294f59e6daa7e288cab1ed0186551749176f19",
-      "diff_file": "upstream/changes/2026-12-16/docs__whats-new-gemini-3.8.diff",
+      "old_sha256": "d2fbe39a2377a99c40d484c214294f59e6daa7e288cab1ed0186551749176f19",
+      "new_sha256": "d56a3c9ec074b9fff0d49607d10c92b0bd5488a262ac606ea6c2f13d9e5d9217",
+      "diff_file": "upstream/changes/2026-12-17/docs__whats-new-gemini-3.8.diff",
       "snapshot": "upstream/snapshots/docs/whats-new-gemini-3.8.md",
-      "last_detected_at": "2026-12-16T12:05:15+00:00",
+      "last_detected_at": "2026-12-17T06:52:57+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:18+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:whats-new-gemini-3.7": {
       "type": "page_changed",
@@ -719,14 +719,14 @@
       "section": "模型",
       "page_url": "https://aistudio.google.com/docs/whats-new-gemini-3.7",
       "markdown_url": "https://aistudio.google.com/docs/whats-new-gemini-3.7.md",
-      "old_sha256": "7fdc0332a70fdfaa24d6ac8b8ef14991e821c2bf4f27891f8661948c05b93f91",
-      "new_sha256": "d57f6e5187b99862fc44370c3a45ce416964ee4444df97e349bac7b3d4d3b41d",
-      "diff_file": "upstream/changes/2026-12-16/docs__whats-new-gemini-3.7.diff",
+      "old_sha256": "d57f6e5187b99862fc44370c3a45ce416964ee4444df97e349bac7b3d4d3b41d",
+      "new_sha256": "3daaf21eafa4afee6f8e9ba42cf77b8feada3485f7bbbf3d77f8c4a79b20c984",
+      "diff_file": "upstream/changes/2026-12-17/docs__whats-new-gemini-3.7.diff",
       "snapshot": "upstream/snapshots/docs/whats-new-gemini-3.7.md",
-      "last_detected_at": "2026-12-16T12:05:16+00:00",
+      "last_detected_at": "2026-12-17T06:52:57+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:19+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:whats-new-gemini-3.6": {
       "type": "page_changed",
@@ -753,14 +753,14 @@
       "section": "模型",
       "page_url": "https://aistudio.google.com/docs/whats-new-gemini-3.5",
       "markdown_url": "https://aistudio.google.com/docs/whats-new-gemini-3.5.md",
-      "old_sha256": "edd2b28dc2a58b8826cdf59484f951ab98c74dcbf57676f58f6fbbc0d3f7226a",
-      "new_sha256": "93744996750c0fd74ec4e1cf364a7d3a33affc483448531c63900183bbe8164e",
-      "diff_file": "upstream/changes/2026-12-16/docs__whats-new-gemini-3.5.diff",
+      "old_sha256": "93744996750c0fd74ec4e1cf364a7d3a33affc483448531c63900183bbe8164e",
+      "new_sha256": "abdb3afe8a27a65892722f5589d2c112193983b7cb8fe9650eb7ea70347b475a",
+      "diff_file": "upstream/changes/2026-12-17/docs__whats-new-gemini-3.5.diff",
       "snapshot": "upstream/snapshots/docs/whats-new-gemini-3.5.md",
-      "last_detected_at": "2026-12-16T12:05:18+00:00",
+      "last_detected_at": "2026-12-17T06:52:59+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:20+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:text-generation": {
       "type": "page_changed",
@@ -770,14 +770,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/text-generation",
       "markdown_url": "https://aistudio.google.com/docs/text-generation.md",
-      "old_sha256": "842c12f97a0b12e76f2b0efe30c4832613fc441eff290d7aae35bcb3feff6d0a",
-      "new_sha256": "740bea4a98cf4fb01adec75719ea87cccbe9b2b73d64c5f61d8b4b472a465a21",
-      "diff_file": "upstream/changes/2026-12-15/docs__text-generation.diff",
+      "old_sha256": "740bea4a98cf4fb01adec75719ea87cccbe9b2b73d64c5f61d8b4b472a465a21",
+      "new_sha256": "a8fde4e83a644c9872a7272a9fa8bf5f89627ba1d7a364dac355547f2a86ee7f",
+      "diff_file": "upstream/changes/2026-12-17/docs__text-generation.diff",
       "snapshot": "upstream/snapshots/docs/text-generation.md",
-      "last_detected_at": "2026-12-15T20:00:21+00:00",
+      "last_detected_at": "2026-12-17T06:53:00+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:21+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:image-understanding": {
       "type": "page_changed",
@@ -787,14 +787,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/image-understanding",
       "markdown_url": "https://aistudio.google.com/docs/image-understanding.md",
-      "old_sha256": "bacea36515b01655eae99ba2d25492f522a31e497af328d43765fed6a8f5477e",
-      "new_sha256": "a5b54ff4957e136b2b15ec2d6dd4287876f8a80887dfbc5e98fa04495200193f",
-      "diff_file": "upstream/changes/2026-12-15/docs__image-understanding.diff",
+      "old_sha256": "a5b54ff4957e136b2b15ec2d6dd4287876f8a80887dfbc5e98fa04495200193f",
+      "new_sha256": "a9fa8d15fe1845447f50843c52505a4fcdd067dd7f7832820e658d7089038265",
+      "diff_file": "upstream/changes/2026-12-17/docs__image-understanding.diff",
       "snapshot": "upstream/snapshots/docs/image-understanding.md",
-      "last_detected_at": "2026-12-15T20:00:21+00:00",
+      "last_detected_at": "2026-12-17T06:53:01+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:21+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:video": {
       "type": "page_changed",
@@ -821,14 +821,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/video-understanding",
       "markdown_url": "https://aistudio.google.com/docs/video-understanding.md",
-      "old_sha256": "4d6ad4cd95ccfa48ac61af7e3bad290b1ae472e4ede03e0f60152e0927af8874",
-      "new_sha256": "d945cbd1d6d1e207b75a0aeac80c3eb1aa13ad4e198bb8a7eddec0ab58a0be75",
-      "diff_file": "upstream/changes/2026-12-16/docs__video-understanding.diff",
+      "old_sha256": "d945cbd1d6d1e207b75a0aeac80c3eb1aa13ad4e198bb8a7eddec0ab58a0be75",
+      "new_sha256": "92f0e6f59ee9e91a701dc17b7094c792ef7342eb79c69810d57316dfa1024417",
+      "diff_file": "upstream/changes/2026-12-17/docs__video-understanding.diff",
       "snapshot": "upstream/snapshots/docs/video-understanding.md",
-      "last_detected_at": "2026-12-16T12:05:21+00:00",
+      "last_detected_at": "2026-12-17T06:53:02+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:22+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:document-processing": {
       "type": "page_changed",
@@ -838,14 +838,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/document-processing",
       "markdown_url": "https://aistudio.google.com/docs/document-processing.md",
-      "old_sha256": "ec75fa9dab32089e55fda176ddbf97a76d2c4da145bf989ad50e2fb5179100ea",
-      "new_sha256": "ec5e5a93bb62992249f3dd950aaa66365add948341aaf14e6305c5f0e11b1828",
-      "diff_file": "upstream/changes/2026-12-15/docs__document-processing.diff",
+      "old_sha256": "ec5e5a93bb62992249f3dd950aaa66365add948341aaf14e6305c5f0e11b1828",
+      "new_sha256": "4741331874834d87c6543e83b30af08deae390fcbde48242433109ba37dc73e1",
+      "diff_file": "upstream/changes/2026-12-17/docs__document-processing.diff",
       "snapshot": "upstream/snapshots/docs/document-processing.md",
-      "last_detected_at": "2026-12-15T20:00:23+00:00",
+      "last_detected_at": "2026-12-17T06:53:03+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:23+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:audio": {
       "type": "page_changed",
@@ -855,14 +855,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/audio",
       "markdown_url": "https://aistudio.google.com/docs/audio.md",
-      "old_sha256": "7ce374ba8d29260390182edcc874dfa0f470078cc2117714b5b42f92afc87517",
-      "new_sha256": "492b0aa60b8c744ff634a68f13743b6883853ca84e4c496611a4c542e56dc2d1",
-      "diff_file": "upstream/changes/2026-12-15/docs__audio.diff",
+      "old_sha256": "492b0aa60b8c744ff634a68f13743b6883853ca84e4c496611a4c542e56dc2d1",
+      "new_sha256": "efea084f9e1bc5aa27101d76c9f64943018e3c0a6dec67a8fd0cdb99289a6191",
+      "diff_file": "upstream/changes/2026-12-17/docs__audio.diff",
       "snapshot": "upstream/snapshots/docs/audio.md",
-      "last_detected_at": "2026-12-15T20:00:24+00:00",
+      "last_detected_at": "2026-12-17T06:53:04+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:24+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:thinking": {
       "type": "page_changed",
@@ -872,14 +872,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/thinking",
       "markdown_url": "https://aistudio.google.com/docs/thinking.md",
-      "old_sha256": "139ab966379d78f3e2fbc4fabf47d17915e06a46274800689b99ac4622b0172d",
-      "new_sha256": "b498714509d7615d0c531eedbfa2ab7e451720169af5fb00bec127dab447ff4f",
-      "diff_file": "upstream/changes/2026-12-16/docs__thinking.diff",
+      "old_sha256": "b498714509d7615d0c531eedbfa2ab7e451720169af5fb00bec127dab447ff4f",
+      "new_sha256": "f7cd335dced92fb12b195aa0625ad33ef2b7977051b4e571c8b88bed8ae520b7",
+      "diff_file": "upstream/changes/2026-12-17/docs__thinking.diff",
       "snapshot": "upstream/snapshots/docs/thinking.md",
-      "last_detected_at": "2026-12-16T12:05:24+00:00",
+      "last_detected_at": "2026-12-17T06:53:04+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:24+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:structured-output": {
       "type": "page_changed",
@@ -889,14 +889,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/structured-output",
       "markdown_url": "https://aistudio.google.com/docs/structured-output.md",
-      "old_sha256": "4912db0e0cb80662289bc6b8b02dbbc60224519b8a1b6257c2ac0201d189a515",
-      "new_sha256": "7cc0853e2c5b001ada80bdd8c3f19b7aaff0487321a3f5337d1f1a9a3d9c9224",
-      "diff_file": "upstream/changes/2026-12-16/docs__structured-output.diff",
+      "old_sha256": "7cc0853e2c5b001ada80bdd8c3f19b7aaff0487321a3f5337d1f1a9a3d9c9224",
+      "new_sha256": "601564a13bcc8c8b65d34284c339dc70a8ae93052238c146ce26b555f4971c39",
+      "diff_file": "upstream/changes/2026-12-17/docs__structured-output.diff",
       "snapshot": "upstream/snapshots/docs/structured-output.md",
-      "last_detected_at": "2026-12-16T12:05:25+00:00",
+      "last_detected_at": "2026-12-17T06:53:06+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:25+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:function-calling": {
       "type": "page_changed",
@@ -906,14 +906,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/function-calling",
       "markdown_url": "https://aistudio.google.com/docs/function-calling.md",
-      "old_sha256": "fddb65fe67ac6142efd312e4a254f4b76b5b1095d95211b201d56579296cc71d",
-      "new_sha256": "4a71533bd3e5c9e0a5e2695e08131a37410f0e4fdcacf7b23a64aff89c94601a",
-      "diff_file": "upstream/changes/2026-12-16/docs__function-calling.diff",
+      "old_sha256": "4a71533bd3e5c9e0a5e2695e08131a37410f0e4fdcacf7b23a64aff89c94601a",
+      "new_sha256": "2935c45b2c91637f244a1d5bd744a9f3d8006530ef1692f4562f4c9b26a95008",
+      "diff_file": "upstream/changes/2026-12-17/docs__function-calling.diff",
       "snapshot": "upstream/snapshots/docs/function-calling.md",
-      "last_detected_at": "2026-12-16T12:05:26+00:00",
+      "last_detected_at": "2026-12-17T06:53:07+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:26+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:long-context": {
       "type": "page_changed",
@@ -957,14 +957,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/image-generation",
       "markdown_url": "https://aistudio.google.com/docs/image-generation.md",
-      "old_sha256": "768dd8c622599d216732efb27ebae3650bcdd21c49f9199d8022edc7cfde0e4d",
-      "new_sha256": "7413c2bb488a6adcaf0e2e5e3ab0078ca6b27785f9c0964e0941c24edd4e4722",
-      "diff_file": "upstream/changes/2026-12-15/docs__image-generation.diff",
+      "old_sha256": "7413c2bb488a6adcaf0e2e5e3ab0078ca6b27785f9c0964e0941c24edd4e4722",
+      "new_sha256": "96451b9d225bcfce44859050edb7a1a056d8cc36447b4ce41ce190ac6a42e2f8",
+      "diff_file": "upstream/changes/2026-12-17/docs__image-generation.diff",
       "snapshot": "upstream/snapshots/docs/image-generation.md",
-      "last_detected_at": "2026-12-15T20:00:28+00:00",
+      "last_detected_at": "2026-12-17T06:53:10+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:28+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:imagen": {
       "type": "page_changed",
@@ -1042,14 +1042,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/voice-replication",
       "markdown_url": "https://aistudio.google.com/docs/voice-replication.md",
-      "old_sha256": "783abbe48bbd79a9b60c98aae3b38869decfe6de056bf825f835def454069ffa",
-      "new_sha256": "8300721ca7d724e06f42ab08b94751a299068bb934a0294d23ff17fad3a242e3",
-      "diff_file": "upstream/changes/2026-12-15/docs__voice-replication.diff",
+      "old_sha256": "8300721ca7d724e06f42ab08b94751a299068bb934a0294d23ff17fad3a242e3",
+      "new_sha256": "c66803b9bd867c2cefdbf5ca4fbf7f07384a300f0805702abe769628b7356789",
+      "diff_file": "upstream/changes/2026-12-17/docs__voice-replication.diff",
       "snapshot": "upstream/snapshots/docs/voice-replication.md",
-      "last_detected_at": "2026-12-15T20:00:31+00:00",
+      "last_detected_at": "2026-12-17T06:53:14+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:31+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:voice-remixing": {
       "type": "page_changed",
@@ -1110,14 +1110,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/music-generation",
       "markdown_url": "https://aistudio.google.com/docs/music-generation.md",
-      "old_sha256": "293bec86a9d980e011b73117261bc38b7027870be12f61c5612a5d0ca3c9c7d2",
-      "new_sha256": "89d5db88039be908e55a7a7fdc895421c68ac8316f0837b7250a3040827406f7",
-      "diff_file": "upstream/changes/2026-12-15/docs__music-generation.diff",
+      "old_sha256": "89d5db88039be908e55a7a7fdc895421c68ac8316f0837b7250a3040827406f7",
+      "new_sha256": "3bb99136292bb68025717cd2e97b08b8a3384489d2fc2c8e57888f83dc422ba0",
+      "diff_file": "upstream/changes/2026-12-17/docs__music-generation.diff",
       "snapshot": "upstream/snapshots/docs/music-generation.md",
-      "last_detected_at": "2026-12-15T20:00:33+00:00",
+      "last_detected_at": "2026-12-17T06:53:18+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:33+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:realtime-music-generation": {
       "type": "page_changed",
@@ -1127,14 +1127,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/realtime-music-generation",
       "markdown_url": "https://aistudio.google.com/docs/realtime-music-generation.md",
-      "old_sha256": "3ec07eff5d3d6ba217c6ceb497c35d0b14c024403f14720f190545cbdf76afef",
-      "new_sha256": "af1f3bb91f174c9f3cc6ab6695661d1aca7eeba53f9249e5363257a9ed351224",
-      "diff_file": "upstream/changes/2026-12-15/docs__realtime-music-generation.diff",
+      "old_sha256": "af1f3bb91f174c9f3cc6ab6695661d1aca7eeba53f9249e5363257a9ed351224",
+      "new_sha256": "53ded64eb85c0ba2bdf60d20b7b884d25dc9623084fc9804ef85588728b45bf7",
+      "diff_file": "upstream/changes/2026-12-17/docs__realtime-music-generation.diff",
       "snapshot": "upstream/snapshots/docs/realtime-music-generation.md",
-      "last_detected_at": "2026-12-15T20:00:34+00:00",
+      "last_detected_at": "2026-12-17T06:53:19+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:34+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:lyria-prompt-guide": {
       "type": "page_changed",
@@ -1144,14 +1144,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/lyria-prompt-guide",
       "markdown_url": "https://aistudio.google.com/docs/lyria-prompt-guide.md",
-      "old_sha256": "a211f2e9b34c71dee7ec4c1cfaa1c9f153cb241c46071c6edc314ff3d82365e2",
-      "new_sha256": "14684ff56b60a20378c69e89c8f2a55916cb9e1e7db3db99f0a6ef898ccc69f3",
-      "diff_file": "upstream/changes/2026-12-15/docs__lyria-prompt-guide.diff",
+      "old_sha256": "14684ff56b60a20378c69e89c8f2a55916cb9e1e7db3db99f0a6ef898ccc69f3",
+      "new_sha256": "64312958cd7b76c3d361339de549f7faf8c775a63fc42a65c2c5d1d6db4f6836",
+      "diff_file": "upstream/changes/2026-12-17/docs__lyria-prompt-guide.diff",
       "snapshot": "upstream/snapshots/docs/lyria-prompt-guide.md",
-      "last_detected_at": "2026-12-15T20:00:34+00:00",
+      "last_detected_at": "2026-12-17T06:53:20+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:34+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:omni": {
       "type": "page_changed",
@@ -1161,14 +1161,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/omni",
       "markdown_url": "https://aistudio.google.com/docs/omni.md",
-      "old_sha256": "ee42e74cdeae519f48781084b36e3f5410118f2735b1f736fc67c7fac9e5c83a",
-      "new_sha256": "548875bb2e88abb12e9319570e8cf34a983bf3974a7a9491889954020689e1cf",
-      "diff_file": "upstream/changes/2026-12-15/docs__omni.diff",
+      "old_sha256": "548875bb2e88abb12e9319570e8cf34a983bf3974a7a9491889954020689e1cf",
+      "new_sha256": "e7e534fd673ee29e0d81385bae290024561fea4437f23717a842dfb571620e81",
+      "diff_file": "upstream/changes/2026-12-17/docs__omni.diff",
       "snapshot": "upstream/snapshots/docs/omni.md",
-      "last_detected_at": "2026-12-15T20:00:35+00:00",
+      "last_detected_at": "2026-12-17T06:53:20+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:35+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:decisions-api": {
       "type": "page_changed",
@@ -1229,14 +1229,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/robotics-overview",
       "markdown_url": "https://aistudio.google.com/docs/robotics-overview.md",
-      "old_sha256": "4ab4cf7efa83e034e7e3e8ac2855452a8388d9eba2cd9bb57063c4e8bc6fe3cd",
-      "new_sha256": "5da7464d593517cb4cde9685768e34e1b0640aba86ca7eee431cee0ccfb0314b",
-      "diff_file": "upstream/changes/2026-12-15/docs__robotics-overview.diff",
+      "old_sha256": "5da7464d593517cb4cde9685768e34e1b0640aba86ca7eee431cee0ccfb0314b",
+      "new_sha256": "842c5cd2afe94d6c00b5369a8e891ac2553b3a1d9b2e73f695e0ab78c825f115",
+      "diff_file": "upstream/changes/2026-12-17/docs__robotics-overview.diff",
       "snapshot": "upstream/snapshots/docs/robotics-overview.md",
-      "last_detected_at": "2026-12-15T20:00:37+00:00",
+      "last_detected_at": "2026-12-17T06:53:24+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:37+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:robotics-spatial": {
       "type": "page_changed",
@@ -1348,14 +1348,14 @@
       "section": "智能体",
       "page_url": "https://aistudio.google.com/docs/managed-agents-quickstart",
       "markdown_url": "https://aistudio.google.com/docs/managed-agents-quickstart.md",
-      "old_sha256": "34d7ee19e305d9665deb6fa9898d0527cb254ddba17af6f4a5ac5d5f93cf4dee",
-      "new_sha256": "904a804de50c2403bbdbe6dd8e47f0784008a1b55c4a4c117bd8287386d149a7",
-      "diff_file": "upstream/changes/2026-12-15/docs__managed-agents-quickstart.diff",
+      "old_sha256": "904a804de50c2403bbdbe6dd8e47f0784008a1b55c4a4c117bd8287386d149a7",
+      "new_sha256": "e8df862cdd7950e238ce0f7f66e9a3a0453e51eaeb610709dbb66b701b1236b8",
+      "diff_file": "upstream/changes/2026-12-17/docs__managed-agents-quickstart.diff",
       "snapshot": "upstream/snapshots/docs/managed-agents-quickstart.md",
-      "last_detected_at": "2026-12-15T20:00:41+00:00",
+      "last_detected_at": "2026-12-17T06:53:28+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:41+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:antigravity-agent": {
       "type": "page_changed",
@@ -1365,14 +1365,14 @@
       "section": "智能体",
       "page_url": "https://aistudio.google.com/docs/antigravity-agent",
       "markdown_url": "https://aistudio.google.com/docs/antigravity-agent.md",
-      "old_sha256": "f09a9ef4f4139946d0d39bd918424d47df0dee279eacc78b0af8837d7983c3d3",
-      "new_sha256": "95fbb1fb83f3c1c59d1f934b47fd8233478f4f78e815a2fb1eb3d0b833de15ab",
-      "diff_file": "upstream/changes/2026-12-15/docs__antigravity-agent.diff",
+      "old_sha256": "95fbb1fb83f3c1c59d1f934b47fd8233478f4f78e815a2fb1eb3d0b833de15ab",
+      "new_sha256": "da475618b507cef0333b33ede633a6f527781212911ea39975eb5d5b10c27e80",
+      "diff_file": "upstream/changes/2026-12-17/docs__antigravity-agent.diff",
       "snapshot": "upstream/snapshots/docs/antigravity-agent.md",
-      "last_detected_at": "2026-12-15T20:00:41+00:00",
+      "last_detected_at": "2026-12-17T06:53:29+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:41+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:custom-agents": {
       "type": "page_changed",
@@ -1382,14 +1382,14 @@
       "section": "智能体",
       "page_url": "https://aistudio.google.com/docs/custom-agents",
       "markdown_url": "https://aistudio.google.com/docs/custom-agents.md",
-      "old_sha256": "5b354037834915f2e6f09b56001b0ce64f4f735809012c037d0a2c12e8e0f806",
-      "new_sha256": "4c79a0da9509a4058dbf31e690b810f5c1648053c656004ac395e671a2793694",
-      "diff_file": "upstream/changes/2026-12-15/docs__custom-agents.diff",
+      "old_sha256": "4c79a0da9509a4058dbf31e690b810f5c1648053c656004ac395e671a2793694",
+      "new_sha256": "f67d7488d1071cf9a3ffa325724b88fa2963d337f8e7b861eed821949a71a37c",
+      "diff_file": "upstream/changes/2026-12-17/docs__custom-agents.diff",
       "snapshot": "upstream/snapshots/docs/custom-agents.md",
-      "last_detected_at": "2026-12-15T20:00:42+00:00",
+      "last_detected_at": "2026-12-17T06:53:30+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:42+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:agent-environment": {
       "type": "page_changed",
@@ -1433,14 +1433,14 @@
       "section": "智能体",
       "page_url": "https://aistudio.google.com/docs/agent-hooks",
       "markdown_url": "https://aistudio.google.com/docs/agent-hooks.md",
-      "old_sha256": "4f8f7d7210be85ed25a3e1a97c4dc14f182d62b4354c5b3bf5677c85dca6335e",
-      "new_sha256": "d9fa823df0b408c6cd6c49d258333324df6d170bf6318c2f24744133e7934cc7",
-      "diff_file": "upstream/changes/2026-12-15/docs__agent-hooks.diff",
+      "old_sha256": "d9fa823df0b408c6cd6c49d258333324df6d170bf6318c2f24744133e7934cc7",
+      "new_sha256": "f739e96434630d733e04faa24ae2137eef4f53d59af08bb320ae1b515282fcb8",
+      "diff_file": "upstream/changes/2026-12-17/docs__agent-hooks.diff",
       "snapshot": "upstream/snapshots/docs/agent-hooks.md",
-      "last_detected_at": "2026-12-15T20:00:44+00:00",
+      "last_detected_at": "2026-12-17T06:53:32+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:44+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:deep-research": {
       "type": "page_changed",
@@ -1450,14 +1450,14 @@
       "section": "智能体",
       "page_url": "https://aistudio.google.com/docs/deep-research",
       "markdown_url": "https://aistudio.google.com/docs/deep-research.md",
-      "old_sha256": "16b5c211cadabcab1dc28872e0b7eb894f27359f1d25f6f03fed2905c15ed21d",
-      "new_sha256": "274c1d05b411e5a9768a078dd02f6ff495b07875eb4cfeeeeb630b9ae0948f51",
-      "diff_file": "upstream/changes/2026-12-15/docs__deep-research.diff",
+      "old_sha256": "274c1d05b411e5a9768a078dd02f6ff495b07875eb4cfeeeeb630b9ae0948f51",
+      "new_sha256": "febb73ebcde471f1d99b951e734d71c38a551343815630cd5334b1913885581b",
+      "diff_file": "upstream/changes/2026-12-17/docs__deep-research.diff",
       "snapshot": "upstream/snapshots/docs/deep-research.md",
-      "last_detected_at": "2026-12-15T20:00:44+00:00",
+      "last_detected_at": "2026-12-17T06:53:33+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:44+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:tools": {
       "type": "page_changed",
@@ -1484,14 +1484,14 @@
       "section": "工具",
       "page_url": "https://aistudio.google.com/docs/google-search",
       "markdown_url": "https://aistudio.google.com/docs/google-search.md",
-      "old_sha256": "1bf65f59eaad51ddaaaf193bffc6cbc12d4eb3c238d09e9e7b6f214aac803d14",
-      "new_sha256": "fa69afc6ea1d9049e442175cd4e7838cee75f61454fb23b8c4015da7ddd5db63",
-      "diff_file": "upstream/changes/2026-12-16/docs__google-search.diff",
+      "old_sha256": "fa69afc6ea1d9049e442175cd4e7838cee75f61454fb23b8c4015da7ddd5db63",
+      "new_sha256": "203e1e8b8d1447feb4a2e44550f26f804fb44e966b174437f20477ee0f57616b",
+      "diff_file": "upstream/changes/2026-12-17/docs__google-search.diff",
       "snapshot": "upstream/snapshots/docs/google-search.md",
-      "last_detected_at": "2026-12-16T12:05:54+00:00",
+      "last_detected_at": "2026-12-17T06:53:34+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:45+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:maps-grounding": {
       "type": "page_changed",
@@ -1501,14 +1501,14 @@
       "section": "工具",
       "page_url": "https://aistudio.google.com/docs/maps-grounding",
       "markdown_url": "https://aistudio.google.com/docs/maps-grounding.md",
-      "old_sha256": "b25862f00e822cb2030ab5c8b10a45dd7dcfba4e8e3e9324db1b94bc844d0112",
-      "new_sha256": "1b975961ead26d3b853bed55027cd3704edf30cd84c1a2bcab4d237b264eb2cf",
-      "diff_file": "upstream/changes/2026-12-16/docs__maps-grounding.diff",
+      "old_sha256": "1b975961ead26d3b853bed55027cd3704edf30cd84c1a2bcab4d237b264eb2cf",
+      "new_sha256": "b1f8e17752c0653a85f56167bbe479673778a14b337422a0481e3377c784ac9c",
+      "diff_file": "upstream/changes/2026-12-17/docs__maps-grounding.diff",
       "snapshot": "upstream/snapshots/docs/maps-grounding.md",
-      "last_detected_at": "2026-12-16T12:05:55+00:00",
+      "last_detected_at": "2026-12-17T06:53:36+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:46+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:code-execution": {
       "type": "page_changed",
@@ -1518,14 +1518,14 @@
       "section": "工具",
       "page_url": "https://aistudio.google.com/docs/code-execution",
       "markdown_url": "https://aistudio.google.com/docs/code-execution.md",
-      "old_sha256": "798b04b7ea2c52ccdcdd7332e00a74eee9d68a8b02078fece5d3f2b8478e35c0",
-      "new_sha256": "4829321e8b639e590c1c1bee4b1fb565b6e384b74a6fc6a8a3b51183b67298a3",
-      "diff_file": "upstream/changes/2026-12-15/docs__code-execution.diff",
+      "old_sha256": "4829321e8b639e590c1c1bee4b1fb565b6e384b74a6fc6a8a3b51183b67298a3",
+      "new_sha256": "6a4e5b9e1ec3b000d689cebb85701102fa692a4cc1880b2b5ba11026f5179270",
+      "diff_file": "upstream/changes/2026-12-17/docs__code-execution.diff",
       "snapshot": "upstream/snapshots/docs/code-execution.md",
-      "last_detected_at": "2026-12-15T20:00:46+00:00",
+      "last_detected_at": "2026-12-17T06:53:36+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:46+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:url-context": {
       "type": "page_changed",
@@ -1535,14 +1535,14 @@
       "section": "工具",
       "page_url": "https://aistudio.google.com/docs/url-context",
       "markdown_url": "https://aistudio.google.com/docs/url-context.md",
-      "old_sha256": "662f0efc544bd7da5dd04bde632d054df485167771a2f828ae983b6a5b6f8b20",
-      "new_sha256": "22edf7d426a72dd84fc1a6c99071d48255d27e92ebdf80f66610df1db0b6405e",
-      "diff_file": "upstream/changes/2026-12-16/docs__url-context.diff",
+      "old_sha256": "22edf7d426a72dd84fc1a6c99071d48255d27e92ebdf80f66610df1db0b6405e",
+      "new_sha256": "6ecbf8634244b8850c221a03dd8bbae833a7521d89fc45541dad3496ef6c2ee4",
+      "diff_file": "upstream/changes/2026-12-17/docs__url-context.diff",
       "snapshot": "upstream/snapshots/docs/url-context.md",
-      "last_detected_at": "2026-12-16T12:05:57+00:00",
+      "last_detected_at": "2026-12-17T06:53:38+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:47+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:computer-use": {
       "type": "page_changed",
@@ -1552,14 +1552,14 @@
       "section": "工具",
       "page_url": "https://aistudio.google.com/docs/computer-use",
       "markdown_url": "https://aistudio.google.com/docs/computer-use.md",
-      "old_sha256": "c59d285d96c89a39998073bb5d0652dc5b8ba48a91e5d348b6136f6c559ff3f9",
-      "new_sha256": "a1174737a65ba9fa4b328009880d244f5f89ee10b7ad9069375fc361b9c39f17",
-      "diff_file": "upstream/changes/2026-12-16/docs__computer-use.diff",
+      "old_sha256": "a1174737a65ba9fa4b328009880d244f5f89ee10b7ad9069375fc361b9c39f17",
+      "new_sha256": "86b22010bada951c8f17096e637fa3319323fca50670cd3467242fbb2b9a5253",
+      "diff_file": "upstream/changes/2026-12-17/docs__computer-use.diff",
       "snapshot": "upstream/snapshots/docs/computer-use.md",
-      "last_detected_at": "2026-12-16T12:05:57+00:00",
+      "last_detected_at": "2026-12-17T06:53:39+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:48+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:file-search": {
       "type": "page_changed",
@@ -1569,14 +1569,14 @@
       "section": "工具",
       "page_url": "https://aistudio.google.com/docs/file-search",
       "markdown_url": "https://aistudio.google.com/docs/file-search.md",
-      "old_sha256": "eebb62adb57e13b57d8e215c5090782eb62516183593d7c7502e64550fd16704",
-      "new_sha256": "f293d293c9b2c1a77a74cc8b2249bdb6c357ee728c08e77348ab9a68aec1a2ca",
-      "diff_file": "upstream/changes/2026-12-16/docs__file-search.diff",
+      "old_sha256": "f293d293c9b2c1a77a74cc8b2249bdb6c357ee728c08e77348ab9a68aec1a2ca",
+      "new_sha256": "9fa7a8de1be3f51bb3d7e86480236872aa8e8ee44904ef708be51cd2b33851d3",
+      "diff_file": "upstream/changes/2026-12-17/docs__file-search.diff",
       "snapshot": "upstream/snapshots/docs/file-search.md",
-      "last_detected_at": "2026-12-16T12:05:58+00:00",
+      "last_detected_at": "2026-12-17T06:53:39+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:48+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:tool-retrieval": {
       "type": "page_changed",
@@ -1603,14 +1603,14 @@
       "section": "工具",
       "page_url": "https://aistudio.google.com/docs/tool-combination",
       "markdown_url": "https://aistudio.google.com/docs/tool-combination.md",
-      "old_sha256": "5abd49151883406d54314412b620b7829c79156f77f16c329f298a06847b9525",
-      "new_sha256": "21f71d217adca6b9713336ea78c77bbd699614919eabbffb76383b728682ce6e",
-      "diff_file": "upstream/changes/2026-12-15/docs__tool-combination.diff",
+      "old_sha256": "21f71d217adca6b9713336ea78c77bbd699614919eabbffb76383b728682ce6e",
+      "new_sha256": "d40934f7e0c4c14e49fe23b657db12e7ef8752605c2d11376f80688c2205427e",
+      "diff_file": "upstream/changes/2026-12-17/docs__tool-combination.diff",
       "snapshot": "upstream/snapshots/docs/tool-combination.md",
-      "last_detected_at": "2026-12-15T20:00:49+00:00",
+      "last_detected_at": "2026-12-17T06:53:41+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:49+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api": {
       "type": "page_changed",
@@ -1620,14 +1620,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api",
       "markdown_url": "https://aistudio.google.com/docs/live-api.md",
-      "old_sha256": "f19f522fab651e6744e84172fe9f8b812db1eefa923478ad0cc5629e9dfd9e8d",
-      "new_sha256": "2016f43d9021155274ce0ec6412e47ae074a16ee2cab9fe2e2a429ca2e9e1819",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api.diff",
+      "old_sha256": "2016f43d9021155274ce0ec6412e47ae074a16ee2cab9fe2e2a429ca2e9e1819",
+      "new_sha256": "3dec45a7e603d28ba471952b1a7fdf4335c8f08ff9fbf508a38c77599a09c74b",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api.diff",
       "snapshot": "upstream/snapshots/docs/live-api.md",
-      "last_detected_at": "2026-12-15T20:00:50+00:00",
+      "last_detected_at": "2026-12-17T06:53:42+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:50+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api/live-translate": {
       "type": "page_changed",
@@ -1654,14 +1654,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api/get-started-sdk",
       "markdown_url": "https://aistudio.google.com/docs/live-api/get-started-sdk.md",
-      "old_sha256": "45260b0c66d368adb6444958790883b7239992134223ab5c8dbcc3b9be711111",
-      "new_sha256": "80f6cd9c627e5ee1a41e5d6b18be1cd7564f26fd5e263c36f0e0ce47f76c4a06",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api__get-started-sdk.diff",
+      "old_sha256": "80f6cd9c627e5ee1a41e5d6b18be1cd7564f26fd5e263c36f0e0ce47f76c4a06",
+      "new_sha256": "64ef16139f02f0ded06d89ec4c2d7f3edd860d7e481437f14a694a5c4d7da593",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api__get-started-sdk.diff",
       "snapshot": "upstream/snapshots/docs/live-api/get-started-sdk.md",
-      "last_detected_at": "2026-12-15T20:00:51+00:00",
+      "last_detected_at": "2026-12-17T06:53:44+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:51+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api/get-started-websocket": {
       "type": "page_changed",
@@ -1671,14 +1671,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api/get-started-websocket",
       "markdown_url": "https://aistudio.google.com/docs/live-api/get-started-websocket.md",
-      "old_sha256": "41ef84bd808815d2b26226e6941d4937fca470512c3fc74b977870f2b17d0912",
-      "new_sha256": "9e953f4567a526f7d050230e50fd10c2619b80515dc473d17bfcb08a4d183a03",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api__get-started-websocket.diff",
+      "old_sha256": "9e953f4567a526f7d050230e50fd10c2619b80515dc473d17bfcb08a4d183a03",
+      "new_sha256": "dfb62c0045645db795f04e1ededb8bfe164b11908d498bd26896a844171371af",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api__get-started-websocket.diff",
       "snapshot": "upstream/snapshots/docs/live-api/get-started-websocket.md",
-      "last_detected_at": "2026-12-15T20:00:51+00:00",
+      "last_detected_at": "2026-12-17T06:53:44+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:51+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api/capabilities": {
       "type": "page_changed",
@@ -1688,14 +1688,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api/capabilities",
       "markdown_url": "https://aistudio.google.com/docs/live-api/capabilities.md",
-      "old_sha256": "47d1e74213ea23d7954c5026c6c4ceed19e61ec79f88fd1e42981baa9144b1f9",
-      "new_sha256": "a3260b523f23dd1ceea764aa5a37b12fcc35dd151e466caa4f5780de255532ff",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api__capabilities.diff",
+      "old_sha256": "a3260b523f23dd1ceea764aa5a37b12fcc35dd151e466caa4f5780de255532ff",
+      "new_sha256": "d2d7f7e92115a0e74170a7ed9abe32925a08c23fc5fcf3901b9dde5eb6d2feeb",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api__capabilities.diff",
       "snapshot": "upstream/snapshots/docs/live-api/capabilities.md",
-      "last_detected_at": "2026-12-15T20:00:52+00:00",
+      "last_detected_at": "2026-12-17T06:53:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:52+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api/thinking": {
       "type": "page_changed",
@@ -1705,14 +1705,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api/thinking",
       "markdown_url": "https://aistudio.google.com/docs/live-api/thinking.md",
-      "old_sha256": "b34fb2bcbebb585a78458b2c901a064d570d8ff8c0eaffb53bd7074d7b9da918",
-      "new_sha256": "c5e754d1a6a7318d5e1828fde4aea6e951706e0b116ee3ba03f34a126bfa7d85",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api__thinking.diff",
+      "old_sha256": "c5e754d1a6a7318d5e1828fde4aea6e951706e0b116ee3ba03f34a126bfa7d85",
+      "new_sha256": "8a79575da534f02c9399f2209a65253607977e2cac33cbb7d464b2a2dc20cf36",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api__thinking.diff",
       "snapshot": "upstream/snapshots/docs/live-api/thinking.md",
-      "last_detected_at": "2026-12-15T20:00:53+00:00",
+      "last_detected_at": "2026-12-17T06:53:46+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:53+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api/live-transcribe": {
       "type": "page_changed",
@@ -1722,14 +1722,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api/live-transcribe",
       "markdown_url": "https://aistudio.google.com/docs/live-api/live-transcribe.md",
-      "old_sha256": "e161458eb7b63dd82967455acddb8aadaa384f28dcce642864f57790868bba81",
-      "new_sha256": "a6894785f28b08b9d7caea7e0b70c845d263a28e186bb14beac6a20c02e5b45c",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api__live-transcribe.diff",
+      "old_sha256": "a6894785f28b08b9d7caea7e0b70c845d263a28e186bb14beac6a20c02e5b45c",
+      "new_sha256": "faac6f654d024a764b66966cf9ae6cc7ce998f8fda4a033c246926a485a677cc",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api__live-transcribe.diff",
       "snapshot": "upstream/snapshots/docs/live-api/live-transcribe.md",
-      "last_detected_at": "2026-12-15T20:00:53+00:00",
+      "last_detected_at": "2026-12-17T06:53:47+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:53+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api/tools": {
       "type": "page_changed",
@@ -1739,14 +1739,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api/tools",
       "markdown_url": "https://aistudio.google.com/docs/live-api/tools.md",
-      "old_sha256": "0682c42b7a7d78e1e2876bea16f27f2398073422e27e3bbdc84bc503872ef8e9",
-      "new_sha256": "1150311273d372a06ef1931b1acbe856989d042edf44becc54ec6f342bbb9ac2",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api__tools.diff",
+      "old_sha256": "1150311273d372a06ef1931b1acbe856989d042edf44becc54ec6f342bbb9ac2",
+      "new_sha256": "e5ff73e4d4c3ec154d38967a8e5d3b502859e88b41301bbee73f1a3735789d86",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api__tools.diff",
       "snapshot": "upstream/snapshots/docs/live-api/tools.md",
-      "last_detected_at": "2026-12-15T20:00:54+00:00",
+      "last_detected_at": "2026-12-17T06:53:47+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:54+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api/session-management": {
       "type": "page_changed",
@@ -1756,14 +1756,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api/session-management",
       "markdown_url": "https://aistudio.google.com/docs/live-api/session-management.md",
-      "old_sha256": "13be2c7c49677e019ac591f6f04f69b8f05427d7632d2c529e1d6c909f148798",
-      "new_sha256": "005fcb6981150664b44140104c0946b7fddd5b391bf6957357e26974f1812b49",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api__session-management.diff",
+      "old_sha256": "005fcb6981150664b44140104c0946b7fddd5b391bf6957357e26974f1812b49",
+      "new_sha256": "2507bb87a4f8be2b68c802c173b103a146b30407f74671aeafda19d882658274",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api__session-management.diff",
       "snapshot": "upstream/snapshots/docs/live-api/session-management.md",
-      "last_detected_at": "2026-12-15T20:00:54+00:00",
+      "last_detected_at": "2026-12-17T06:53:48+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:54+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api/ephemeral-tokens": {
       "type": "page_changed",
@@ -1773,14 +1773,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api/ephemeral-tokens",
       "markdown_url": "https://aistudio.google.com/docs/live-api/ephemeral-tokens.md",
-      "old_sha256": "4cf1ba13cf7d03cd560474d84fb310daff14a644e7be981edf014c26c2f82bfe",
-      "new_sha256": "5faa64e231de2544301874d30adc7f551408b805dd0a178c10c759fdfbb237f7",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api__ephemeral-tokens.diff",
+      "old_sha256": "5faa64e231de2544301874d30adc7f551408b805dd0a178c10c759fdfbb237f7",
+      "new_sha256": "59c92def1a1aa2dd37dcf94dfa53944da8cb0ad6d222887098909b1460334985",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api__ephemeral-tokens.diff",
       "snapshot": "upstream/snapshots/docs/live-api/ephemeral-tokens.md",
-      "last_detected_at": "2026-12-15T20:00:55+00:00",
+      "last_detected_at": "2026-12-17T06:53:49+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:55+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:live-api/best-practices": {
       "type": "page_changed",
@@ -1790,14 +1790,14 @@
       "section": "Live API",
       "page_url": "https://aistudio.google.com/docs/live-api/best-practices",
       "markdown_url": "https://aistudio.google.com/docs/live-api/best-practices.md",
-      "old_sha256": "4c6f1bacc9bef7f5298f406750f3d74dd071450aeedd2f3741a89fc2862d2662",
-      "new_sha256": "d81bd4205badfc985363a9b6d1c609c050b385565f9e7c29fe325823b98d9aa5",
-      "diff_file": "upstream/changes/2026-12-15/docs__live-api__best-practices.diff",
+      "old_sha256": "d81bd4205badfc985363a9b6d1c609c050b385565f9e7c29fe325823b98d9aa5",
+      "new_sha256": "5eb7d74bfde5714deb35d65b00467a411264d6896d118e97451b9619cb9c233e",
+      "diff_file": "upstream/changes/2026-12-17/docs__live-api__best-practices.diff",
       "snapshot": "upstream/snapshots/docs/live-api/best-practices.md",
-      "last_detected_at": "2026-12-15T20:00:56+00:00",
+      "last_detected_at": "2026-12-17T06:53:50+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:56+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:optimization": {
       "type": "page_changed",
@@ -1824,14 +1824,14 @@
       "section": "优化",
       "page_url": "https://aistudio.google.com/docs/batch-api",
       "markdown_url": "https://aistudio.google.com/docs/batch-api.md",
-      "old_sha256": "695b76c63a185fca90eabbdfb80f5f3013b864b0d9b148d94ddd09820cd377f3",
-      "new_sha256": "5a4f23fcd8487c4ce3b52bbd4c7f35807838fed5976e4bcc12e761ef85edad08",
-      "diff_file": "upstream/changes/2026-12-15/docs__batch-api.diff",
+      "old_sha256": "5a4f23fcd8487c4ce3b52bbd4c7f35807838fed5976e4bcc12e761ef85edad08",
+      "new_sha256": "4545aaa3d362963390556b77baa035a2718007eb289f972e217922b0810a2996",
+      "diff_file": "upstream/changes/2026-12-17/docs__batch-api.diff",
       "snapshot": "upstream/snapshots/docs/batch-api.md",
-      "last_detected_at": "2026-12-15T20:00:57+00:00",
+      "last_detected_at": "2026-12-17T06:53:51+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:57+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:webhooks": {
       "type": "page_changed",
@@ -1841,14 +1841,14 @@
       "section": "优化",
       "page_url": "https://aistudio.google.com/docs/webhooks",
       "markdown_url": "https://aistudio.google.com/docs/webhooks.md",
-      "old_sha256": "a48987c51f1a0c9c44bed230ffd62f619360c9b47ba532d03d1360a9ac708fd4",
-      "new_sha256": "d9c7025b3a44a573dacbfca7ea423fe0c602144a56214947824ab5cf28b4026b",
-      "diff_file": "upstream/changes/2026-12-15/docs__webhooks.diff",
+      "old_sha256": "d9c7025b3a44a573dacbfca7ea423fe0c602144a56214947824ab5cf28b4026b",
+      "new_sha256": "4beb53503e1eda42b3301238c5084e763548e518e76fe3e722ca9026a73a2dba",
+      "diff_file": "upstream/changes/2026-12-17/docs__webhooks.diff",
       "snapshot": "upstream/snapshots/docs/webhooks.md",
-      "last_detected_at": "2026-12-15T20:00:57+00:00",
+      "last_detected_at": "2026-12-17T06:53:52+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:57+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:flex-inference": {
       "type": "page_changed",
@@ -1858,14 +1858,14 @@
       "section": "优化",
       "page_url": "https://aistudio.google.com/docs/flex-inference",
       "markdown_url": "https://aistudio.google.com/docs/flex-inference.md",
-      "old_sha256": "2b989107d97c54e120be898a121797c78b77d472e00cfdc3b50946099e4e7d1b",
-      "new_sha256": "c8884e7778107e70c185ef723273ba9a78e30c9f0ac4f17031fcf7fe60c9875d",
-      "diff_file": "upstream/changes/2026-12-16/docs__flex-inference.diff",
+      "old_sha256": "c8884e7778107e70c185ef723273ba9a78e30c9f0ac4f17031fcf7fe60c9875d",
+      "new_sha256": "cec1f6c531cfe800a90d2c903d90e50632e29afeea95a012d47e2b68d2403545",
+      "diff_file": "upstream/changes/2026-12-17/docs__flex-inference.diff",
       "snapshot": "upstream/snapshots/docs/flex-inference.md",
-      "last_detected_at": "2026-12-16T12:06:12+00:00",
+      "last_detected_at": "2026-12-17T06:53:52+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:58+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:priority-inference": {
       "type": "page_changed",
@@ -1875,14 +1875,14 @@
       "section": "优化",
       "page_url": "https://aistudio.google.com/docs/priority-inference",
       "markdown_url": "https://aistudio.google.com/docs/priority-inference.md",
-      "old_sha256": "53b9aec0e33c969670a844c97ff819f4eeb5750ebd5475e6a8659a06809b98b1",
-      "new_sha256": "9c96fa0ccdfd29a014f99d8dda8d45111df48430db9921ea456f969f363d8f78",
-      "diff_file": "upstream/changes/2026-12-16/docs__priority-inference.diff",
+      "old_sha256": "9c96fa0ccdfd29a014f99d8dda8d45111df48430db9921ea456f969f363d8f78",
+      "new_sha256": "d83110fcd5187633585f710d7c47068e40aaa1b8b6b53a4fc181e008e57fab28",
+      "diff_file": "upstream/changes/2026-12-17/docs__priority-inference.diff",
       "snapshot": "upstream/snapshots/docs/priority-inference.md",
-      "last_detected_at": "2026-12-16T12:06:12+00:00",
+      "last_detected_at": "2026-12-17T06:53:53+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:58+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:interactions-overview": {
       "type": "page_changed",
@@ -1892,14 +1892,14 @@
       "section": "指南",
       "page_url": "https://aistudio.google.com/docs/interactions-overview",
       "markdown_url": "https://aistudio.google.com/docs/interactions-overview.md",
-      "old_sha256": "00e4755f427ff65a5fb36c42547664c1eec28e1fdac06f1ca60414d7902b5229",
-      "new_sha256": "27b3a36a5a56889e9c72833bcbb58aa648252fe18b48d1d5160b2e3b3cb07a44",
-      "diff_file": "upstream/changes/2026-12-15/docs__interactions-overview.diff",
+      "old_sha256": "27b3a36a5a56889e9c72833bcbb58aa648252fe18b48d1d5160b2e3b3cb07a44",
+      "new_sha256": "d8ebeda4bafb19896af9818b289bed3478f320c48ed13edc9b0ec0cfe37be16e",
+      "diff_file": "upstream/changes/2026-12-17/docs__interactions-overview.diff",
       "snapshot": "upstream/snapshots/docs/interactions-overview.md",
-      "last_detected_at": "2026-12-15T20:01:00+00:00",
+      "last_detected_at": "2026-12-17T06:53:55+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:00+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:streaming": {
       "type": "page_changed",
@@ -1909,14 +1909,14 @@
       "section": "指南",
       "page_url": "https://aistudio.google.com/docs/streaming",
       "markdown_url": "https://aistudio.google.com/docs/streaming.md",
-      "old_sha256": "54be8bfaef053414f62f0ab18f061b50bb3e39f4d9ba44ffc104bb27e7518520",
-      "new_sha256": "867b2c5ec6fc5ec640f598b4e0186f219c4bbd5abd1edd0a3a9278cd304fec46",
-      "diff_file": "upstream/changes/2026-12-15/docs__streaming.diff",
+      "old_sha256": "867b2c5ec6fc5ec640f598b4e0186f219c4bbd5abd1edd0a3a9278cd304fec46",
+      "new_sha256": "29947937a1e98bd44db6929a83a593448e7e7438c7e0401d068df67f8972f8fb",
+      "diff_file": "upstream/changes/2026-12-17/docs__streaming.diff",
       "snapshot": "upstream/snapshots/docs/streaming.md",
-      "last_detected_at": "2026-12-15T20:01:00+00:00",
+      "last_detected_at": "2026-12-17T06:53:55+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:00+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:background-execution": {
       "type": "page_changed",
@@ -1926,14 +1926,14 @@
       "section": "指南",
       "page_url": "https://aistudio.google.com/docs/background-execution",
       "markdown_url": "https://aistudio.google.com/docs/background-execution.md",
-      "old_sha256": "505a87898be8e2c26aff3dfc516e178dc8aab28912ffdb4ca8934b69299f08a2",
-      "new_sha256": "62fefde82ab984b9010f8ef34d7869890e62baf838f7181873164f0a1637d409",
-      "diff_file": "upstream/changes/2026-12-16/docs__background-execution.diff",
+      "old_sha256": "62fefde82ab984b9010f8ef34d7869890e62baf838f7181873164f0a1637d409",
+      "new_sha256": "c0a2f900674468cfecd09a87b70feb5bdd93145e85b7830ee611749aacdbc911",
+      "diff_file": "upstream/changes/2026-12-17/docs__background-execution.diff",
       "snapshot": "upstream/snapshots/docs/background-execution.md",
-      "last_detected_at": "2026-12-16T12:06:15+00:00",
+      "last_detected_at": "2026-12-17T06:53:56+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:01+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:mid-conversation-instructions": {
       "type": "page_changed",
@@ -1960,14 +1960,14 @@
       "section": "指南",
       "page_url": "https://aistudio.google.com/docs/file-input-methods",
       "markdown_url": "https://aistudio.google.com/docs/file-input-methods.md",
-      "old_sha256": "5a4be595e9aa8a1be95c04a019a7f29f2d6d73148a64e5994d5feb475871be9c",
-      "new_sha256": "ef3e2d8aa93be711493c467457f75d8bd26dbcb8fc541ada09307924f7ebd92e",
-      "diff_file": "upstream/changes/2026-12-15/docs__file-input-methods.diff",
+      "old_sha256": "ef3e2d8aa93be711493c467457f75d8bd26dbcb8fc541ada09307924f7ebd92e",
+      "new_sha256": "a22bb5905c17a5bd075c9f0076852afb5a2bfe6078d328cc7afedd7c54cc1438",
+      "diff_file": "upstream/changes/2026-12-17/docs__file-input-methods.diff",
       "snapshot": "upstream/snapshots/docs/file-input-methods.md",
-      "last_detected_at": "2026-12-15T20:01:02+00:00",
+      "last_detected_at": "2026-12-17T06:53:58+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:02+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:files": {
       "type": "page_changed",
@@ -1977,14 +1977,14 @@
       "section": "指南",
       "page_url": "https://aistudio.google.com/docs/files",
       "markdown_url": "https://aistudio.google.com/docs/files.md",
-      "old_sha256": "9e279282ef651b402809a907b785af528c56c613e7f9094d35a84239584b18f5",
-      "new_sha256": "7f3fe1f932b6144eacef21bc0740d91749ab5bdb1ce5124b3d247de21f996599",
-      "diff_file": "upstream/changes/2026-12-15/docs__files.diff",
+      "old_sha256": "7f3fe1f932b6144eacef21bc0740d91749ab5bdb1ce5124b3d247de21f996599",
+      "new_sha256": "c4cf5f9a6c19b8db079c90f300240c213dc249f1579d1e9cfc6e023bfbe546ec",
+      "diff_file": "upstream/changes/2026-12-17/docs__files.diff",
       "snapshot": "upstream/snapshots/docs/files.md",
-      "last_detected_at": "2026-12-15T20:01:02+00:00",
+      "last_detected_at": "2026-12-17T06:53:59+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:02+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:openai": {
       "type": "page_changed",
@@ -2011,14 +2011,14 @@
       "section": "指南",
       "page_url": "https://aistudio.google.com/docs/media-resolution",
       "markdown_url": "https://aistudio.google.com/docs/media-resolution.md",
-      "old_sha256": "55c1a2d6e440f8d0f3d889b5dc043f6464cc428c59564577aea307dd8d83a456",
-      "new_sha256": "2636ad9c0a33477acf0af5e0622bc9709cb23fb9b464b0599aef7c8115f40d46",
-      "diff_file": "upstream/changes/2026-12-15/docs__media-resolution.diff",
+      "old_sha256": "2636ad9c0a33477acf0af5e0622bc9709cb23fb9b464b0599aef7c8115f40d46",
+      "new_sha256": "0c5d90d401b102034c23262c0271c89ecfc9dfcbf05f22f1aa04e4e40cc81e05",
+      "diff_file": "upstream/changes/2026-12-17/docs__media-resolution.diff",
       "snapshot": "upstream/snapshots/docs/media-resolution.md",
-      "last_detected_at": "2026-12-15T20:01:04+00:00",
+      "last_detected_at": "2026-12-17T06:54:00+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:04+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:tokens": {
       "type": "page_changed",
@@ -2028,14 +2028,14 @@
       "section": "指南",
       "page_url": "https://aistudio.google.com/docs/tokens",
       "markdown_url": "https://aistudio.google.com/docs/tokens.md",
-      "old_sha256": "2cb87722d6df21d44b5ca369b71b6aed6d43b8c85c0fbb5530fe67a66fb9feb1",
-      "new_sha256": "f60e4b73f7a5fa29551c1771c4b280cab100e4211d3b6d77911880d569abe8ab",
-      "diff_file": "upstream/changes/2026-12-16/docs__tokens.diff",
+      "old_sha256": "f60e4b73f7a5fa29551c1771c4b280cab100e4211d3b6d77911880d569abe8ab",
+      "new_sha256": "bd1d0031dbf96564a7907f09278290542ef1ed67594b81365b4166aeed3b556f",
+      "diff_file": "upstream/changes/2026-12-17/docs__tokens.diff",
       "snapshot": "upstream/snapshots/docs/tokens.md",
-      "last_detected_at": "2026-12-16T12:06:20+00:00",
+      "last_detected_at": "2026-12-17T06:54:01+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:04+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:prompting-strategies": {
       "type": "page_changed",
@@ -2062,14 +2062,14 @@
       "section": "日志与安全",
       "page_url": "https://aistudio.google.com/docs/logs-datasets",
       "markdown_url": "https://aistudio.google.com/docs/logs-datasets.md",
-      "old_sha256": "b2e4307e242474679d5b39882e91e24114cb14b73f61041404ce59e7af465c7c",
-      "new_sha256": "8d3e11bdb611b9dc1ffa924ce92947a21aec6e0adf58e4a2fa78c09e0099617b",
-      "diff_file": "upstream/changes/2026-12-15/docs__logs-datasets.diff",
+      "old_sha256": "8d3e11bdb611b9dc1ffa924ce92947a21aec6e0adf58e4a2fa78c09e0099617b",
+      "new_sha256": "5a25d9320f4985989aa4a49ea0bbad41dfcff84bfa71fd156d9cb3a6cf4b382f",
+      "diff_file": "upstream/changes/2026-12-17/docs__logs-datasets.diff",
       "snapshot": "upstream/snapshots/docs/logs-datasets.md",
-      "last_detected_at": "2026-12-15T20:01:05+00:00",
+      "last_detected_at": "2026-12-17T06:54:02+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:05+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:logs-policy": {
       "type": "page_changed",
@@ -2096,14 +2096,14 @@
       "section": "日志与安全",
       "page_url": "https://aistudio.google.com/docs/safety-settings",
       "markdown_url": "https://aistudio.google.com/docs/safety-settings.md",
-      "old_sha256": "a12c80225fae4e633a1c92e7f98f08692a79994f59c28652fd6fe9f8fe704f5f",
-      "new_sha256": "cf28bf7d8662ba233d8612e50961d6dc11f4551492212b499a79bb56811af923",
-      "diff_file": "upstream/changes/2026-12-15/docs__safety-settings.diff",
+      "old_sha256": "cf28bf7d8662ba233d8612e50961d6dc11f4551492212b499a79bb56811af923",
+      "new_sha256": "a6aefb84332cb7fec66a44d3f70a3a86028928b5d0a190615a1a962bfbecf332",
+      "diff_file": "upstream/changes/2026-12-17/docs__safety-settings.diff",
       "snapshot": "upstream/snapshots/docs/safety-settings.md",
-      "last_detected_at": "2026-12-15T20:01:07+00:00",
+      "last_detected_at": "2026-12-17T06:54:04+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:07+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:safety-guidance": {
       "type": "page_changed",
@@ -2266,14 +2266,14 @@
       "section": "Google AI Studio",
       "page_url": "https://aistudio.google.com/docs/aistudio-build-mode",
       "markdown_url": "https://aistudio.google.com/docs/aistudio-build-mode.md",
-      "old_sha256": "d30709a7df483697135c5f6bef8d615d6cdfbc9f1dd8b28b36b2895eb39e42d7",
-      "new_sha256": "95623fb3c3d4ccb849dd9a17fee515f1fde5b10cbe5b0da9f9cd50878ceedb51",
-      "diff_file": "upstream/changes/2026-12-15/docs__aistudio-build-mode.diff",
+      "old_sha256": "95623fb3c3d4ccb849dd9a17fee515f1fde5b10cbe5b0da9f9cd50878ceedb51",
+      "new_sha256": "055a05f1b0c0cf8e59950ec28871dc71d30318310f438c59a3a50a24a601ba83",
+      "diff_file": "upstream/changes/2026-12-17/docs__aistudio-build-mode.diff",
       "snapshot": "upstream/snapshots/docs/aistudio-build-mode.md",
-      "last_detected_at": "2026-12-15T20:01:12+00:00",
+      "last_detected_at": "2026-12-17T06:54:11+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:12+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:aistudio-fullstack": {
       "type": "page_changed",
@@ -2283,14 +2283,14 @@
       "section": "Google AI Studio",
       "page_url": "https://aistudio.google.com/docs/aistudio-fullstack",
       "markdown_url": "https://aistudio.google.com/docs/aistudio-fullstack.md",
-      "old_sha256": "0e1227c320a85f04b6a1390dba2d69a62073729d7a71563f21b725e51adccb72",
-      "new_sha256": "f96ef51d33aed8438d5bd93edaf322a8ce8175e8a187de17c8752b6bf22d73eb",
-      "diff_file": "upstream/changes/2026-12-15/docs__aistudio-fullstack.diff",
+      "old_sha256": "f96ef51d33aed8438d5bd93edaf322a8ce8175e8a187de17c8752b6bf22d73eb",
+      "new_sha256": "54e6d8cf32e98383bb9bddb089d0058e5c41100af545e71b995f9fb305dc4b89",
+      "diff_file": "upstream/changes/2026-12-17/docs__aistudio-fullstack.diff",
       "snapshot": "upstream/snapshots/docs/aistudio-fullstack.md",
-      "last_detected_at": "2026-12-15T20:01:13+00:00",
+      "last_detected_at": "2026-12-17T06:54:12+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:13+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:aistudio-android": {
       "type": "page_changed",
@@ -2300,14 +2300,14 @@
       "section": "Google AI Studio",
       "page_url": "https://aistudio.google.com/docs/aistudio-android",
       "markdown_url": "https://aistudio.google.com/docs/aistudio-android.md",
-      "old_sha256": "e48d4f0f22cf51184b21887070b826996d3df2cc15dfff5fe402dc752dfe7437",
-      "new_sha256": "e02e3c9ea60bcc4eb279de091a6a129fb539344e1b7dc32d3669f12b1b672599",
-      "diff_file": "upstream/changes/2026-12-15/docs__aistudio-android.diff",
+      "old_sha256": "e02e3c9ea60bcc4eb279de091a6a129fb539344e1b7dc32d3669f12b1b672599",
+      "new_sha256": "3a2709c8e4a46f3f3ac47832ce6290edbfc4a2355233131becd8c44e4cd435c2",
+      "diff_file": "upstream/changes/2026-12-17/docs__aistudio-android.diff",
       "snapshot": "upstream/snapshots/docs/aistudio-android.md",
-      "last_detected_at": "2026-12-15T20:01:13+00:00",
+      "last_detected_at": "2026-12-17T06:54:13+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:13+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:aistudio-deploying": {
       "type": "page_changed",
@@ -2317,14 +2317,14 @@
       "section": "Google AI Studio",
       "page_url": "https://aistudio.google.com/docs/aistudio-deploying",
       "markdown_url": "https://aistudio.google.com/docs/aistudio-deploying.md",
-      "old_sha256": "72cfb0ae6d0515631f1d623c9a956366fac539b4a96e2953207c3472a45285cc",
-      "new_sha256": "a1e371bde92c1cfc654d84e9f8ab67cf0bc8ef8da3f515b2f8a8c72c86ef4a88",
-      "diff_file": "upstream/changes/2026-12-15/docs__aistudio-deploying.diff",
+      "old_sha256": "a1e371bde92c1cfc654d84e9f8ab67cf0bc8ef8da3f515b2f8a8c72c86ef4a88",
+      "new_sha256": "18e5c690508b0930eaf0ad1d069f8ae16328f1f7cd3ac49a82898918130817ac",
+      "diff_file": "upstream/changes/2026-12-17/docs__aistudio-deploying.diff",
       "snapshot": "upstream/snapshots/docs/aistudio-deploying.md",
-      "last_detected_at": "2026-12-15T20:01:14+00:00",
+      "last_detected_at": "2026-12-17T06:54:14+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:14+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:aistudio-custom-domains": {
       "type": "page_changed",
@@ -2334,14 +2334,14 @@
       "section": "Google AI Studio",
       "page_url": "https://aistudio.google.com/docs/aistudio-custom-domains",
       "markdown_url": "https://aistudio.google.com/docs/aistudio-custom-domains.md",
-      "old_sha256": "bea134460a163eb43a95cf61a1fcf725cd387b4acf4bb8d43e9b200f4ea2be3b",
-      "new_sha256": "aa628e92dc7a8f73babbdf3553eb55842c2cba83dd52aa45bd7893bb76ca0a63",
-      "diff_file": "upstream/changes/2026-12-15/docs__aistudio-custom-domains.diff",
+      "old_sha256": "aa628e92dc7a8f73babbdf3553eb55842c2cba83dd52aa45bd7893bb76ca0a63",
+      "new_sha256": "2c92dd37e14ebe2ca6037225fa3f6a769d9762769765dea63ee1d37f8875de65",
+      "diff_file": "upstream/changes/2026-12-17/docs__aistudio-custom-domains.diff",
       "snapshot": "upstream/snapshots/docs/aistudio-custom-domains.md",
-      "last_detected_at": "2026-12-15T20:01:15+00:00",
+      "last_detected_at": "2026-12-17T06:54:14+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:15+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:google-ai-plans": {
       "type": "page_changed",
@@ -2351,14 +2351,14 @@
       "section": "Google AI Studio",
       "page_url": "https://aistudio.google.com/docs/google-ai-plans",
       "markdown_url": "https://aistudio.google.com/docs/google-ai-plans.md",
-      "old_sha256": "b2d5843f4368eb912401338c896bc555809eeae46c03e5d0ef062e3c7d108463",
-      "new_sha256": "60ca22183f0207eddae593ed0a62e7044417b4148c041f1dee6c1754a09a85b7",
-      "diff_file": "upstream/changes/2026-12-15/docs__google-ai-plans.diff",
+      "old_sha256": "60ca22183f0207eddae593ed0a62e7044417b4148c041f1dee6c1754a09a85b7",
+      "new_sha256": "7a367461117ef6a2afe4d31459b097ce4fce4ceab9174602c5af88da868c37ec",
+      "diff_file": "upstream/changes/2026-12-17/docs__google-ai-plans.diff",
       "snapshot": "upstream/snapshots/docs/google-ai-plans.md",
-      "last_detected_at": "2026-12-15T20:01:15+00:00",
+      "last_detected_at": "2026-12-17T06:54:15+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:15+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:google-ai-ultra-coding-app-interest": {
       "type": "page_changed",
@@ -2368,14 +2368,14 @@
       "section": "Google AI Studio",
       "page_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest",
       "markdown_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest.md",
-      "old_sha256": "7a120224bedaa9068ad803bb965fe81a225e15a1b59eb0dd17f63b75ce15e9b8",
-      "new_sha256": "d3be4bb514b220ca0ba2b41ab59c0bacee7b998203d944aa1cc28af5c63e2d46",
-      "diff_file": "upstream/changes/2026-12-16/docs__google-ai-ultra-coding-app-interest.diff",
+      "old_sha256": "d3be4bb514b220ca0ba2b41ab59c0bacee7b998203d944aa1cc28af5c63e2d46",
+      "new_sha256": "8523c00390490b973eefe24529fe4d9bd526abb83ee1a5b580fffc8b5b4c6d05",
+      "diff_file": "upstream/changes/2026-12-17/docs__google-ai-ultra-coding-app-interest.diff",
       "snapshot": "upstream/snapshots/docs/google-ai-ultra-coding-app-interest.md",
-      "last_detected_at": "2026-12-16T12:06:37+00:00",
+      "last_detected_at": "2026-12-17T06:54:17+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:16+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:workspace": {
       "type": "page_changed",
@@ -2402,14 +2402,14 @@
       "section": "Google AI Studio",
       "page_url": "https://aistudio.google.com/docs/troubleshoot-ai-studio",
       "markdown_url": "https://aistudio.google.com/docs/troubleshoot-ai-studio.md",
-      "old_sha256": "c14ab736fd5b8080660cf81e732e84eafb38c6d8bb46a86aaf6c35731e0d82ab",
-      "new_sha256": "cf0e4072a3957638e8f4d8c019512ab62e4a0ed69eaabb65e891fa25f2b0a033",
-      "diff_file": "upstream/changes/2026-12-15/docs__troubleshoot-ai-studio.diff",
+      "old_sha256": "cf0e4072a3957638e8f4d8c019512ab62e4a0ed69eaabb65e891fa25f2b0a033",
+      "new_sha256": "d6cd81688852c4b7ee718fa88a2377a004933053fe65a941012cd874cfc3c03a",
+      "diff_file": "upstream/changes/2026-12-17/docs__troubleshoot-ai-studio.diff",
       "snapshot": "upstream/snapshots/docs/troubleshoot-ai-studio.md",
-      "last_detected_at": "2026-12-15T20:01:17+00:00",
+      "last_detected_at": "2026-12-17T06:54:18+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:17+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:learnlm": {
       "type": "page_changed",
@@ -2436,14 +2436,14 @@
       "section": "资源",
       "page_url": "https://aistudio.google.com/docs/deprecations",
       "markdown_url": "https://aistudio.google.com/docs/deprecations.md",
-      "old_sha256": "ee0fdd08f53b50302bc888f4de76804ad85daf13d103975655b04a56d670135c",
-      "new_sha256": "92c0e4c463b836e9ac6ecb6822662291ba27bb8da38a3196dd4306cb15a14f6b",
-      "diff_file": "upstream/changes/2026-12-16/docs__deprecations.diff",
+      "old_sha256": "92c0e4c463b836e9ac6ecb6822662291ba27bb8da38a3196dd4306cb15a14f6b",
+      "new_sha256": "50b168a7aea8fdb185f281d8662b8fc0a91463c9f9987ab48a5fc7e14e969a60",
+      "diff_file": "upstream/changes/2026-12-17/docs__deprecations.diff",
       "snapshot": "upstream/snapshots/docs/deprecations.md",
-      "last_detected_at": "2026-12-16T12:06:41+00:00",
+      "last_detected_at": "2026-12-17T06:54:21+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:19+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:libraries": {
       "type": "page_changed",
@@ -2453,14 +2453,14 @@
       "section": "资源",
       "page_url": "https://aistudio.google.com/docs/libraries",
       "markdown_url": "https://aistudio.google.com/docs/libraries.md",
-      "old_sha256": "7aef9e211266da69f67843906d8af40e022605b0ee8a9926643e304249b23da4",
-      "new_sha256": "8b60a61ab04c36deaf6b61cb0e133eb36bd49f658755190eb0654e23065c0608",
-      "diff_file": "upstream/changes/2026-12-15/docs__libraries.diff",
+      "old_sha256": "8b60a61ab04c36deaf6b61cb0e133eb36bd49f658755190eb0654e23065c0608",
+      "new_sha256": "ddf92fa8a745d2815f267d9b261a034414a2b0c9c894ab6b57539e533f1c1403",
+      "diff_file": "upstream/changes/2026-12-17/docs__libraries.diff",
       "snapshot": "upstream/snapshots/docs/libraries.md",
-      "last_detected_at": "2026-12-15T20:01:20+00:00",
+      "last_detected_at": "2026-12-17T06:54:21+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:20+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:migrate": {
       "type": "page_changed",
@@ -2487,14 +2487,14 @@
       "section": "资源",
       "page_url": "https://aistudio.google.com/docs/migrate-to-interactions",
       "markdown_url": "https://aistudio.google.com/docs/migrate-to-interactions.md",
-      "old_sha256": "a1f0484dfcc04eecc3191d2d18cbcb3736c7e6b5adad7d2919c42e8717a70a30",
-      "new_sha256": "512b009f3671d8fbdca5ed386ba2d1f5259d5b0c6df4c012b9c896b722c5f5b1",
-      "diff_file": "upstream/changes/2026-12-15/docs__migrate-to-interactions.diff",
+      "old_sha256": "512b009f3671d8fbdca5ed386ba2d1f5259d5b0c6df4c012b9c896b722c5f5b1",
+      "new_sha256": "cd0968ff4ca28383e3a6cc6c7f0ad1c5888b7e676f30649b89a4ee5e845fcc3e",
+      "diff_file": "upstream/changes/2026-12-17/docs__migrate-to-interactions.diff",
       "snapshot": "upstream/snapshots/docs/migrate-to-interactions.md",
-      "last_detected_at": "2026-12-15T20:01:21+00:00",
+      "last_detected_at": "2026-12-17T06:54:23+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:21+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:interactions-breaking-changes-may-2026": {
       "type": "page_changed",
@@ -2521,14 +2521,14 @@
       "section": "资源",
       "page_url": "https://aistudio.google.com/docs/rate-limits",
       "markdown_url": "https://aistudio.google.com/docs/rate-limits.md",
-      "old_sha256": "349ebfb4935485f8b6683b7e0e2e1b96521be20b795aa98e4dd15d7e71c8d9b7",
-      "new_sha256": "c15a458c0819beedf6678d099901e364daf28d62b1075306a201fbc6f0235a47",
-      "diff_file": "upstream/changes/2026-12-16/docs__rate-limits.diff",
+      "old_sha256": "c15a458c0819beedf6678d099901e364daf28d62b1075306a201fbc6f0235a47",
+      "new_sha256": "a8ef03a6cb6a78b51bf09be6aac5f5dab688cba9e5a61c052d5509c9f314562f",
+      "diff_file": "upstream/changes/2026-12-17/docs__rate-limits.diff",
       "snapshot": "upstream/snapshots/docs/rate-limits.md",
-      "last_detected_at": "2026-12-16T12:06:45+00:00",
+      "last_detected_at": "2026-12-17T06:54:24+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:22+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:billing": {
       "type": "page_changed",
@@ -2538,14 +2538,14 @@
       "section": "资源",
       "page_url": "https://aistudio.google.com/docs/billing",
       "markdown_url": "https://aistudio.google.com/docs/billing.md",
-      "old_sha256": "54c2cd87f4193aace4401b0d0c19d216047fc5fe09e9f63bb7018f94b7c85d4f",
-      "new_sha256": "de1afa736c0af327d42baf9ccce6ac458cfe27836d8c348a77e651712110dff9",
-      "diff_file": "upstream/changes/2026-12-15/docs__billing.diff",
+      "old_sha256": "de1afa736c0af327d42baf9ccce6ac458cfe27836d8c348a77e651712110dff9",
+      "new_sha256": "dc19472715b745f1c57ba668a9f143a43ccae67fed43afc25991e550f9f88f0a",
+      "diff_file": "upstream/changes/2026-12-17/docs__billing.diff",
       "snapshot": "upstream/snapshots/docs/billing.md",
-      "last_detected_at": "2026-12-15T20:01:23+00:00",
+      "last_detected_at": "2026-12-17T06:54:25+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:23+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:verification": {
       "type": "page_changed",
@@ -2589,14 +2589,14 @@
       "section": "资源",
       "page_url": "https://aistudio.google.com/docs/api-errors",
       "markdown_url": "https://aistudio.google.com/docs/api-errors.md",
-      "old_sha256": "6efea95c4f9d2b284043bb663db0c7058fb477faaf3bb7811993059a8d53f8a2",
-      "new_sha256": "04a34d956c914869e946613f894ef82ae8f06d906e126bf9b9f58d67b934f8b3",
-      "diff_file": "upstream/changes/2026-12-15/docs__api-errors.diff",
+      "old_sha256": "04a34d956c914869e946613f894ef82ae8f06d906e126bf9b9f58d67b934f8b3",
+      "new_sha256": "9193fc3a4880c14c49d7e9c39c6bfbcc09746dfa87e1da7df0feb801922221de",
+      "diff_file": "upstream/changes/2026-12-17/docs__api-errors.diff",
       "snapshot": "upstream/snapshots/docs/api-errors.md",
-      "last_detected_at": "2026-12-15T20:01:24+00:00",
+      "last_detected_at": "2026-12-17T06:54:27+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:24+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:partner-integration": {
       "type": "page_changed",
@@ -3354,14 +3354,14 @@
       "section": "模型规格",
       "page_url": "https://aistudio.google.com/docs/models/gemini-3.8-live",
       "markdown_url": "https://aistudio.google.com/docs/models/gemini-3.8-live.md",
-      "old_sha256": "b121bf3e93a626352995f1c90c647bde65c88fff725703ba34fca08094e5e0ff",
-      "new_sha256": "ac5af29fc4e63c043dff59c5a27429b103836a216fa1462f9ce4e4d3eb352083",
-      "diff_file": "upstream/changes/2026-12-15/docs__models__gemini-3.8-live.diff",
+      "old_sha256": "ac5af29fc4e63c043dff59c5a27429b103836a216fa1462f9ce4e4d3eb352083",
+      "new_sha256": "aab207184e071a98d51e4358cc1f1a88619d3e2a4b4c848d2ffe2c67278f95f1",
+      "diff_file": "upstream/changes/2026-12-17/docs__models__gemini-3.8-live.diff",
       "snapshot": "upstream/snapshots/docs/models/gemini-3.8-live.md",
-      "last_detected_at": "2026-12-15T20:01:50+00:00",
+      "last_detected_at": "2026-12-17T06:55:00+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:50+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:models/gemini-3.8-live-extended-thinking": {
       "type": "page_changed",
@@ -3371,14 +3371,14 @@
       "section": "模型规格",
       "page_url": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking",
       "markdown_url": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking.md",
-      "old_sha256": "d2737ff212a45a7fe4d27ba5ac08e35b0dedaea4066f0b386e00de577abc05f5",
-      "new_sha256": "8dad92a1028b3301280bb22400b99fc185a42d4c21ef6617971f0a5528031279",
-      "diff_file": "upstream/changes/2026-12-15/docs__models__gemini-3.8-live-extended-thinking.diff",
+      "old_sha256": "8dad92a1028b3301280bb22400b99fc185a42d4c21ef6617971f0a5528031279",
+      "new_sha256": "5e9f28287672eb5f95f7fccfa30392d5cf32561567d4a2d3cee110a07dc6e02a",
+      "diff_file": "upstream/changes/2026-12-17/docs__models__gemini-3.8-live-extended-thinking.diff",
       "snapshot": "upstream/snapshots/docs/models/gemini-3.8-live-extended-thinking.md",
-      "last_detected_at": "2026-12-15T20:01:51+00:00",
+      "last_detected_at": "2026-12-17T06:55:01+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:51+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:models/gemini-4-argon": {
       "type": "page_changed",
@@ -3439,14 +3439,14 @@
       "section": "模型规格",
       "page_url": "https://aistudio.google.com/docs/models/gemini-4-live",
       "markdown_url": "https://aistudio.google.com/docs/models/gemini-4-live.md",
-      "old_sha256": "7bcc4e5169843df06add948d0ecf5f05d18e7053edfbf82c975260857f2fac4c",
-      "new_sha256": "ba74b2fca50660774e14a3cda2701cf9f08d36598c95574994c0add3172e2a0f",
-      "diff_file": "upstream/changes/2026-12-15/docs__models__gemini-4-live.diff",
+      "old_sha256": "ba74b2fca50660774e14a3cda2701cf9f08d36598c95574994c0add3172e2a0f",
+      "new_sha256": "e6ccca7e4fe21b27d7a6b79b0dd0dc1489c7c6613125c82f87f5ccb640c2cd0e",
+      "diff_file": "upstream/changes/2026-12-17/docs__models__gemini-4-live.diff",
       "snapshot": "upstream/snapshots/docs/models/gemini-4-live.md",
-      "last_detected_at": "2026-12-15T20:01:53+00:00",
+      "last_detected_at": "2026-12-17T06:55:03+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:53+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:models/gemini-4-live-translate": {
       "type": "page_changed",
@@ -3711,14 +3711,14 @@
       "section": "模型规格",
       "page_url": "https://aistudio.google.com/docs/models/lyria-3-clip-preview",
       "markdown_url": "https://aistudio.google.com/docs/models/lyria-3-clip-preview.md",
-      "old_sha256": "4de58b5b8f603c715e654e814ae751c8bdc56039a8c190ab336aaf104cddb9d8",
-      "new_sha256": "5d6d5fb74de11cac8f5a63e83b5312cc832e49216b466f7f591509cc6e1259a1",
-      "diff_file": "upstream/changes/2026-12-15/docs__models__lyria-3-clip-preview.diff",
+      "old_sha256": "5d6d5fb74de11cac8f5a63e83b5312cc832e49216b466f7f591509cc6e1259a1",
+      "new_sha256": "266e7aad98bd596b593a989ce61bbbd08716419766d8e2950868dd0f1e7a90f4",
+      "diff_file": "upstream/changes/2026-12-17/docs__models__lyria-3-clip-preview.diff",
       "snapshot": "upstream/snapshots/docs/models/lyria-3-clip-preview.md",
-      "last_detected_at": "2026-12-15T20:02:02+00:00",
+      "last_detected_at": "2026-12-17T06:55:15+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:02+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:models/lyria-3-pro-preview": {
       "type": "page_changed",
@@ -3728,14 +3728,14 @@
       "section": "模型规格",
       "page_url": "https://aistudio.google.com/docs/models/lyria-3-pro-preview",
       "markdown_url": "https://aistudio.google.com/docs/models/lyria-3-pro-preview.md",
-      "old_sha256": "f71a118c8fe4025ca90882dd5d99dde97bf9c48f8be06512c05d8d2d0b9141ae",
-      "new_sha256": "099abaeb7b6daa2d690cd1691679b04f77d9c271d330243365994990386df32e",
-      "diff_file": "upstream/changes/2026-12-15/docs__models__lyria-3-pro-preview.diff",
+      "old_sha256": "099abaeb7b6daa2d690cd1691679b04f77d9c271d330243365994990386df32e",
+      "new_sha256": "59f3fea900b8ce795ee746bdd5491985e6ec251b0bea490ba6f5d0e696ec1775",
+      "diff_file": "upstream/changes/2026-12-17/docs__models__lyria-3-pro-preview.diff",
       "snapshot": "upstream/snapshots/docs/models/lyria-3-pro-preview.md",
-      "last_detected_at": "2026-12-15T20:02:03+00:00",
+      "last_detected_at": "2026-12-17T06:55:16+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:03+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:models/lyria-3.5": {
       "type": "page_changed",
@@ -3745,14 +3745,14 @@
       "section": "模型规格",
       "page_url": "https://aistudio.google.com/docs/models/lyria-3.5",
       "markdown_url": "https://aistudio.google.com/docs/models/lyria-3.5.md",
-      "old_sha256": "1ceb3a3634c982f9d3ca78b5ea0bd5eb4131e574f316f20c57246b10b7b2f0b0",
-      "new_sha256": "267eef9908f5ce95a34045aa0b0e3df63cc5b76babaaed585f8d8cc30d82896e",
-      "diff_file": "upstream/changes/2026-12-15/docs__models__lyria-3.5.diff",
+      "old_sha256": "267eef9908f5ce95a34045aa0b0e3df63cc5b76babaaed585f8d8cc30d82896e",
+      "new_sha256": "a33829a1a77c6f4aecc7f1943119833d39746fd3e09b8ba720860b6e8f40ea7f",
+      "diff_file": "upstream/changes/2026-12-17/docs__models__lyria-3.5.diff",
       "snapshot": "upstream/snapshots/docs/models/lyria-3.5.md",
-      "last_detected_at": "2026-12-15T20:02:03+00:00",
+      "last_detected_at": "2026-12-17T06:55:16+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:03+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:models/lyria-realtime-exp": {
       "type": "page_changed",
@@ -3830,14 +3830,14 @@
       "section": "API 参考",
       "page_url": "https://aistudio.google.com/api-reference",
       "markdown_url": "https://aistudio.google.com/api-reference.md",
-      "old_sha256": "5cdb333d464a5471100e01f322d49161e3175f6cd08ed28f923146bc89ae014d",
-      "new_sha256": "41d75a84cb418333b2dc2e43266c2e50f5187e6e3b3318d4e12f0b43eaf72a21",
-      "diff_file": "upstream/changes/2026-12-15/api__home.diff",
+      "old_sha256": "41d75a84cb418333b2dc2e43266c2e50f5187e6e3b3318d4e12f0b43eaf72a21",
+      "new_sha256": "672629a0b0dbcc1acbfbf032ab8fca4440592fb30e8884d0093205a639fcee8f",
+      "diff_file": "upstream/changes/2026-12-17/api__home.diff",
       "snapshot": "upstream/snapshots/api/home.md",
-      "last_detected_at": "2026-12-15T20:02:06+00:00",
+      "last_detected_at": "2026-12-17T06:55:20+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:06+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:api-versions": {
       "type": "page_changed",
@@ -3847,14 +3847,14 @@
       "section": "API 参考",
       "page_url": "https://aistudio.google.com/api-reference/api-versions",
       "markdown_url": "https://aistudio.google.com/api-reference/api-versions.md",
-      "old_sha256": "30e531f09186d9c05333d12afcd2ddde2812eac21607b749a0d560eacea68e3a",
-      "new_sha256": "7a3bf093efb525158da6b4507ab8593f2cca9a6ee2dc9184e3397296fb64081a",
-      "diff_file": "upstream/changes/2026-12-15/api__api-versions.diff",
+      "old_sha256": "7a3bf093efb525158da6b4507ab8593f2cca9a6ee2dc9184e3397296fb64081a",
+      "new_sha256": "5a2bba323577c78bfbe8693486ea0b01a585d4c1e8b8c107be0eb7d0fdfe982c",
+      "diff_file": "upstream/changes/2026-12-17/api__api-versions.diff",
       "snapshot": "upstream/snapshots/api/api-versions.md",
-      "last_detected_at": "2026-12-15T20:02:07+00:00",
+      "last_detected_at": "2026-12-17T06:55:21+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:07+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:interactions-api": {
       "type": "page_changed",
@@ -3864,14 +3864,14 @@
       "section": "Interactions API",
       "page_url": "https://aistudio.google.com/api-reference/interactions-api",
       "markdown_url": "https://aistudio.google.com/api-reference/interactions-api.md",
-      "old_sha256": "8167e1107c3cfe82c3410dbaabed4748920e8a0dca0d0e39dc4c120c9abfc9b6",
-      "new_sha256": "a22784d0412fc17c2c2c474e6e58774582f8c28130df8255b5425637a19a65a2",
-      "diff_file": "upstream/changes/2026-12-15/api__interactions-api.diff",
+      "old_sha256": "a22784d0412fc17c2c2c474e6e58774582f8c28130df8255b5425637a19a65a2",
+      "new_sha256": "ef200f46925a5eee990e485bad6e59190b6caec21b47c38a89f7c7f9c035231f",
+      "diff_file": "upstream/changes/2026-12-17/api__interactions-api.diff",
       "snapshot": "upstream/snapshots/api/interactions-api.md",
-      "last_detected_at": "2026-12-15T20:02:08+00:00",
+      "last_detected_at": "2026-12-17T06:55:22+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:08+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:interactions-api/cancel-interaction-by-id": {
       "type": "page_changed",
@@ -3881,14 +3881,14 @@
       "section": "Interactions API",
       "page_url": "https://aistudio.google.com/api-reference/interactions-api/cancel-interaction-by-id",
       "markdown_url": "https://aistudio.google.com/api-reference/interactions-api/cancel-interaction-by-id.md",
-      "old_sha256": "8abe04bfdf8b27fb93eb3b9c6311872e9c27a19f95119c7258f6a98cf1bd6b39",
-      "new_sha256": "e36a8c1036816c80554c4457c2a9e591f47107814aa7b0e41e833ee262e31432",
-      "diff_file": "upstream/changes/2026-12-15/api__interactions-api__cancel-interaction-by-id.diff",
+      "old_sha256": "e36a8c1036816c80554c4457c2a9e591f47107814aa7b0e41e833ee262e31432",
+      "new_sha256": "778ce5352e8fb7ab29a41356f8b0acc9855b7400354dba5d74f4534b7901b370",
+      "diff_file": "upstream/changes/2026-12-17/api__interactions-api__cancel-interaction-by-id.diff",
       "snapshot": "upstream/snapshots/api/interactions-api/cancel-interaction-by-id.md",
-      "last_detected_at": "2026-12-15T20:02:09+00:00",
+      "last_detected_at": "2026-12-17T06:55:23+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:09+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:interactions-api/create-interaction": {
       "type": "page_changed",
@@ -3898,14 +3898,14 @@
       "section": "Interactions API",
       "page_url": "https://aistudio.google.com/api-reference/interactions-api/create-interaction",
       "markdown_url": "https://aistudio.google.com/api-reference/interactions-api/create-interaction.md",
-      "old_sha256": "4e23f741f030ad122f188ea0c3947d8da331d3a2541cabdd0844feac6885a344",
-      "new_sha256": "57dd96dad0e4b2034a87e9cc8b0991abb2fed2d610c07dae0dcde55321fef9e1",
-      "diff_file": "upstream/changes/2026-12-15/api__interactions-api__create-interaction.diff",
+      "old_sha256": "57dd96dad0e4b2034a87e9cc8b0991abb2fed2d610c07dae0dcde55321fef9e1",
+      "new_sha256": "efa1f1a3613d4309e088b4a82a6395c903dfe36a4cd2606a59853749d39fcf7e",
+      "diff_file": "upstream/changes/2026-12-17/api__interactions-api__create-interaction.diff",
       "snapshot": "upstream/snapshots/api/interactions-api/create-interaction.md",
-      "last_detected_at": "2026-12-15T20:02:09+00:00",
+      "last_detected_at": "2026-12-17T06:55:24+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:09+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:interactions-api/delete-interaction": {
       "type": "page_changed",
@@ -3915,14 +3915,14 @@
       "section": "Interactions API",
       "page_url": "https://aistudio.google.com/api-reference/interactions-api/delete-interaction",
       "markdown_url": "https://aistudio.google.com/api-reference/interactions-api/delete-interaction.md",
-      "old_sha256": "2af6093e381438a9bc09857dfa73bce2994ae6058ac16c9c2c4d8b941482579c",
-      "new_sha256": "5e5f50eb8c9bcbffd05b168934c4f478f7a06add06fd2015086df75377e1390a",
-      "diff_file": "upstream/changes/2026-12-15/api__interactions-api__delete-interaction.diff",
+      "old_sha256": "5e5f50eb8c9bcbffd05b168934c4f478f7a06add06fd2015086df75377e1390a",
+      "new_sha256": "96ecd814809da059d8b7771ebc2a5c756d112d876d12b43c29c525a4202e0c0a",
+      "diff_file": "upstream/changes/2026-12-17/api__interactions-api__delete-interaction.diff",
       "snapshot": "upstream/snapshots/api/interactions-api/delete-interaction.md",
-      "last_detected_at": "2026-12-15T20:02:10+00:00",
+      "last_detected_at": "2026-12-17T06:55:24+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:10+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:interactions-api/get-interaction-by-id": {
       "type": "page_changed",
@@ -3932,14 +3932,14 @@
       "section": "Interactions API",
       "page_url": "https://aistudio.google.com/api-reference/interactions-api/get-interaction-by-id",
       "markdown_url": "https://aistudio.google.com/api-reference/interactions-api/get-interaction-by-id.md",
-      "old_sha256": "3dd3c66d15415fed02130677b36a922fca0bd39790acbe16ad680edae754de92",
-      "new_sha256": "83cee2999e1f1d269deab2b80215d92c4985d775b03aa847d417dea9d5625523",
-      "diff_file": "upstream/changes/2026-12-15/api__interactions-api__get-interaction-by-id.diff",
+      "old_sha256": "83cee2999e1f1d269deab2b80215d92c4985d775b03aa847d417dea9d5625523",
+      "new_sha256": "b07d30eab030ca9d1e576733c5b9c3798ed9d36ed2ca10a970dd47976976bac1",
+      "diff_file": "upstream/changes/2026-12-17/api__interactions-api__get-interaction-by-id.diff",
       "snapshot": "upstream/snapshots/api/interactions-api/get-interaction-by-id.md",
-      "last_detected_at": "2026-12-15T20:02:11+00:00",
+      "last_detected_at": "2026-12-17T06:55:25+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:11+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:generate-content": {
       "type": "page_changed",
@@ -4085,14 +4085,14 @@
       "section": "智能体（Agents）",
       "page_url": "https://aistudio.google.com/api-reference/agents/delete-agent",
       "markdown_url": "https://aistudio.google.com/api-reference/agents/delete-agent.md",
-      "old_sha256": "9cc4e55a67fd65330ca23cd135cd7870699b0096eb2ce76539fcf9ac414723cf",
-      "new_sha256": "ed3e5808b8118c9f0c64aa9aa108860ae941ab70b1fb4421c02bd59b5e90cff6",
-      "diff_file": "upstream/changes/2026-12-15/api__agents__delete-agent.diff",
+      "old_sha256": "ed3e5808b8118c9f0c64aa9aa108860ae941ab70b1fb4421c02bd59b5e90cff6",
+      "new_sha256": "175fe0e37c3d0c752d14ca12d8946468ccfb0e22866d8f362027eb5c126e30d5",
+      "diff_file": "upstream/changes/2026-12-17/api__agents__delete-agent.diff",
       "snapshot": "upstream/snapshots/api/agents/delete-agent.md",
-      "last_detected_at": "2026-12-15T20:02:17+00:00",
+      "last_detected_at": "2026-12-17T06:55:33+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:17+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:environments": {
       "type": "page_changed",
@@ -4119,14 +4119,14 @@
       "section": "环境（Environments）",
       "page_url": "https://aistudio.google.com/api-reference/environments/create-environment",
       "markdown_url": "https://aistudio.google.com/api-reference/environments/create-environment.md",
-      "old_sha256": "1fa3488cc705728e2be87ef781b2169c88c3c361d37754bed3c0e4ad1413346b",
-      "new_sha256": "b5257dd1e133bf36cf998fbc87b98068ca45b9b94bbe0ce4e7262d2b2df21d2f",
-      "diff_file": "upstream/changes/2026-12-15/api__environments__create-environment.diff",
+      "old_sha256": "b5257dd1e133bf36cf998fbc87b98068ca45b9b94bbe0ce4e7262d2b2df21d2f",
+      "new_sha256": "bbe28aa2adc0ab01cab33da9e13a81f6030201040cecadc0a7c150fede03aa80",
+      "diff_file": "upstream/changes/2026-12-17/api__environments__create-environment.diff",
       "snapshot": "upstream/snapshots/api/environments/create-environment.md",
-      "last_detected_at": "2026-12-15T20:02:19+00:00",
+      "last_detected_at": "2026-12-17T06:55:36+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:19+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:environments/delete-environment": {
       "type": "page_changed",
@@ -4136,14 +4136,14 @@
       "section": "环境（Environments）",
       "page_url": "https://aistudio.google.com/api-reference/environments/delete-environment",
       "markdown_url": "https://aistudio.google.com/api-reference/environments/delete-environment.md",
-      "old_sha256": "a606824a70d6777597f5eff29d3e4073bdf6a28b9f0ea3444500e7cbc9d5fd33",
-      "new_sha256": "ec24f5c9ac96ee860383bc4b0b9d5a9bddff419f473b631330edba7eb7d4ddde",
-      "diff_file": "upstream/changes/2026-12-15/api__environments__delete-environment.diff",
+      "old_sha256": "ec24f5c9ac96ee860383bc4b0b9d5a9bddff419f473b631330edba7eb7d4ddde",
+      "new_sha256": "356e15f255bbbf09a21686ebf17b43950514cbd6ae63ddac048c95d15f3e4e14",
+      "diff_file": "upstream/changes/2026-12-17/api__environments__delete-environment.diff",
       "snapshot": "upstream/snapshots/api/environments/delete-environment.md",
-      "last_detected_at": "2026-12-15T20:02:20+00:00",
+      "last_detected_at": "2026-12-17T06:55:36+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:20+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:environments/get-environment": {
       "type": "page_changed",
@@ -4153,14 +4153,14 @@
       "section": "环境（Environments）",
       "page_url": "https://aistudio.google.com/api-reference/environments/get-environment",
       "markdown_url": "https://aistudio.google.com/api-reference/environments/get-environment.md",
-      "old_sha256": "e36d07e3752add7cdb57ee51ae17f27654bb703209f0eca60f00bd985b8c8f59",
-      "new_sha256": "8552a19e37ba7a356b29362ef137406d1940f7e9a58dd0825ba3f43f27e07f6b",
-      "diff_file": "upstream/changes/2026-12-15/api__environments__get-environment.diff",
+      "old_sha256": "8552a19e37ba7a356b29362ef137406d1940f7e9a58dd0825ba3f43f27e07f6b",
+      "new_sha256": "8eb896d67cf04e13ea94e8b3882f24b0c19435a8d2f646af416d19f51b83a87b",
+      "diff_file": "upstream/changes/2026-12-17/api__environments__get-environment.diff",
       "snapshot": "upstream/snapshots/api/environments/get-environment.md",
-      "last_detected_at": "2026-12-15T20:02:21+00:00",
+      "last_detected_at": "2026-12-17T06:55:37+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:21+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:environments/get-environment-files": {
       "type": "page_changed",
@@ -4170,14 +4170,14 @@
       "section": "环境（Environments）",
       "page_url": "https://aistudio.google.com/api-reference/environments/get-environment-files",
       "markdown_url": "https://aistudio.google.com/api-reference/environments/get-environment-files.md",
-      "old_sha256": "b9b84a4d79ee2daf1de08867a60e55bb3e7748f05536bb8de9008a38ee9f7e9e",
-      "new_sha256": "16eea39fe0eb336cdebc0d34407b6cdfd37c58590df440d42a8b2ba107d20bd2",
-      "diff_file": "upstream/changes/2026-12-15/api__environments__get-environment-files.diff",
+      "old_sha256": "16eea39fe0eb336cdebc0d34407b6cdfd37c58590df440d42a8b2ba107d20bd2",
+      "new_sha256": "37fa2cba5fd05f02707ca69e7470b310f587b10a22f7e4ef94e50df4ecb26d9e",
+      "diff_file": "upstream/changes/2026-12-17/api__environments__get-environment-files.diff",
       "snapshot": "upstream/snapshots/api/environments/get-environment-files.md",
-      "last_detected_at": "2026-12-15T20:02:21+00:00",
+      "last_detected_at": "2026-12-17T06:55:38+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:21+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:environments/list-environments": {
       "type": "page_changed",
@@ -4187,14 +4187,14 @@
       "section": "环境（Environments）",
       "page_url": "https://aistudio.google.com/api-reference/environments/list-environments",
       "markdown_url": "https://aistudio.google.com/api-reference/environments/list-environments.md",
-      "old_sha256": "5dab93a2ec4aa44d2b03e84b682ec8554a61f012154d3590f3b4022c7e162f4d",
-      "new_sha256": "e0f004881d7b5a0fb23dbbf52af6fa14f3c2f6397648b09cac4777972fae98fb",
-      "diff_file": "upstream/changes/2026-12-15/api__environments__list-environments.diff",
+      "old_sha256": "e0f004881d7b5a0fb23dbbf52af6fa14f3c2f6397648b09cac4777972fae98fb",
+      "new_sha256": "07b79068ce0ad673dad0b9b04feaae96a295020753f63c8b6fee9079268336b5",
+      "diff_file": "upstream/changes/2026-12-17/api__environments__list-environments.diff",
       "snapshot": "upstream/snapshots/api/environments/list-environments.md",
-      "last_detected_at": "2026-12-15T20:02:22+00:00",
+      "last_detected_at": "2026-12-17T06:55:39+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:22+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:environments/start-environment-file-upload": {
       "type": "page_changed",
@@ -4238,14 +4238,14 @@
       "section": "触发器（Triggers）",
       "page_url": "https://aistudio.google.com/api-reference/triggers/create-trigger",
       "markdown_url": "https://aistudio.google.com/api-reference/triggers/create-trigger.md",
-      "old_sha256": "9de9e18f24e5a250c08ac2ce752ff55460077b63a593648e02f78ae61455d6ca",
-      "new_sha256": "3ab52fe4a0c782ac3ded7934eec42848efbd769163c4f613cdc7aef1dc75013b",
-      "diff_file": "upstream/changes/2026-12-15/api__triggers__create-trigger.diff",
+      "old_sha256": "3ab52fe4a0c782ac3ded7934eec42848efbd769163c4f613cdc7aef1dc75013b",
+      "new_sha256": "9760aee78b3f76296b90c5a70fb43b9899652f55fda065ff6599752d026e1a2c",
+      "diff_file": "upstream/changes/2026-12-17/api__triggers__create-trigger.diff",
       "snapshot": "upstream/snapshots/api/triggers/create-trigger.md",
-      "last_detected_at": "2026-12-15T20:02:24+00:00",
+      "last_detected_at": "2026-12-17T06:55:40+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:02:24+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "api:triggers/delete-trigger": {
       "type": "page_changed",
@@ -5181,6 +5181,52 @@
       "status": "pending",
       "first_detected_at": "2026-12-15T20:03:01+00:00",
       "detected_count": 1
+    },
+    "new:/docs/models/gemini-decision-2": {
+      "type": "new_page",
+      "upstream_url": "https://aistudio.google.com/docs/models/gemini-decision-2",
+      "title": "Gemini Decision 2",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
+      "status": "pending",
+      "first_detected_at": "2026-12-17T06:56:31+00:00"
+    },
+    "new:/docs/models/lyria-4": {
+      "type": "new_page",
+      "upstream_url": "https://aistudio.google.com/docs/models/lyria-4",
+      "title": "Lyria 4",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
+      "status": "pending",
+      "first_detected_at": "2026-12-17T06:56:31+00:00"
+    },
+    "removed:docs:realtime-music-generation": {
+      "type": "removed_page",
+      "book": "docs",
+      "slug": "realtime-music-generation",
+      "title": "实时音乐生成",
+      "source_path": "/docs/realtime-music-generation",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
+      "status": "pending",
+      "first_detected_at": "2026-12-17T06:56:31+00:00"
+    },
+    "removed:api:live-music": {
+      "type": "removed_page",
+      "book": "api",
+      "slug": "live-music",
+      "title": "Live Music API 概览",
+      "source_path": "/api-reference/live-music",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
+      "status": "pending",
+      "first_detected_at": "2026-12-17T06:56:31+00:00"
+    },
+    "removed:api:live-music/bidi-generate-music": {
+      "type": "removed_page",
+      "book": "api",
+      "slug": "live-music/bidi-generate-music",
+      "title": "建立 Live Music 会话",
+      "source_path": "/api-reference/live-music/bidi-generate-music",
+      "last_detected_at": "2026-12-17T06:56:31+00:00",
+      "status": "pending",
+      "first_detected_at": "2026-12-17T06:56:31+00:00"
     }
   }
 }

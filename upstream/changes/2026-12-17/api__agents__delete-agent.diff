@@ -1,0 +1,23 @@
+--- upstream/previous/api__agents__delete-agent
++++ upstream/current/api__agents__delete-agent
+@@ -100,5 +100,20 @@
+ }
+ ```
+ 
++C#
++
++```csharp
++using System;
++using Google.GenAI;
++using Google.GenAI.Interactions.Models.Agents;
++using HttpOptions = Google.GenAI.Types.HttpOptions;
++
++var client = new Client(httpOptions: new HttpOptions { ApiVersion = "v1beta" });
++
++
++await client.Agents.DeleteAsync(agentId);
++Console.WriteLine("Agent deleted successfully.");
++```
++
+ ## Response {#response .hide-from-toc}
+ 

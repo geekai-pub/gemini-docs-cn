@@ -1,0 +1,11 @@
+--- upstream/previous/docs__models__lyria-3.5
++++ upstream/current/docs__models__lyria-3.5
+@@ -86,7 +86,7 @@
+ </td>
+ <td>
+ 
+-[**Audio generation**](/docs/speech-generation)
++[**Music generation**](/docs/music-generation)
+ 
+ supported
+ 
