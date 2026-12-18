@@ -1,0 +1,29 @@
+--- upstream/previous/docs__deprecations
++++ upstream/current/docs__deprecations
+@@ -483,7 +483,7 @@
+ </th>
+ <th>
+ 
+-December 18, 2026
++January 30, 2027
+ 
+ </th>
+ <th>
+@@ -1579,7 +1579,7 @@
+ </th>
+ <th>
+ 
+-December 18, 2026
++January 30, 2027
+ 
+ </th>
+ <th>
+@@ -1601,7 +1601,7 @@
+ </td>
+ <td>
+ 
+-December 18, 2026
++January 30, 2027
+ 
+ </td>
+ <td>

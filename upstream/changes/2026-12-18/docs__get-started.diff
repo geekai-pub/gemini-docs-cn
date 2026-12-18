@@ -1,0 +1,11 @@
+--- upstream/previous/docs__get-started
++++ upstream/current/docs__get-started
+@@ -47,7 +47,7 @@
+     [project verification](/docs/verification) before they can use the free
+     tier.
+ 
+-[Create a Gemini API Key](https://aistudio.google.com/apikey)
++[Get API key](https://aistudio.google.com/apikey)
+ 
+ Set your key as an environment variable:
+ 

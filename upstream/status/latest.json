@@ -1,19 +1,24 @@
 {
-  "generated_at": "2026-12-17T06:56:31+00:00",
+  "generated_at": "2026-12-18T06:18:41+00:00",
   "dry_run": false,
   "summary": {
     "total": 303,
     "baseline": 0,
-    "unchanged": 201,
-    "changed": 102,
+    "unchanged": 288,
+    "changed": 15,
     "failed": 0,
     "skipped": 0
   },
   "added_upstream": [
+    "/docs/models/gemini-live-1",
+    "/docs/models/gemini-live-duplex-1",
     "/docs/models/gemini-transcribe-1",
     "/docs/models/gemini-transcribe-live-1",
     "/docs/models/gemini-decision-2",
     "/docs/models/lyria-4",
+    "/docs/live-api/duplex",
+    "/docs/live-api/live-interactions",
+    "/docs/google-ai-ultra-coding-agent-interest",
     "/api-reference/agents/create-agent-template",
     "/api-reference/agents/list-agent-templates",
     "/api-reference/agents/get-agent-template",
@@ -23,37 +28,36 @@
   ],
   "removed_upstream": [
     "docs:realtime-music-generation",
+    "docs:google-ai-ultra-coding-app-interest",
     "api:live-music",
     "api:live-music/bidi-generate-music"
   ],
-  "queue_pending": 314,
+  "queue_pending": 320,
   "pages": {
     "docs:home": {
       "status": "changed",
-      "sha256": "1479598a8a9c9dd3728bef5c147be256e701978ff27c6bb297b227afe4eeef4a",
-      "previous_sha256": "dd2d628c5ffc1ddabe5d7d3ea9c92f19cbb638116886a621b01aee30ce1eff7c",
-      "diff": "upstream/changes/2026-12-17/docs__home.diff",
+      "sha256": "f23ef5429cea96d58fb7c955e5bc776f2ff2977fd0983034bf009025171fb850",
+      "previous_sha256": "1479598a8a9c9dd3728bef5c147be256e701978ff27c6bb297b227afe4eeef4a",
+      "diff": "upstream/changes/2026-12-18/docs__home.diff",
       "detail": "markdown"
     },
     "docs:get-started": {
       "status": "changed",
-      "sha256": "1d125f171f2143b852ab9f74e4cfbb2d015a6fe110e8607223d7b47d7489e67c",
-      "previous_sha256": "b9b8837cc5f63fb7af4fa4146a09cd293862c2439244ace51b86e86cd85614a9",
-      "diff": "upstream/changes/2026-12-17/docs__get-started.diff",
+      "sha256": "69fc5042529e9f9a3c768ef80ecc3d96ec6abd93f3f37f33893d3cc841c5cf02",
+      "previous_sha256": "1d125f171f2143b852ab9f74e4cfbb2d015a6fe110e8607223d7b47d7489e67c",
+      "diff": "upstream/changes/2026-12-18/docs__get-started.diff",
       "detail": "markdown"
     },
     "docs:api-key": {
       "status": "changed",
-      "sha256": "cc9a0589e1a4ad077ca529fdb9525bf273527a02f39dd310600fbc6c7874f6ef",
-      "previous_sha256": "95eeff0eeab02ab7ed67b045a5c55c53f9f607fe0e95aba8e5b687daf8309c37",
-      "diff": "upstream/changes/2026-12-17/docs__api-key.diff",
+      "sha256": "eb76e33206fa3fce835a68279931e11fca49645ea247be7b07e94b1022811802",
+      "previous_sha256": "cc9a0589e1a4ad077ca529fdb9525bf273527a02f39dd310600fbc6c7874f6ef",
+      "diff": "upstream/changes/2026-12-18/docs__api-key.diff",
       "detail": "markdown"
     },
     "docs:pricing": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "20dbf3e997e12910b4d4d0fa51d8c12715ec8c2401e0e78d7e22b0a01d0fec37",
-      "previous_sha256": "010353242a73fa5739bbfb3be8b0a89cab12e197629e7abc8ecb79adf0f3508d",
-      "diff": "upstream/changes/2026-12-17/docs__pricing.diff",
       "detail": "markdown"
     },
     "docs:coding-agents": {
@@ -72,24 +76,18 @@
       "detail": "markdown"
     },
     "docs:models": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "340a1006d7e2b4b9f1dad29a63e5074af2a71408f5e9d85c0a39f829e4684ba3",
-      "previous_sha256": "33570bfb3a53e01448e7586cfef039a2a1f3cdb5c5417eead8dca21f98db4ec0",
-      "diff": "upstream/changes/2026-12-17/docs__models.diff",
       "detail": "markdown"
     },
     "docs:choosing-a-model": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "046a4a8d3f0cc16d8f283e10d84aea3e0bfd44f7d38aca8d12d12ccf5b96c8df",
-      "previous_sha256": "012c587efc648874bb0ff3b46e748deb03ad4a484aff5665cc7062c0e6e4e2a5",
-      "diff": "upstream/changes/2026-12-17/docs__choosing-a-model.diff",
       "detail": "markdown"
     },
     "docs:latest-model": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "4ec0efab82f20a45a0838657135ff11af02007be4346e99b012be87327541271",
-      "previous_sha256": "8e861499defd94ea1c0ae62de258fee3bae670e0f04b57ee47d13109050ef984",
-      "diff": "upstream/changes/2026-12-17/docs__latest-model.diff",
       "detail": "markdown"
     },
     "docs:whats-new-gemini-4-neon": {
@@ -98,10 +96,8 @@
       "detail": "markdown"
     },
     "docs:whats-new-gemini-4-carbon": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "a1f25a4041552625235537d9402039379e53e748e4a23b2595e1842fec1a6616",
-      "previous_sha256": "da7ad7b32c700d0b371bb6cd993b6c3c33889d54ff8ce1267467c94acac71e47",
-      "diff": "upstream/changes/2026-12-17/docs__whats-new-gemini-4-carbon.diff",
       "detail": "markdown"
     },
     "docs:whats-new-gemini-4-hydrogen": {
@@ -110,50 +106,42 @@
       "detail": "markdown"
     },
     "docs:whats-new-gemini-4-argon": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "b909c5332fae50aa2a8521b9ecb77432e640b6c580334a6a4e9b62bfa96d93dc",
-      "previous_sha256": "bc49c6dc7cf980118d25f6c08963687c4cd64519ea3fa3ccc7a94e06f784d884",
-      "diff": "upstream/changes/2026-12-17/docs__whats-new-gemini-4-argon.diff",
       "detail": "markdown"
     },
     "docs:whats-new-gemini-3.8": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "d56a3c9ec074b9fff0d49607d10c92b0bd5488a262ac606ea6c2f13d9e5d9217",
-      "previous_sha256": "d2fbe39a2377a99c40d484c214294f59e6daa7e288cab1ed0186551749176f19",
-      "diff": "upstream/changes/2026-12-17/docs__whats-new-gemini-3.8.diff",
       "detail": "markdown"
     },
     "docs:whats-new-gemini-3.7": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "3daaf21eafa4afee6f8e9ba42cf77b8feada3485f7bbbf3d77f8c4a79b20c984",
-      "previous_sha256": "d57f6e5187b99862fc44370c3a45ce416964ee4444df97e349bac7b3d4d3b41d",
-      "diff": "upstream/changes/2026-12-17/docs__whats-new-gemini-3.7.diff",
       "detail": "markdown"
     },
     "docs:whats-new-gemini-3.6": {
-      "status": "unchanged",
-      "sha256": "ca2a11770530d3a29853f65e1f38f7c8ea352e0ec9a78c3bad6d240716e1a189",
+      "status": "changed",
+      "sha256": "1ce7a91e3732cccc00b503142f8ee6300a42de08499bf50ed93e3b223a8b875e",
+      "previous_sha256": "ca2a11770530d3a29853f65e1f38f7c8ea352e0ec9a78c3bad6d240716e1a189",
+      "diff": "upstream/changes/2026-12-18/docs__whats-new-gemini-3.6.diff",
       "detail": "markdown"
     },
     "docs:whats-new-gemini-3.5": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "abdb3afe8a27a65892722f5589d2c112193983b7cb8fe9650eb7ea70347b475a",
-      "previous_sha256": "93744996750c0fd74ec4e1cf364a7d3a33affc483448531c63900183bbe8164e",
-      "diff": "upstream/changes/2026-12-17/docs__whats-new-gemini-3.5.diff",
       "detail": "markdown"
     },
     "docs:text-generation": {
       "status": "changed",
-      "sha256": "a8fde4e83a644c9872a7272a9fa8bf5f89627ba1d7a364dac355547f2a86ee7f",
-      "previous_sha256": "740bea4a98cf4fb01adec75719ea87cccbe9b2b73d64c5f61d8b4b472a465a21",
-      "diff": "upstream/changes/2026-12-17/docs__text-generation.diff",
+      "sha256": "b5385c9e644647abe81654d2d7de85ab26da7e0ce99e872c9d1232ccfb3d69f8",
+      "previous_sha256": "a8fde4e83a644c9872a7272a9fa8bf5f89627ba1d7a364dac355547f2a86ee7f",
+      "diff": "upstream/changes/2026-12-18/docs__text-generation.diff",
       "detail": "markdown"
     },
     "docs:image-understanding": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "a9fa8d15fe1845447f50843c52505a4fcdd067dd7f7832820e658d7089038265",
-      "previous_sha256": "a5b54ff4957e136b2b15ec2d6dd4287876f8a80887dfbc5e98fa04495200193f",
-      "diff": "upstream/changes/2026-12-17/docs__image-understanding.diff",
       "detail": "markdown"
     },
     "docs:video": {
@@ -162,31 +150,23 @@
       "detail": "markdown"
     },
     "docs:video-understanding": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "92f0e6f59ee9e91a701dc17b7094c792ef7342eb79c69810d57316dfa1024417",
-      "previous_sha256": "d945cbd1d6d1e207b75a0aeac80c3eb1aa13ad4e198bb8a7eddec0ab58a0be75",
-      "diff": "upstream/changes/2026-12-17/docs__video-understanding.diff",
       "detail": "markdown"
     },
     "docs:document-processing": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "4741331874834d87c6543e83b30af08deae390fcbde48242433109ba37dc73e1",
-      "previous_sha256": "ec5e5a93bb62992249f3dd950aaa66365add948341aaf14e6305c5f0e11b1828",
-      "diff": "upstream/changes/2026-12-17/docs__document-processing.diff",
       "detail": "markdown"
     },
     "docs:audio": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "efea084f9e1bc5aa27101d76c9f64943018e3c0a6dec67a8fd0cdb99289a6191",
-      "previous_sha256": "492b0aa60b8c744ff634a68f13743b6883853ca84e4c496611a4c542e56dc2d1",
-      "diff": "upstream/changes/2026-12-17/docs__audio.diff",
       "detail": "markdown"
     },
     "docs:thinking": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "f7cd335dced92fb12b195aa0625ad33ef2b7977051b4e571c8b88bed8ae520b7",
-      "previous_sha256": "b498714509d7615d0c531eedbfa2ab7e451720169af5fb00bec127dab447ff4f",
-      "diff": "upstream/changes/2026-12-17/docs__thinking.diff",
       "detail": "markdown"
     },
     "docs:thought-signatures": {
@@ -195,17 +175,13 @@
       "detail": "markdown"
     },
     "docs:structured-output": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "601564a13bcc8c8b65d34284c339dc70a8ae93052238c146ce26b555f4971c39",
-      "previous_sha256": "7cc0853e2c5b001ada80bdd8c3f19b7aaff0487321a3f5337d1f1a9a3d9c9224",
-      "diff": "upstream/changes/2026-12-17/docs__structured-output.diff",
       "detail": "markdown"
     },
     "docs:function-calling": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "2935c45b2c91637f244a1d5bd744a9f3d8006530ef1692f4562f4c9b26a95008",
-      "previous_sha256": "4a71533bd3e5c9e0a5e2695e08131a37410f0e4fdcacf7b23a64aff89c94601a",
-      "diff": "upstream/changes/2026-12-17/docs__function-calling.diff",
       "detail": "markdown"
     },
     "docs:long-context": {
@@ -219,10 +195,8 @@
       "detail": "markdown"
     },
     "docs:image-generation": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "96451b9d225bcfce44859050edb7a1a056d8cc36447b4ce41ce190ac6a42e2f8",
-      "previous_sha256": "7413c2bb488a6adcaf0e2e5e3ab0078ca6b27785f9c0964e0941c24edd4e4722",
-      "diff": "upstream/changes/2026-12-17/docs__image-generation.diff",
       "detail": "markdown"
     },
     "docs:imagen": {
@@ -231,8 +205,10 @@
       "detail": "markdown"
     },
     "docs:veo": {
-      "status": "unchanged",
-      "sha256": "72396a588247ef9159050488e9cdc07bc8383ce9e434e46022363072e77fe3e7",
+      "status": "changed",
+      "sha256": "4bdda8d23c34d8a186d21c2a176b9f2d5a9d0820d949f52e6b6785811e3d8843",
+      "previous_sha256": "72396a588247ef9159050488e9cdc07bc8383ce9e434e46022363072e77fe3e7",
+      "diff": "upstream/changes/2026-12-18/docs__veo.diff",
       "detail": "markdown"
     },
     "docs:speech-generation": {
@@ -246,10 +222,8 @@
       "detail": "markdown"
     },
     "docs:voice-replication": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "c66803b9bd867c2cefdbf5ca4fbf7f07384a300f0805702abe769628b7356789",
-      "previous_sha256": "8300721ca7d724e06f42ab08b94751a299068bb934a0294d23ff17fad3a242e3",
-      "diff": "upstream/changes/2026-12-17/docs__voice-replication.diff",
       "detail": "markdown"
     },
     "docs:voice-remixing": {
@@ -268,31 +242,23 @@
       "detail": "markdown"
     },
     "docs:music-generation": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "3bb99136292bb68025717cd2e97b08b8a3384489d2fc2c8e57888f83dc422ba0",
-      "previous_sha256": "89d5db88039be908e55a7a7fdc895421c68ac8316f0837b7250a3040827406f7",
-      "diff": "upstream/changes/2026-12-17/docs__music-generation.diff",
       "detail": "markdown"
     },
     "docs:realtime-music-generation": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "53ded64eb85c0ba2bdf60d20b7b884d25dc9623084fc9804ef85588728b45bf7",
-      "previous_sha256": "af1f3bb91f174c9f3cc6ab6695661d1aca7eeba53f9249e5363257a9ed351224",
-      "diff": "upstream/changes/2026-12-17/docs__realtime-music-generation.diff",
       "detail": "markdown"
     },
     "docs:lyria-prompt-guide": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "64312958cd7b76c3d361339de549f7faf8c775a63fc42a65c2c5d1d6db4f6836",
-      "previous_sha256": "14684ff56b60a20378c69e89c8f2a55916cb9e1e7db3db99f0a6ef898ccc69f3",
-      "diff": "upstream/changes/2026-12-17/docs__lyria-prompt-guide.diff",
       "detail": "markdown"
     },
     "docs:omni": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "e7e534fd673ee29e0d81385bae290024561fea4437f23717a842dfb571620e81",
-      "previous_sha256": "548875bb2e88abb12e9319570e8cf34a983bf3974a7a9491889954020689e1cf",
-      "diff": "upstream/changes/2026-12-17/docs__omni.diff",
       "detail": "markdown"
     },
     "docs:decisions-api": {
@@ -311,10 +277,8 @@
       "detail": "markdown"
     },
     "docs:robotics-overview": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "842c5cd2afe94d6c00b5369a8e891ac2553b3a1d9b2e73f695e0ab78c825f115",
-      "previous_sha256": "5da7464d593517cb4cde9685768e34e1b0640aba86ca7eee431cee0ccfb0314b",
-      "diff": "upstream/changes/2026-12-17/docs__robotics-overview.diff",
       "detail": "markdown"
     },
     "docs:robotics-spatial": {
@@ -348,24 +312,18 @@
       "detail": "markdown"
     },
     "docs:managed-agents-quickstart": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "e8df862cdd7950e238ce0f7f66e9a3a0453e51eaeb610709dbb66b701b1236b8",
-      "previous_sha256": "904a804de50c2403bbdbe6dd8e47f0784008a1b55c4a4c117bd8287386d149a7",
-      "diff": "upstream/changes/2026-12-17/docs__managed-agents-quickstart.diff",
       "detail": "markdown"
     },
     "docs:antigravity-agent": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "da475618b507cef0333b33ede633a6f527781212911ea39975eb5d5b10c27e80",
-      "previous_sha256": "95fbb1fb83f3c1c59d1f934b47fd8233478f4f78e815a2fb1eb3d0b833de15ab",
-      "diff": "upstream/changes/2026-12-17/docs__antigravity-agent.diff",
       "detail": "markdown"
     },
     "docs:custom-agents": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "f67d7488d1071cf9a3ffa325724b88fa2963d337f8e7b861eed821949a71a37c",
-      "previous_sha256": "4c79a0da9509a4058dbf31e690b810f5c1648053c656004ac395e671a2793694",
-      "diff": "upstream/changes/2026-12-17/docs__custom-agents.diff",
       "detail": "markdown"
     },
     "docs:agent-environment": {
@@ -379,17 +337,13 @@
       "detail": "markdown"
     },
     "docs:agent-hooks": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "f739e96434630d733e04faa24ae2137eef4f53d59af08bb320ae1b515282fcb8",
-      "previous_sha256": "d9fa823df0b408c6cd6c49d258333324df6d170bf6318c2f24744133e7934cc7",
-      "diff": "upstream/changes/2026-12-17/docs__agent-hooks.diff",
       "detail": "markdown"
     },
     "docs:deep-research": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "febb73ebcde471f1d99b951e734d71c38a551343815630cd5334b1913885581b",
-      "previous_sha256": "274c1d05b411e5a9768a078dd02f6ff495b07875eb4cfeeeeb630b9ae0948f51",
-      "diff": "upstream/changes/2026-12-17/docs__deep-research.diff",
       "detail": "markdown"
     },
     "docs:tools": {
@@ -399,44 +353,34 @@
     },
     "docs:google-search": {
       "status": "changed",
-      "sha256": "203e1e8b8d1447feb4a2e44550f26f804fb44e966b174437f20477ee0f57616b",
-      "previous_sha256": "fa69afc6ea1d9049e442175cd4e7838cee75f61454fb23b8c4015da7ddd5db63",
-      "diff": "upstream/changes/2026-12-17/docs__google-search.diff",
+      "sha256": "47715c8810072c5b7880f59f792b916fb331b69e331f45dbad6323856e1182ab",
+      "previous_sha256": "203e1e8b8d1447feb4a2e44550f26f804fb44e966b174437f20477ee0f57616b",
+      "diff": "upstream/changes/2026-12-18/docs__google-search.diff",
       "detail": "markdown"
     },
     "docs:maps-grounding": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "b1f8e17752c0653a85f56167bbe479673778a14b337422a0481e3377c784ac9c",
-      "previous_sha256": "1b975961ead26d3b853bed55027cd3704edf30cd84c1a2bcab4d237b264eb2cf",
-      "diff": "upstream/changes/2026-12-17/docs__maps-grounding.diff",
       "detail": "markdown"
     },
     "docs:code-execution": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "6a4e5b9e1ec3b000d689cebb85701102fa692a4cc1880b2b5ba11026f5179270",
-      "previous_sha256": "4829321e8b639e590c1c1bee4b1fb565b6e384b74a6fc6a8a3b51183b67298a3",
-      "diff": "upstream/changes/2026-12-17/docs__code-execution.diff",
       "detail": "markdown"
     },
     "docs:url-context": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "6ecbf8634244b8850c221a03dd8bbae833a7521d89fc45541dad3496ef6c2ee4",
-      "previous_sha256": "22edf7d426a72dd84fc1a6c99071d48255d27e92ebdf80f66610df1db0b6405e",
-      "diff": "upstream/changes/2026-12-17/docs__url-context.diff",
       "detail": "markdown"
     },
     "docs:computer-use": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "86b22010bada951c8f17096e637fa3319323fca50670cd3467242fbb2b9a5253",
-      "previous_sha256": "a1174737a65ba9fa4b328009880d244f5f89ee10b7ad9069375fc361b9c39f17",
-      "diff": "upstream/changes/2026-12-17/docs__computer-use.diff",
       "detail": "markdown"
     },
     "docs:file-search": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "9fa7a8de1be3f51bb3d7e86480236872aa8e8ee44904ef708be51cd2b33851d3",
-      "previous_sha256": "f293d293c9b2c1a77a74cc8b2249bdb6c357ee728c08e77348ab9a68aec1a2ca",
-      "diff": "upstream/changes/2026-12-17/docs__file-search.diff",
       "detail": "markdown"
     },
     "docs:tool-retrieval": {
@@ -445,17 +389,13 @@
       "detail": "markdown"
     },
     "docs:tool-combination": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "d40934f7e0c4c14e49fe23b657db12e7ef8752605c2d11376f80688c2205427e",
-      "previous_sha256": "21f71d217adca6b9713336ea78c77bbd699614919eabbffb76383b728682ce6e",
-      "diff": "upstream/changes/2026-12-17/docs__tool-combination.diff",
       "detail": "markdown"
     },
     "docs:live-api": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "3dec45a7e603d28ba471952b1a7fdf4335c8f08ff9fbf508a38c77599a09c74b",
-      "previous_sha256": "2016f43d9021155274ce0ec6412e47ae074a16ee2cab9fe2e2a429ca2e9e1819",
-      "diff": "upstream/changes/2026-12-17/docs__live-api.diff",
       "detail": "markdown"
     },
     "docs:live-api/live-translate": {
@@ -464,66 +404,48 @@
       "detail": "markdown"
     },
     "docs:live-api/get-started-sdk": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "64ef16139f02f0ded06d89ec4c2d7f3edd860d7e481437f14a694a5c4d7da593",
-      "previous_sha256": "80f6cd9c627e5ee1a41e5d6b18be1cd7564f26fd5e263c36f0e0ce47f76c4a06",
-      "diff": "upstream/changes/2026-12-17/docs__live-api__get-started-sdk.diff",
       "detail": "markdown"
     },
     "docs:live-api/get-started-websocket": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "dfb62c0045645db795f04e1ededb8bfe164b11908d498bd26896a844171371af",
-      "previous_sha256": "9e953f4567a526f7d050230e50fd10c2619b80515dc473d17bfcb08a4d183a03",
-      "diff": "upstream/changes/2026-12-17/docs__live-api__get-started-websocket.diff",
       "detail": "markdown"
     },
     "docs:live-api/capabilities": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "d2d7f7e92115a0e74170a7ed9abe32925a08c23fc5fcf3901b9dde5eb6d2feeb",
-      "previous_sha256": "a3260b523f23dd1ceea764aa5a37b12fcc35dd151e466caa4f5780de255532ff",
-      "diff": "upstream/changes/2026-12-17/docs__live-api__capabilities.diff",
       "detail": "markdown"
     },
     "docs:live-api/thinking": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "8a79575da534f02c9399f2209a65253607977e2cac33cbb7d464b2a2dc20cf36",
-      "previous_sha256": "c5e754d1a6a7318d5e1828fde4aea6e951706e0b116ee3ba03f34a126bfa7d85",
-      "diff": "upstream/changes/2026-12-17/docs__live-api__thinking.diff",
       "detail": "markdown"
     },
     "docs:live-api/live-transcribe": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "faac6f654d024a764b66966cf9ae6cc7ce998f8fda4a033c246926a485a677cc",
-      "previous_sha256": "a6894785f28b08b9d7caea7e0b70c845d263a28e186bb14beac6a20c02e5b45c",
-      "diff": "upstream/changes/2026-12-17/docs__live-api__live-transcribe.diff",
       "detail": "markdown"
     },
     "docs:live-api/tools": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "e5ff73e4d4c3ec154d38967a8e5d3b502859e88b41301bbee73f1a3735789d86",
-      "previous_sha256": "1150311273d372a06ef1931b1acbe856989d042edf44becc54ec6f342bbb9ac2",
-      "diff": "upstream/changes/2026-12-17/docs__live-api__tools.diff",
       "detail": "markdown"
     },
     "docs:live-api/session-management": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "2507bb87a4f8be2b68c802c173b103a146b30407f74671aeafda19d882658274",
-      "previous_sha256": "005fcb6981150664b44140104c0946b7fddd5b391bf6957357e26974f1812b49",
-      "diff": "upstream/changes/2026-12-17/docs__live-api__session-management.diff",
       "detail": "markdown"
     },
     "docs:live-api/ephemeral-tokens": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "59c92def1a1aa2dd37dcf94dfa53944da8cb0ad6d222887098909b1460334985",
-      "previous_sha256": "5faa64e231de2544301874d30adc7f551408b805dd0a178c10c759fdfbb237f7",
-      "diff": "upstream/changes/2026-12-17/docs__live-api__ephemeral-tokens.diff",
       "detail": "markdown"
     },
     "docs:live-api/best-practices": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "5eb7d74bfde5714deb35d65b00467a411264d6896d118e97451b9619cb9c233e",
-      "previous_sha256": "d81bd4205badfc985363a9b6d1c609c050b385565f9e7c29fe325823b98d9aa5",
-      "diff": "upstream/changes/2026-12-17/docs__live-api__best-practices.diff",
       "detail": "markdown"
     },
     "docs:optimization": {
@@ -532,59 +454,45 @@
       "detail": "markdown"
     },
     "docs:batch-api": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "4545aaa3d362963390556b77baa035a2718007eb289f972e217922b0810a2996",
-      "previous_sha256": "5a4f23fcd8487c4ce3b52bbd4c7f35807838fed5976e4bcc12e761ef85edad08",
-      "diff": "upstream/changes/2026-12-17/docs__batch-api.diff",
       "detail": "markdown"
     },
     "docs:webhooks": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "4beb53503e1eda42b3301238c5084e763548e518e76fe3e722ca9026a73a2dba",
-      "previous_sha256": "d9c7025b3a44a573dacbfca7ea423fe0c602144a56214947824ab5cf28b4026b",
-      "diff": "upstream/changes/2026-12-17/docs__webhooks.diff",
       "detail": "markdown"
     },
     "docs:flex-inference": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "cec1f6c531cfe800a90d2c903d90e50632e29afeea95a012d47e2b68d2403545",
-      "previous_sha256": "c8884e7778107e70c185ef723273ba9a78e30c9f0ac4f17031fcf7fe60c9875d",
-      "diff": "upstream/changes/2026-12-17/docs__flex-inference.diff",
       "detail": "markdown"
     },
     "docs:priority-inference": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "d83110fcd5187633585f710d7c47068e40aaa1b8b6b53a4fc181e008e57fab28",
-      "previous_sha256": "9c96fa0ccdfd29a014f99d8dda8d45111df48430db9921ea456f969f363d8f78",
-      "diff": "upstream/changes/2026-12-17/docs__priority-inference.diff",
       "detail": "markdown"
     },
     "docs:caching": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "fa9bc57fdbe938caf311c54e78c612460e1105d5153c380e894d78cd5517dd33",
-      "previous_sha256": "dbe090baf08b647398eb328f1786d6ffb7a13ba0139c679c90b16a0bf8cd4859",
-      "diff": "upstream/changes/2026-12-17/docs__caching.diff",
       "detail": "markdown"
     },
     "docs:interactions-overview": {
       "status": "changed",
-      "sha256": "d8ebeda4bafb19896af9818b289bed3478f320c48ed13edc9b0ec0cfe37be16e",
-      "previous_sha256": "27b3a36a5a56889e9c72833bcbb58aa648252fe18b48d1d5160b2e3b3cb07a44",
-      "diff": "upstream/changes/2026-12-17/docs__interactions-overview.diff",
+      "sha256": "624b50fb317bc8f47d78cbb1272d4e678a22b5c43a284fcb576e8a48612336ae",
+      "previous_sha256": "d8ebeda4bafb19896af9818b289bed3478f320c48ed13edc9b0ec0cfe37be16e",
+      "diff": "upstream/changes/2026-12-18/docs__interactions-overview.diff",
       "detail": "markdown"
     },
     "docs:streaming": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "29947937a1e98bd44db6929a83a593448e7e7438c7e0401d068df67f8972f8fb",
-      "previous_sha256": "867b2c5ec6fc5ec640f598b4e0186f219c4bbd5abd1edd0a3a9278cd304fec46",
-      "diff": "upstream/changes/2026-12-17/docs__streaming.diff",
       "detail": "markdown"
     },
     "docs:background-execution": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "c0a2f900674468cfecd09a87b70feb5bdd93145e85b7830ee611749aacdbc911",
-      "previous_sha256": "62fefde82ab984b9010f8ef34d7869890e62baf838f7181873164f0a1637d409",
-      "diff": "upstream/changes/2026-12-17/docs__background-execution.diff",
       "detail": "markdown"
     },
     "docs:mid-conversation-instructions": {
@@ -593,17 +501,13 @@
       "detail": "markdown"
     },
     "docs:file-input-methods": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "a22bb5905c17a5bd075c9f0076852afb5a2bfe6078d328cc7afedd7c54cc1438",
-      "previous_sha256": "ef3e2d8aa93be711493c467457f75d8bd26dbcb8fc541ada09307924f7ebd92e",
-      "diff": "upstream/changes/2026-12-17/docs__file-input-methods.diff",
       "detail": "markdown"
     },
     "docs:files": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "c4cf5f9a6c19b8db079c90f300240c213dc249f1579d1e9cfc6e023bfbe546ec",
-      "previous_sha256": "7f3fe1f932b6144eacef21bc0740d91749ab5bdb1ce5124b3d247de21f996599",
-      "diff": "upstream/changes/2026-12-17/docs__files.diff",
       "detail": "markdown"
     },
     "docs:openai": {
@@ -612,29 +516,25 @@
       "detail": "markdown"
     },
     "docs:media-resolution": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "0c5d90d401b102034c23262c0271c89ecfc9dfcbf05f22f1aa04e4e40cc81e05",
-      "previous_sha256": "2636ad9c0a33477acf0af5e0622bc9709cb23fb9b464b0599aef7c8115f40d46",
-      "diff": "upstream/changes/2026-12-17/docs__media-resolution.diff",
       "detail": "markdown"
     },
     "docs:tokens": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "bd1d0031dbf96564a7907f09278290542ef1ed67594b81365b4166aeed3b556f",
-      "previous_sha256": "f60e4b73f7a5fa29551c1771c4b280cab100e4211d3b6d77911880d569abe8ab",
-      "diff": "upstream/changes/2026-12-17/docs__tokens.diff",
       "detail": "markdown"
     },
     "docs:prompting-strategies": {
-      "status": "unchanged",
-      "sha256": "d3dac9b598d495cb4e666ba05b0f17ebbacfc2a104b355721caf539b7ba7978c",
+      "status": "changed",
+      "sha256": "e9f541345568791a1caf2989b953befa8b140081e14e714e90e7542ad7455f82",
+      "previous_sha256": "d3dac9b598d495cb4e666ba05b0f17ebbacfc2a104b355721caf539b7ba7978c",
+      "diff": "upstream/changes/2026-12-18/docs__prompting-strategies.diff",
       "detail": "markdown"
     },
     "docs:logs-datasets": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "5a25d9320f4985989aa4a49ea0bbad41dfcff84bfa71fd156d9cb3a6cf4b382f",
-      "previous_sha256": "8d3e11bdb611b9dc1ffa924ce92947a21aec6e0adf58e4a2fa78c09e0099617b",
-      "diff": "upstream/changes/2026-12-17/docs__logs-datasets.diff",
       "detail": "markdown"
     },
     "docs:logs-policy": {
@@ -643,10 +543,8 @@
       "detail": "markdown"
     },
     "docs:safety-settings": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "a6aefb84332cb7fec66a44d3f70a3a86028928b5d0a190615a1a962bfbecf332",
-      "previous_sha256": "cf28bf7d8662ba233d8612e50961d6dc11f4551492212b499a79bb56811af923",
-      "diff": "upstream/changes/2026-12-17/docs__safety-settings.diff",
       "detail": "markdown"
     },
     "docs:safety-guidance": {
@@ -695,45 +593,33 @@
       "detail": "markdown"
     },
     "docs:aistudio-build-mode": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "055a05f1b0c0cf8e59950ec28871dc71d30318310f438c59a3a50a24a601ba83",
-      "previous_sha256": "95623fb3c3d4ccb849dd9a17fee515f1fde5b10cbe5b0da9f9cd50878ceedb51",
-      "diff": "upstream/changes/2026-12-17/docs__aistudio-build-mode.diff",
       "detail": "markdown"
     },
     "docs:aistudio-fullstack": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "54e6d8cf32e98383bb9bddb089d0058e5c41100af545e71b995f9fb305dc4b89",
-      "previous_sha256": "f96ef51d33aed8438d5bd93edaf322a8ce8175e8a187de17c8752b6bf22d73eb",
-      "diff": "upstream/changes/2026-12-17/docs__aistudio-fullstack.diff",
       "detail": "markdown"
     },
     "docs:aistudio-android": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "3a2709c8e4a46f3f3ac47832ce6290edbfc4a2355233131becd8c44e4cd435c2",
-      "previous_sha256": "e02e3c9ea60bcc4eb279de091a6a129fb539344e1b7dc32d3669f12b1b672599",
-      "diff": "upstream/changes/2026-12-17/docs__aistudio-android.diff",
       "detail": "markdown"
     },
     "docs:aistudio-deploying": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "18e5c690508b0930eaf0ad1d069f8ae16328f1f7cd3ac49a82898918130817ac",
-      "previous_sha256": "a1e371bde92c1cfc654d84e9f8ab67cf0bc8ef8da3f515b2f8a8c72c86ef4a88",
-      "diff": "upstream/changes/2026-12-17/docs__aistudio-deploying.diff",
       "detail": "markdown"
     },
     "docs:aistudio-custom-domains": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "2c92dd37e14ebe2ca6037225fa3f6a769d9762769765dea63ee1d37f8875de65",
-      "previous_sha256": "aa628e92dc7a8f73babbdf3553eb55842c2cba83dd52aa45bd7893bb76ca0a63",
-      "diff": "upstream/changes/2026-12-17/docs__aistudio-custom-domains.diff",
       "detail": "markdown"
     },
     "docs:google-ai-plans": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "7a367461117ef6a2afe4d31459b097ce4fce4ceab9174602c5af88da868c37ec",
-      "previous_sha256": "60ca22183f0207eddae593ed0a62e7044417b4148c041f1dee6c1754a09a85b7",
-      "diff": "upstream/changes/2026-12-17/docs__google-ai-plans.diff",
       "detail": "markdown"
     },
     "docs:google-ai-plan-in-other-apps": {
@@ -742,10 +628,8 @@
       "detail": "markdown"
     },
     "docs:google-ai-ultra-coding-app-interest": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "8523c00390490b973eefe24529fe4d9bd526abb83ee1a5b580fffc8b5b4c6d05",
-      "previous_sha256": "d3be4bb514b220ca0ba2b41ab59c0bacee7b998203d944aa1cc28af5c63e2d46",
-      "diff": "upstream/changes/2026-12-17/docs__google-ai-ultra-coding-app-interest.diff",
       "detail": "markdown"
     },
     "docs:workspace": {
@@ -754,10 +638,8 @@
       "detail": "markdown"
     },
     "docs:troubleshoot-ai-studio": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "d6cd81688852c4b7ee718fa88a2377a004933053fe65a941012cd874cfc3c03a",
-      "previous_sha256": "cf0e4072a3957638e8f4d8c019512ab62e4a0ed69eaabb65e891fa25f2b0a033",
-      "diff": "upstream/changes/2026-12-17/docs__troubleshoot-ai-studio.diff",
       "detail": "markdown"
     },
     "docs:learnlm": {
@@ -766,24 +648,20 @@
       "detail": "markdown"
     },
     "docs:changelog": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "85abc1a4f447446a42ef98b06a7a28466006d8da9a72e15d0946c8cdd55bbe4f",
-      "previous_sha256": "685afe550c9baa6ca8a5f9842afa58765b1c15a94d878734283a075f18fd8619",
-      "diff": "upstream/changes/2026-12-17/docs__changelog.diff",
       "detail": "markdown"
     },
     "docs:deprecations": {
       "status": "changed",
-      "sha256": "50b168a7aea8fdb185f281d8662b8fc0a91463c9f9987ab48a5fc7e14e969a60",
-      "previous_sha256": "92c0e4c463b836e9ac6ecb6822662291ba27bb8da38a3196dd4306cb15a14f6b",
-      "diff": "upstream/changes/2026-12-17/docs__deprecations.diff",
+      "sha256": "01c77dec23ae3ec27d161eb9cdc801945478ad62d09934f768e010b7de49df82",
+      "previous_sha256": "50b168a7aea8fdb185f281d8662b8fc0a91463c9f9987ab48a5fc7e14e969a60",
+      "diff": "upstream/changes/2026-12-18/docs__deprecations.diff",
       "detail": "markdown"
     },
     "docs:libraries": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "ddf92fa8a745d2815f267d9b261a034414a2b0c9c894ab6b57539e533f1c1403",
-      "previous_sha256": "8b60a61ab04c36deaf6b61cb0e133eb36bd49f658755190eb0654e23065c0608",
-      "diff": "upstream/changes/2026-12-17/docs__libraries.diff",
       "detail": "markdown"
     },
     "docs:migrate": {
@@ -792,10 +670,8 @@
       "detail": "markdown"
     },
     "docs:migrate-to-interactions": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "cd0968ff4ca28383e3a6cc6c7f0ad1c5888b7e676f30649b89a4ee5e845fcc3e",
-      "previous_sha256": "512b009f3671d8fbdca5ed386ba2d1f5259d5b0c6df4c012b9c896b722c5f5b1",
-      "diff": "upstream/changes/2026-12-17/docs__migrate-to-interactions.diff",
       "detail": "markdown"
     },
     "docs:interactions-breaking-changes-may-2026": {
@@ -804,17 +680,13 @@
       "detail": "markdown"
     },
     "docs:rate-limits": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "a8ef03a6cb6a78b51bf09be6aac5f5dab688cba9e5a61c052d5509c9f314562f",
-      "previous_sha256": "c15a458c0819beedf6678d099901e364daf28d62b1075306a201fbc6f0235a47",
-      "diff": "upstream/changes/2026-12-17/docs__rate-limits.diff",
       "detail": "markdown"
     },
     "docs:billing": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "dc19472715b745f1c57ba668a9f143a43ccae67fed43afc25991e550f9f88f0a",
-      "previous_sha256": "de1afa736c0af327d42baf9ccce6ac458cfe27836d8c348a77e651712110dff9",
-      "diff": "upstream/changes/2026-12-17/docs__billing.diff",
       "detail": "markdown"
     },
     "docs:verification": {
@@ -823,15 +695,15 @@
       "detail": "markdown"
     },
     "docs:troubleshooting": {
-      "status": "unchanged",
-      "sha256": "3dcfff8caaccf743fbf08d66c05658fec021be69a5c608a43955fe5b353fd2ad",
+      "status": "changed",
+      "sha256": "71b68cc6ad5b1e9a77106b15d79a458ac1aaa8b832bbf5ecdb3cbe2c6e715701",
+      "previous_sha256": "3dcfff8caaccf743fbf08d66c05658fec021be69a5c608a43955fe5b353fd2ad",
+      "diff": "upstream/changes/2026-12-18/docs__troubleshooting.diff",
       "detail": "markdown"
     },
     "docs:api-errors": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "9193fc3a4880c14c49d7e9c39c6bfbcc09746dfa87e1da7df0feb801922221de",
-      "previous_sha256": "04a34d956c914869e946613f894ef82ae8f06d906e126bf9b9f58d67b934f8b3",
-      "diff": "upstream/changes/2026-12-17/docs__api-errors.diff",
       "detail": "markdown"
     },
     "docs:partner-integration": {
@@ -845,8 +717,10 @@
       "detail": "markdown"
     },
     "docs:oauth": {
-      "status": "unchanged",
-      "sha256": "1ef48be229f2d082518b9ab69a4fd835a355dfe92f1f669ff7fa9fbabd9b9003",
+      "status": "changed",
+      "sha256": "88fc0d4717f18e085e29aba586a9805f11d626a072c03e27612e3aae7ebd4d5e",
+      "previous_sha256": "1ef48be229f2d082518b9ab69a4fd835a355dfe92f1f669ff7fa9fbabd9b9003",
+      "diff": "upstream/changes/2026-12-18/docs__oauth.diff",
       "detail": "markdown"
     },
     "docs:terms": {
@@ -950,8 +824,10 @@
       "detail": "markdown"
     },
     "docs:models/gemini-2.5-flash-preview-tts": {
-      "status": "unchanged",
-      "sha256": "4f0e27266586b7723161fa2958195393cca11c079f789f6cbeff3bbd99b82e31",
+      "status": "changed",
+      "sha256": "4281852773d45be0b6e139a67111fe69476aa91dfae1eb802565e89057cecfba",
+      "previous_sha256": "4f0e27266586b7723161fa2958195393cca11c079f789f6cbeff3bbd99b82e31",
+      "diff": "upstream/changes/2026-12-18/docs__models__gemini-2.5-flash-preview-tts.diff",
       "detail": "markdown"
     },
     "docs:models/gemini-2.5-pro": {
@@ -960,8 +836,10 @@
       "detail": "markdown"
     },
     "docs:models/gemini-2.5-pro-preview-tts": {
-      "status": "unchanged",
-      "sha256": "b065eb698be7a5289f8182a0cf1c2df2c815d211748bad31f3e7e38acaf23507",
+      "status": "changed",
+      "sha256": "f9b304d6e95710a1f4a21d2c829dd508a94677fe300b0c80c511a9adf484ad1a",
+      "previous_sha256": "b065eb698be7a5289f8182a0cf1c2df2c815d211748bad31f3e7e38acaf23507",
+      "diff": "upstream/changes/2026-12-18/docs__models__gemini-2.5-pro-preview-tts.diff",
       "detail": "markdown"
     },
     "docs:models/gemini-3-flash-preview": {
@@ -1005,8 +883,10 @@
       "detail": "markdown"
     },
     "docs:models/gemini-3.1-flash-tts-preview": {
-      "status": "unchanged",
-      "sha256": "dbdd37da2b4c608c1c4d115afee329239bddc30ca8fb4fe5f11414326d1ad458",
+      "status": "changed",
+      "sha256": "16c9f433ad48cb45eae51dfcc1f04c0938eb929ec13d333c01f2bcc48e704a4d",
+      "previous_sha256": "dbdd37da2b4c608c1c4d115afee329239bddc30ca8fb4fe5f11414326d1ad458",
+      "diff": "upstream/changes/2026-12-18/docs__models__gemini-3.1-flash-tts-preview.diff",
       "detail": "markdown"
     },
     "docs:models/gemini-3.1-pro-preview": {
@@ -1060,17 +940,13 @@
       "detail": "markdown"
     },
     "docs:models/gemini-3.8-live": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "aab207184e071a98d51e4358cc1f1a88619d3e2a4b4c848d2ffe2c67278f95f1",
-      "previous_sha256": "ac5af29fc4e63c043dff59c5a27429b103836a216fa1462f9ce4e4d3eb352083",
-      "diff": "upstream/changes/2026-12-17/docs__models__gemini-3.8-live.diff",
       "detail": "markdown"
     },
     "docs:models/gemini-3.8-live-extended-thinking": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "5e9f28287672eb5f95f7fccfa30392d5cf32561567d4a2d3cee110a07dc6e02a",
-      "previous_sha256": "8dad92a1028b3301280bb22400b99fc185a42d4c21ef6617971f0a5528031279",
-      "diff": "upstream/changes/2026-12-17/docs__models__gemini-3.8-live-extended-thinking.diff",
       "detail": "markdown"
     },
     "docs:models/gemini-4-argon": {
@@ -1089,10 +965,8 @@
       "detail": "markdown"
     },
     "docs:models/gemini-4-live": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "e6ccca7e4fe21b27d7a6b79b0dd0dc1489c7c6613125c82f87f5ccb640c2cd0e",
-      "previous_sha256": "ba74b2fca50660774e14a3cda2701cf9f08d36598c95574994c0add3172e2a0f",
-      "diff": "upstream/changes/2026-12-17/docs__models__gemini-4-live.diff",
       "detail": "markdown"
     },
     "docs:models/gemini-4-live-translate": {
@@ -1171,24 +1045,18 @@
       "detail": "markdown"
     },
     "docs:models/lyria-3-clip-preview": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "266e7aad98bd596b593a989ce61bbbd08716419766d8e2950868dd0f1e7a90f4",
-      "previous_sha256": "5d6d5fb74de11cac8f5a63e83b5312cc832e49216b466f7f591509cc6e1259a1",
-      "diff": "upstream/changes/2026-12-17/docs__models__lyria-3-clip-preview.diff",
       "detail": "markdown"
     },
     "docs:models/lyria-3-pro-preview": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "59f3fea900b8ce795ee746bdd5491985e6ec251b0bea490ba6f5d0e696ec1775",
-      "previous_sha256": "099abaeb7b6daa2d690cd1691679b04f77d9c271d330243365994990386df32e",
-      "diff": "upstream/changes/2026-12-17/docs__models__lyria-3-pro-preview.diff",
       "detail": "markdown"
     },
     "docs:models/lyria-3.5": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "a33829a1a77c6f4aecc7f1943119833d39746fd3e09b8ba720860b6e8f40ea7f",
-      "previous_sha256": "267eef9908f5ce95a34045aa0b0e3df63cc5b76babaaed585f8d8cc30d82896e",
-      "diff": "upstream/changes/2026-12-17/docs__models__lyria-3.5.diff",
       "detail": "markdown"
     },
     "docs:models/lyria-realtime-exp": {
@@ -1212,10 +1080,8 @@
       "detail": "markdown"
     },
     "api:home": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "672629a0b0dbcc1acbfbf032ab8fca4440592fb30e8884d0093205a639fcee8f",
-      "previous_sha256": "41d75a84cb418333b2dc2e43266c2e50f5187e6e3b3318d4e12f0b43eaf72a21",
-      "diff": "upstream/changes/2026-12-17/api__home.diff",
       "detail": "markdown"
     },
     "api:all-methods": {
@@ -1224,45 +1090,33 @@
       "detail": "markdown"
     },
     "api:api-versions": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "5a2bba323577c78bfbe8693486ea0b01a585d4c1e8b8c107be0eb7d0fdfe982c",
-      "previous_sha256": "7a3bf093efb525158da6b4507ab8593f2cca9a6ee2dc9184e3397296fb64081a",
-      "diff": "upstream/changes/2026-12-17/api__api-versions.diff",
       "detail": "markdown"
     },
     "api:interactions-api": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "ef200f46925a5eee990e485bad6e59190b6caec21b47c38a89f7c7f9c035231f",
-      "previous_sha256": "a22784d0412fc17c2c2c474e6e58774582f8c28130df8255b5425637a19a65a2",
-      "diff": "upstream/changes/2026-12-17/api__interactions-api.diff",
       "detail": "markdown"
     },
     "api:interactions-api/cancel-interaction-by-id": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "778ce5352e8fb7ab29a41356f8b0acc9855b7400354dba5d74f4534b7901b370",
-      "previous_sha256": "e36a8c1036816c80554c4457c2a9e591f47107814aa7b0e41e833ee262e31432",
-      "diff": "upstream/changes/2026-12-17/api__interactions-api__cancel-interaction-by-id.diff",
       "detail": "markdown"
     },
     "api:interactions-api/create-interaction": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "efa1f1a3613d4309e088b4a82a6395c903dfe36a4cd2606a59853749d39fcf7e",
-      "previous_sha256": "57dd96dad0e4b2034a87e9cc8b0991abb2fed2d610c07dae0dcde55321fef9e1",
-      "diff": "upstream/changes/2026-12-17/api__interactions-api__create-interaction.diff",
       "detail": "markdown"
     },
     "api:interactions-api/delete-interaction": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "96ecd814809da059d8b7771ebc2a5c756d112d876d12b43c29c525a4202e0c0a",
-      "previous_sha256": "5e5f50eb8c9bcbffd05b168934c4f478f7a06add06fd2015086df75377e1390a",
-      "diff": "upstream/changes/2026-12-17/api__interactions-api__delete-interaction.diff",
       "detail": "markdown"
     },
     "api:interactions-api/get-interaction-by-id": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "b07d30eab030ca9d1e576733c5b9c3798ed9d36ed2ca10a970dd47976976bac1",
-      "previous_sha256": "83cee2999e1f1d269deab2b80215d92c4985d775b03aa847d417dea9d5625523",
-      "diff": "upstream/changes/2026-12-17/api__interactions-api__get-interaction-by-id.diff",
       "detail": "markdown"
     },
     "api:generate-content": {
@@ -1311,31 +1165,23 @@
       "detail": "markdown"
     },
     "api:agents/create-agent": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "8a6586fa0b9cf251e3f99be75caf4c23e68efaa40888f71469739fcb06369d9b",
-      "previous_sha256": "000fb7a33ab6578840cd90960cc2228c2df6930ddd917aa02176ee8dccf7d638",
-      "diff": "upstream/changes/2026-12-17/api__agents__create-agent.diff",
       "detail": "markdown"
     },
     "api:agents/delete-agent": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "175fe0e37c3d0c752d14ca12d8946468ccfb0e22866d8f362027eb5c126e30d5",
-      "previous_sha256": "ed3e5808b8118c9f0c64aa9aa108860ae941ab70b1fb4421c02bd59b5e90cff6",
-      "diff": "upstream/changes/2026-12-17/api__agents__delete-agent.diff",
       "detail": "markdown"
     },
     "api:agents/get-agent": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "2cc8a28870e0aca6ef151ff46ca46dd3ede02c4d15a1df9806b3a51ea777ee1f",
-      "previous_sha256": "4db9894528de7ac87a744b8f56426756da5766a3c93d076d3725d22cc1b4bec3",
-      "diff": "upstream/changes/2026-12-17/api__agents__get-agent.diff",
       "detail": "markdown"
     },
     "api:agents/list-agents": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "be501b8f4f1ad7e2bb597ae559060fcd9c85ecfc064590b870f4df8442c2db26",
-      "previous_sha256": "26ad73603622ce3c24ca1a944704a27f76be0e89a9f925a8f0da28ab9362ed3d",
-      "diff": "upstream/changes/2026-12-17/api__agents__list-agents.diff",
       "detail": "markdown"
     },
     "api:environments": {
@@ -1344,38 +1190,28 @@
       "detail": "markdown"
     },
     "api:environments/create-environment": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "bbe28aa2adc0ab01cab33da9e13a81f6030201040cecadc0a7c150fede03aa80",
-      "previous_sha256": "b5257dd1e133bf36cf998fbc87b98068ca45b9b94bbe0ce4e7262d2b2df21d2f",
-      "diff": "upstream/changes/2026-12-17/api__environments__create-environment.diff",
       "detail": "markdown"
     },
     "api:environments/delete-environment": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "356e15f255bbbf09a21686ebf17b43950514cbd6ae63ddac048c95d15f3e4e14",
-      "previous_sha256": "ec24f5c9ac96ee860383bc4b0b9d5a9bddff419f473b631330edba7eb7d4ddde",
-      "diff": "upstream/changes/2026-12-17/api__environments__delete-environment.diff",
       "detail": "markdown"
     },
     "api:environments/get-environment": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "8eb896d67cf04e13ea94e8b3882f24b0c19435a8d2f646af416d19f51b83a87b",
-      "previous_sha256": "8552a19e37ba7a356b29362ef137406d1940f7e9a58dd0825ba3f43f27e07f6b",
-      "diff": "upstream/changes/2026-12-17/api__environments__get-environment.diff",
       "detail": "markdown"
     },
     "api:environments/get-environment-files": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "37fa2cba5fd05f02707ca69e7470b310f587b10a22f7e4ef94e50df4ecb26d9e",
-      "previous_sha256": "16eea39fe0eb336cdebc0d34407b6cdfd37c58590df440d42a8b2ba107d20bd2",
-      "diff": "upstream/changes/2026-12-17/api__environments__get-environment-files.diff",
       "detail": "markdown"
     },
     "api:environments/list-environments": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "07b79068ce0ad673dad0b9b04feaae96a295020753f63c8b6fee9079268336b5",
-      "previous_sha256": "e0f004881d7b5a0fb23dbbf52af6fa14f3c2f6397648b09cac4777972fae98fb",
-      "diff": "upstream/changes/2026-12-17/api__environments__list-environments.diff",
       "detail": "markdown"
     },
     "api:environments/start-environment-file-upload": {
@@ -1389,10 +1225,8 @@
       "detail": "markdown"
     },
     "api:triggers/create-trigger": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "9760aee78b3f76296b90c5a70fb43b9899652f55fda065ff6599752d026e1a2c",
-      "previous_sha256": "3ab52fe4a0c782ac3ded7934eec42848efbd769163c4f613cdc7aef1dc75013b",
-      "diff": "upstream/changes/2026-12-17/api__triggers__create-trigger.diff",
       "detail": "markdown"
     },
     "api:triggers/delete-trigger": {
@@ -1741,10 +1575,8 @@
       "detail": "markdown"
     },
     "api:decisions/create-decision": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "266fccf85bcae08af1fd7f95a12e351ee6427c257ffa6adb00b6785e260bc252",
-      "previous_sha256": "1fac09bb387e6ca72bb400afd06f594b90ce3ee48212fb260fb4ad8c702256fb",
-      "diff": "upstream/changes/2026-12-17/api__decisions__create-decision.diff",
       "detail": "markdown"
     }
   }

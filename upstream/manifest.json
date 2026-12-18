@@ -2,22 +2,22 @@
   "version": 1,
   "pages": {
     "docs:home": {
-      "sha256": "1479598a8a9c9dd3728bef5c147be256e701978ff27c6bb297b227afe4eeef4a",
-      "fetched_at": "2026-12-17T06:52:46+00:00",
+      "sha256": "f23ef5429cea96d58fb7c955e5bc776f2ff2977fd0983034bf009025171fb850",
+      "fetched_at": "2026-12-18T06:15:50+00:00",
       "source_url": "https://aistudio.google.com/docs.md",
       "snapshot": "upstream/snapshots/docs/home.md",
       "kind": "md"
     },
     "docs:get-started": {
-      "sha256": "1d125f171f2143b852ab9f74e4cfbb2d015a6fe110e8607223d7b47d7489e67c",
-      "fetched_at": "2026-12-17T06:52:47+00:00",
+      "sha256": "69fc5042529e9f9a3c768ef80ecc3d96ec6abd93f3f37f33893d3cc841c5cf02",
+      "fetched_at": "2026-12-18T06:15:51+00:00",
       "source_url": "https://aistudio.google.com/docs/get-started.md",
       "snapshot": "upstream/snapshots/docs/get-started.md",
       "kind": "md"
     },
     "docs:api-key": {
-      "sha256": "cc9a0589e1a4ad077ca529fdb9525bf273527a02f39dd310600fbc6c7874f6ef",
-      "fetched_at": "2026-12-17T06:52:48+00:00",
+      "sha256": "eb76e33206fa3fce835a68279931e11fca49645ea247be7b07e94b1022811802",
+      "fetched_at": "2026-12-18T06:15:52+00:00",
       "source_url": "https://aistudio.google.com/docs/api-key.md",
       "snapshot": "upstream/snapshots/docs/api-key.md",
       "kind": "md"
@@ -114,8 +114,8 @@
       "kind": "md"
     },
     "docs:whats-new-gemini-3.6": {
-      "sha256": "ca2a11770530d3a29853f65e1f38f7c8ea352e0ec9a78c3bad6d240716e1a189",
-      "fetched_at": "2026-12-16T12:05:17+00:00",
+      "sha256": "1ce7a91e3732cccc00b503142f8ee6300a42de08499bf50ed93e3b223a8b875e",
+      "fetched_at": "2026-12-18T06:15:59+00:00",
       "source_url": "https://aistudio.google.com/docs/whats-new-gemini-3.6.md",
       "snapshot": "upstream/snapshots/docs/whats-new-gemini-3.6.md",
       "kind": "md"
@@ -128,8 +128,8 @@
       "kind": "md"
     },
     "docs:text-generation": {
-      "sha256": "a8fde4e83a644c9872a7272a9fa8bf5f89627ba1d7a364dac355547f2a86ee7f",
-      "fetched_at": "2026-12-17T06:53:00+00:00",
+      "sha256": "b5385c9e644647abe81654d2d7de85ab26da7e0ce99e872c9d1232ccfb3d69f8",
+      "fetched_at": "2026-12-18T06:16:00+00:00",
       "source_url": "https://aistudio.google.com/docs/text-generation.md",
       "snapshot": "upstream/snapshots/docs/text-generation.md",
       "kind": "md"
@@ -227,8 +227,8 @@
       "kind": "md"
     },
     "docs:veo": {
-      "sha256": "72396a588247ef9159050488e9cdc07bc8383ce9e434e46022363072e77fe3e7",
-      "fetched_at": "2026-12-15T20:00:29+00:00",
+      "sha256": "4bdda8d23c34d8a186d21c2a176b9f2d5a9d0820d949f52e6b6785811e3d8843",
+      "fetched_at": "2026-12-18T06:16:08+00:00",
       "source_url": "https://aistudio.google.com/docs/veo.md",
       "snapshot": "upstream/snapshots/docs/veo.md",
       "kind": "md"
@@ -430,8 +430,8 @@
       "kind": "md"
     },
     "docs:google-search": {
-      "sha256": "203e1e8b8d1447feb4a2e44550f26f804fb44e966b174437f20477ee0f57616b",
-      "fetched_at": "2026-12-17T06:53:34+00:00",
+      "sha256": "47715c8810072c5b7880f59f792b916fb331b69e331f45dbad6323856e1182ab",
+      "fetched_at": "2026-12-18T06:16:24+00:00",
       "source_url": "https://aistudio.google.com/docs/google-search.md",
       "snapshot": "upstream/snapshots/docs/google-search.md",
       "kind": "md"
@@ -605,8 +605,8 @@
       "kind": "md"
     },
     "docs:interactions-overview": {
-      "sha256": "d8ebeda4bafb19896af9818b289bed3478f320c48ed13edc9b0ec0cfe37be16e",
-      "fetched_at": "2026-12-17T06:53:55+00:00",
+      "sha256": "624b50fb317bc8f47d78cbb1272d4e678a22b5c43a284fcb576e8a48612336ae",
+      "fetched_at": "2026-12-18T06:16:39+00:00",
       "source_url": "https://aistudio.google.com/docs/interactions-overview.md",
       "snapshot": "upstream/snapshots/docs/interactions-overview.md",
       "kind": "md"
@@ -668,8 +668,8 @@
       "kind": "md"
     },
     "docs:prompting-strategies": {
-      "sha256": "d3dac9b598d495cb4e666ba05b0f17ebbacfc2a104b355721caf539b7ba7978c",
-      "fetched_at": "2026-12-15T20:01:05+00:00",
+      "sha256": "e9f541345568791a1caf2989b953befa8b140081e14e714e90e7542ad7455f82",
+      "fetched_at": "2026-12-18T06:16:44+00:00",
       "source_url": "https://aistudio.google.com/docs/prompting-strategies.md",
       "snapshot": "upstream/snapshots/docs/prompting-strategies.md",
       "kind": "md"
@@ -843,8 +843,8 @@
       "kind": "md"
     },
     "docs:deprecations": {
-      "sha256": "50b168a7aea8fdb185f281d8662b8fc0a91463c9f9987ab48a5fc7e14e969a60",
-      "fetched_at": "2026-12-17T06:54:21+00:00",
+      "sha256": "01c77dec23ae3ec27d161eb9cdc801945478ad62d09934f768e010b7de49df82",
+      "fetched_at": "2026-12-18T06:16:58+00:00",
       "source_url": "https://aistudio.google.com/docs/deprecations.md",
       "snapshot": "upstream/snapshots/docs/deprecations.md",
       "kind": "md"
@@ -899,8 +899,8 @@
       "kind": "md"
     },
     "docs:troubleshooting": {
-      "sha256": "3dcfff8caaccf743fbf08d66c05658fec021be69a5c608a43955fe5b353fd2ad",
-      "fetched_at": "2026-12-15T20:01:24+00:00",
+      "sha256": "71b68cc6ad5b1e9a77106b15d79a458ac1aaa8b832bbf5ecdb3cbe2c6e715701",
+      "fetched_at": "2026-12-18T06:17:02+00:00",
       "source_url": "https://aistudio.google.com/docs/troubleshooting.md",
       "snapshot": "upstream/snapshots/docs/troubleshooting.md",
       "kind": "md"
@@ -927,8 +927,8 @@
       "kind": "md"
     },
     "docs:oauth": {
-      "sha256": "1ef48be229f2d082518b9ab69a4fd835a355dfe92f1f669ff7fa9fbabd9b9003",
-      "fetched_at": "2026-12-15T20:01:26+00:00",
+      "sha256": "88fc0d4717f18e085e29aba586a9805f11d626a072c03e27612e3aae7ebd4d5e",
+      "fetched_at": "2026-12-18T06:17:05+00:00",
       "source_url": "https://aistudio.google.com/docs/oauth.md",
       "snapshot": "upstream/snapshots/docs/oauth.md",
       "kind": "md"
@@ -1075,8 +1075,8 @@
       "kind": "md"
     },
     "docs:models/gemini-2.5-flash-preview-tts": {
-      "sha256": "4f0e27266586b7723161fa2958195393cca11c079f789f6cbeff3bbd99b82e31",
-      "fetched_at": "2026-12-15T20:01:38+00:00",
+      "sha256": "4281852773d45be0b6e139a67111fe69476aa91dfae1eb802565e89057cecfba",
+      "fetched_at": "2026-12-18T06:17:17+00:00",
       "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-tts.md",
       "snapshot": "upstream/snapshots/docs/models/gemini-2.5-flash-preview-tts.md",
       "kind": "md"
@@ -1089,8 +1089,8 @@
       "kind": "md"
     },
     "docs:models/gemini-2.5-pro-preview-tts": {
-      "sha256": "b065eb698be7a5289f8182a0cf1c2df2c815d211748bad31f3e7e38acaf23507",
-      "fetched_at": "2026-12-15T20:01:39+00:00",
+      "sha256": "f9b304d6e95710a1f4a21d2c829dd508a94677fe300b0c80c511a9adf484ad1a",
+      "fetched_at": "2026-12-18T06:17:18+00:00",
       "source_url": "https://aistudio.google.com/docs/models/gemini-2.5-pro-preview-tts.md",
       "snapshot": "upstream/snapshots/docs/models/gemini-2.5-pro-preview-tts.md",
       "kind": "md"
@@ -1152,8 +1152,8 @@
       "kind": "md"
     },
     "docs:models/gemini-3.1-flash-tts-preview": {
-      "sha256": "dbdd37da2b4c608c1c4d115afee329239bddc30ca8fb4fe5f11414326d1ad458",
-      "fetched_at": "2026-12-15T20:01:44+00:00",
+      "sha256": "16c9f433ad48cb45eae51dfcc1f04c0938eb929ec13d333c01f2bcc48e704a4d",
+      "fetched_at": "2026-12-18T06:17:23+00:00",
       "source_url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-tts-preview.md",
       "snapshot": "upstream/snapshots/docs/models/gemini-3.1-flash-tts-preview.md",
       "kind": "md"
@@ -2125,5 +2125,5 @@
       "kind": "md"
     }
   },
-  "last_run": "2026-12-17T06:56:31+00:00"
+  "last_run": "2026-12-18T06:18:41+00:00"
 }
