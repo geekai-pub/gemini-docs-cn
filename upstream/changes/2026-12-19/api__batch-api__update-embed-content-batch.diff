@@ -1,0 +1,34 @@
+--- upstream/previous/api__batch-api__update-embed-content-batch
++++ upstream/current/api__batch-api__update-embed-content-batch
+@@ -276,6 +276,7 @@
+ - `MEDIA_PROCESSING_UNSPECIFIED`: Defaults to model-specific processing.
+ - `STATIC`: Fixed-rate frame extraction. All frames placed in context.
+ - `AGENTIC`: Model-driven dynamic navigation. Recommended for most use cases.
++- `AUTO`: The server picks STATIC or AGENTIC for each video based on its duration. Short videos are processed statically and long videos agentically.
+ 
+ **mediaResolution**: `MediaResolution`
+ 
+@@ -563,6 +564,7 @@
+ - `MEDIA_PROCESSING_UNSPECIFIED`: Defaults to model-specific processing.
+ - `STATIC`: Fixed-rate frame extraction. All frames placed in context.
+ - `AGENTIC`: Model-driven dynamic navigation. Recommended for most use cases.
++- `AUTO`: The server picks STATIC or AGENTIC for each video based on its duration. Short videos are processed statically and long videos agentically.
+ 
+ **audioTranscription**: `AudioTranscription`
+ 
+@@ -947,6 +949,7 @@
+ - `MEDIA_PROCESSING_UNSPECIFIED`: Defaults to model-specific processing.
+ - `STATIC`: Fixed-rate frame extraction. All frames placed in context.
+ - `AGENTIC`: Model-driven dynamic navigation. Recommended for most use cases.
++- `AUTO`: The server picks STATIC or AGENTIC for each video based on its duration. Short videos are processed statically and long videos agentically.
+ 
+ **mediaResolution**: `MediaResolution`
+ 
+@@ -1234,6 +1237,7 @@
+ - `MEDIA_PROCESSING_UNSPECIFIED`: Defaults to model-specific processing.
+ - `STATIC`: Fixed-rate frame extraction. All frames placed in context.
+ - `AGENTIC`: Model-driven dynamic navigation. Recommended for most use cases.
++- `AUTO`: The server picks STATIC or AGENTIC for each video based on its duration. Short videos are processed statically and long videos agentically.
+ 
+ **audioTranscription**: `AudioTranscription`
+ 

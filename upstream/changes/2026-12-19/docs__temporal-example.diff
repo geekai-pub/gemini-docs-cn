@@ -1,0 +1,11 @@
+--- upstream/previous/docs__temporal-example
++++ upstream/current/docs__temporal-example
+@@ -224,7 +224,7 @@
+         client = TemporalAsyncClient()
+ 
+         response = await client.models.generate_content(
+-            model="gemini-4-hydrogen",
++            model="gemini-helium",
+             contents=prompt,
+             config=types.GenerateContentConfig(
+                 system_instruction=SYSTEM_INSTRUCTIONS,
