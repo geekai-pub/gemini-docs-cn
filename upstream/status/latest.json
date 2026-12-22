@@ -1,19 +1,21 @@
 {
-  "generated_at": "2026-12-21T06:56:55+00:00",
+  "generated_at": "2026-12-22T07:21:35+00:00",
   "dry_run": false,
   "summary": {
     "total": 303,
     "baseline": 0,
-    "unchanged": 303,
-    "changed": 0,
+    "unchanged": 299,
+    "changed": 4,
     "failed": 0,
     "skipped": 0
   },
   "added_upstream": [
+    "/docs/whats-new-gemini-helium",
     "/docs/models/gemini-live-1",
     "/docs/models/gemini-live-duplex-1",
     "/docs/models/gemini-transcribe-1",
     "/docs/models/gemini-transcribe-live-1",
+    "/docs/models/gemini-helium",
     "/docs/models/gemini-decision-2",
     "/docs/models/lyria-4",
     "/docs/live-api/duplex",
@@ -32,7 +34,7 @@
     "api:live-music",
     "api:live-music/bidi-generate-music"
   ],
-  "queue_pending": 320,
+  "queue_pending": 322,
   "pages": {
     "docs:home": {
       "status": "unchanged",
@@ -50,8 +52,10 @@
       "detail": "markdown"
     },
     "docs:pricing": {
-      "status": "unchanged",
-      "sha256": "c0866e9257fed36f8dbc1bfbaaefbd4a81c46d0194304b92fe1843b653d5dde8",
+      "status": "changed",
+      "sha256": "7891643b0be922474a262954e1d09eea1a5877abe03d2c0a234c77f482255de3",
+      "previous_sha256": "c0866e9257fed36f8dbc1bfbaaefbd4a81c46d0194304b92fe1843b653d5dde8",
+      "diff": "upstream/changes/2026-12-22/docs__pricing.diff",
       "detail": "markdown"
     },
     "docs:coding-agents": {
@@ -65,8 +69,10 @@
       "detail": "markdown"
     },
     "docs:cli": {
-      "status": "unchanged",
-      "sha256": "1f19e61f12829b6789af280af42aa4ccd02e34843140ca8ed0496773a8877ff7",
+      "status": "changed",
+      "sha256": "ec270a1845347272558f2f1d62caa95c1e9d76918345f03b5ae78a29a14ae192",
+      "previous_sha256": "1f19e61f12829b6789af280af42aa4ccd02e34843140ca8ed0496773a8877ff7",
+      "diff": "upstream/changes/2026-12-22/docs__cli.diff",
       "detail": "markdown"
     },
     "docs:models": {
@@ -140,8 +146,10 @@
       "detail": "markdown"
     },
     "docs:video-understanding": {
-      "status": "unchanged",
-      "sha256": "289a2feca762c03330d0e8c935fa2c5d433e2f1b1e22b09d00bb6355929f170a",
+      "status": "changed",
+      "sha256": "ba73c3b9b120b888ee36916fde601bdc581326153f99ed3c1b91227fa230605b",
+      "previous_sha256": "289a2feca762c03330d0e8c935fa2c5d433e2f1b1e22b09d00bb6355929f170a",
+      "diff": "upstream/changes/2026-12-22/docs__video-understanding.diff",
       "detail": "markdown"
     },
     "docs:document-processing": {
@@ -150,8 +158,10 @@
       "detail": "markdown"
     },
     "docs:audio": {
-      "status": "unchanged",
-      "sha256": "2eeb88a589e34f813fb4f7230fad33ab9545ca8e94bd91b02904d6a89d46ca5b",
+      "status": "changed",
+      "sha256": "a75d0cd3b6708c87bf1358926b08fb72615b8c0edb7047fdd52770128cee5ff7",
+      "previous_sha256": "2eeb88a589e34f813fb4f7230fad33ab9545ca8e94bd91b02904d6a89d46ca5b",
+      "diff": "upstream/changes/2026-12-22/docs__audio.diff",
       "detail": "markdown"
     },
     "docs:thinking": {

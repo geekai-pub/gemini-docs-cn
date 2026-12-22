@@ -23,8 +23,8 @@
       "kind": "md"
     },
     "docs:pricing": {
-      "sha256": "c0866e9257fed36f8dbc1bfbaaefbd4a81c46d0194304b92fe1843b653d5dde8",
-      "fetched_at": "2026-12-19T05:55:27+00:00",
+      "sha256": "7891643b0be922474a262954e1d09eea1a5877abe03d2c0a234c77f482255de3",
+      "fetched_at": "2026-12-22T07:18:55+00:00",
       "source_url": "https://aistudio.google.com/docs/pricing.md",
       "snapshot": "upstream/snapshots/docs/pricing.md",
       "kind": "md"
@@ -44,8 +44,8 @@
       "kind": "md"
     },
     "docs:cli": {
-      "sha256": "1f19e61f12829b6789af280af42aa4ccd02e34843140ca8ed0496773a8877ff7",
-      "fetched_at": "2026-12-15T20:00:14+00:00",
+      "sha256": "ec270a1845347272558f2f1d62caa95c1e9d76918345f03b5ae78a29a14ae192",
+      "fetched_at": "2026-12-22T07:18:56+00:00",
       "source_url": "https://aistudio.google.com/docs/cli.md",
       "snapshot": "upstream/snapshots/docs/cli.md",
       "kind": "md"
@@ -149,8 +149,8 @@
       "kind": "md"
     },
     "docs:video-understanding": {
-      "sha256": "289a2feca762c03330d0e8c935fa2c5d433e2f1b1e22b09d00bb6355929f170a",
-      "fetched_at": "2026-12-19T05:55:37+00:00",
+      "sha256": "ba73c3b9b120b888ee36916fde601bdc581326153f99ed3c1b91227fa230605b",
+      "fetched_at": "2026-12-22T07:19:04+00:00",
       "source_url": "https://aistudio.google.com/docs/video-understanding.md",
       "snapshot": "upstream/snapshots/docs/video-understanding.md",
       "kind": "md"
@@ -163,8 +163,8 @@
       "kind": "md"
     },
     "docs:audio": {
-      "sha256": "2eeb88a589e34f813fb4f7230fad33ab9545ca8e94bd91b02904d6a89d46ca5b",
-      "fetched_at": "2026-12-19T05:55:38+00:00",
+      "sha256": "a75d0cd3b6708c87bf1358926b08fb72615b8c0edb7047fdd52770128cee5ff7",
+      "fetched_at": "2026-12-22T07:19:05+00:00",
       "source_url": "https://aistudio.google.com/docs/audio.md",
       "snapshot": "upstream/snapshots/docs/audio.md",
       "kind": "md"
@@ -2125,5 +2125,5 @@
       "kind": "md"
     }
   },
-  "last_run": "2026-12-21T06:56:55+00:00"
+  "last_run": "2026-12-22T07:21:35+00:00"
 }
