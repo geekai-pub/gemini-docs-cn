@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:21:35+00:00",
+  "updated_at": "2026-12-23T06:57:45+00:00",
   "items": {
     "docs:pricing": {
       "type": "page_changed",
@@ -60,14 +60,14 @@
       "section": "资源",
       "page_url": "https://aistudio.google.com/docs/changelog",
       "markdown_url": "https://aistudio.google.com/docs/changelog.md",
-      "old_sha256": "85abc1a4f447446a42ef98b06a7a28466006d8da9a72e15d0946c8cdd55bbe4f",
-      "new_sha256": "27f4b758bb2014019d5d567db1804562fa554d11416618d2ecc5aca2cf52df90",
-      "diff_file": "upstream/changes/2026-12-19/docs__changelog.diff",
+      "old_sha256": "27f4b758bb2014019d5d567db1804562fa554d11416618d2ecc5aca2cf52df90",
+      "new_sha256": "5c9741ca240d1b8fac160afef57e94edf4342760cbb11f14fd23e26d283d7d6c",
+      "diff_file": "upstream/changes/2026-12-23/docs__changelog.diff",
       "snapshot": "upstream/snapshots/docs/changelog.md",
-      "last_detected_at": "2026-12-19T05:56:31+00:00",
+      "last_detected_at": "2026-12-23T06:55:23+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:23:31+00:00",
-      "detected_count": 5
+      "detected_count": 6
     },
     "api:all-methods": {
       "type": "page_changed",
@@ -413,7 +413,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
       "title": "Gemini Transcribe 1",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:25:29+00:00"
     },
@@ -421,7 +421,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
       "title": "Gemini Transcribe Live 1",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-12T15:25:29+00:00"
     },
@@ -429,7 +429,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/create-agent-template",
       "title": "Agents — createAgentTemplate",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -437,7 +437,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/list-agent-templates",
       "title": "Agents — listAgentTemplates",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -445,7 +445,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/get-agent-template",
       "title": "Agents — getAgentTemplate",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -453,7 +453,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/update-agent-template",
       "title": "Agents — updateAgentTemplate",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -461,7 +461,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/update-agent",
       "title": "Agents — update",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -469,7 +469,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/api-reference/agents/delete-agent-template",
       "title": "Agents — deleteAgentTemplate",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-14T15:20:53+00:00"
     },
@@ -498,14 +498,14 @@
       "section": "开始使用",
       "page_url": "https://aistudio.google.com/docs/get-started",
       "markdown_url": "https://aistudio.google.com/docs/get-started.md",
-      "old_sha256": "69fc5042529e9f9a3c768ef80ecc3d96ec6abd93f3f37f33893d3cc841c5cf02",
-      "new_sha256": "b638c3edc1509a811e9f6cbd7a663983a094b4ec2e9432a17894bf3330298d04",
-      "diff_file": "upstream/changes/2026-12-19/docs__get-started.diff",
+      "old_sha256": "b638c3edc1509a811e9f6cbd7a663983a094b4ec2e9432a17894bf3330298d04",
+      "new_sha256": "7ddad22af21d47f724fc9c5c0b2da924561ef40968eded65f1b0d9ff233f0306",
+      "diff_file": "upstream/changes/2026-12-23/docs__get-started.diff",
       "snapshot": "upstream/snapshots/docs/get-started.md",
-      "last_detected_at": "2026-12-19T05:55:26+00:00",
+      "last_detected_at": "2026-12-23T06:53:43+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:11+00:00",
-      "detected_count": 4
+      "detected_count": 5
     },
     "docs:api-key": {
       "type": "page_changed",
@@ -532,14 +532,14 @@
       "section": "开始使用",
       "page_url": "https://aistudio.google.com/docs/coding-agents",
       "markdown_url": "https://aistudio.google.com/docs/coding-agents.md",
-      "old_sha256": "bb25f8a0892f6914c0cc26968cdf0aa76a2b2160bccf7f646135851414517608",
-      "new_sha256": "d5907b1b7681ef3f26c3efa98c7907b8d4a2efe5ad0536f228a6d6a1363bbd3b",
-      "diff_file": "upstream/changes/2026-12-15/docs__coding-agents.diff",
+      "old_sha256": "d5907b1b7681ef3f26c3efa98c7907b8d4a2efe5ad0536f228a6d6a1363bbd3b",
+      "new_sha256": "0f9224550024ae6a3a98c9c9fbe57e922907d482bbe4edd08c35a2143d8ca422",
+      "diff_file": "upstream/changes/2026-12-23/docs__coding-agents.diff",
       "snapshot": "upstream/snapshots/docs/coding-agents.md",
-      "last_detected_at": "2026-12-15T20:00:13+00:00",
+      "last_detected_at": "2026-12-23T06:53:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:13+00:00",
-      "detected_count": 1
+      "detected_count": 2
     },
     "docs:agent-setup-prompt": {
       "type": "page_changed",
@@ -566,14 +566,14 @@
       "section": "开始使用",
       "page_url": "https://aistudio.google.com/docs/cli",
       "markdown_url": "https://aistudio.google.com/docs/cli.md",
-      "old_sha256": "1f19e61f12829b6789af280af42aa4ccd02e34843140ca8ed0496773a8877ff7",
-      "new_sha256": "ec270a1845347272558f2f1d62caa95c1e9d76918345f03b5ae78a29a14ae192",
-      "diff_file": "upstream/changes/2026-12-22/docs__cli.diff",
+      "old_sha256": "ec270a1845347272558f2f1d62caa95c1e9d76918345f03b5ae78a29a14ae192",
+      "new_sha256": "74242b2230a3df4d567328a391e9ae6aacfa88889a34bb5bbc3fc49ec012e062",
+      "diff_file": "upstream/changes/2026-12-23/docs__cli.diff",
       "snapshot": "upstream/snapshots/docs/cli.md",
-      "last_detected_at": "2026-12-22T07:18:56+00:00",
+      "last_detected_at": "2026-12-23T06:53:46+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:14+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:models": {
       "type": "page_changed",
@@ -838,14 +838,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/document-processing",
       "markdown_url": "https://aistudio.google.com/docs/document-processing.md",
-      "old_sha256": "4741331874834d87c6543e83b30af08deae390fcbde48242433109ba37dc73e1",
-      "new_sha256": "db84aed57e795831f7b0ab73e288317334fc513683d7af883572792853835645",
-      "diff_file": "upstream/changes/2026-12-19/docs__document-processing.diff",
+      "old_sha256": "db84aed57e795831f7b0ab73e288317334fc513683d7af883572792853835645",
+      "new_sha256": "eb356a9791ddc057ca7cee99780f04184349028fc8c8990b7fbad513056078cd",
+      "diff_file": "upstream/changes/2026-12-23/docs__document-processing.diff",
       "snapshot": "upstream/snapshots/docs/document-processing.md",
-      "last_detected_at": "2026-12-19T05:55:38+00:00",
+      "last_detected_at": "2026-12-23T06:53:58+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:23+00:00",
-      "detected_count": 3
+      "detected_count": 4
     },
     "docs:audio": {
       "type": "page_changed",
@@ -957,14 +957,14 @@
       "section": "核心能力",
       "page_url": "https://aistudio.google.com/docs/image-generation",
       "markdown_url": "https://aistudio.google.com/docs/image-generation.md",
-      "old_sha256": "7413c2bb488a6adcaf0e2e5e3ab0078ca6b27785f9c0964e0941c24edd4e4722",
-      "new_sha256": "96451b9d225bcfce44859050edb7a1a056d8cc36447b4ce41ce190ac6a42e2f8",
-      "diff_file": "upstream/changes/2026-12-17/docs__image-generation.diff",
+      "old_sha256": "96451b9d225bcfce44859050edb7a1a056d8cc36447b4ce41ce190ac6a42e2f8",
+      "new_sha256": "6f66299b0a5e11f7499fcc87f78f3becf86b4ba4d41cc25844733ab6d62c6911",
+      "diff_file": "upstream/changes/2026-12-23/docs__image-generation.diff",
       "snapshot": "upstream/snapshots/docs/image-generation.md",
-      "last_detected_at": "2026-12-17T06:53:10+00:00",
+      "last_detected_at": "2026-12-23T06:54:04+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:00:28+00:00",
-      "detected_count": 2
+      "detected_count": 3
     },
     "docs:imagen": {
       "type": "page_changed",
@@ -2538,14 +2538,14 @@
       "section": "资源",
       "page_url": "https://aistudio.google.com/docs/billing",
       "markdown_url": "https://aistudio.google.com/docs/billing.md",
-      "old_sha256": "dc19472715b745f1c57ba668a9f143a43ccae67fed43afc25991e550f9f88f0a",
-      "new_sha256": "23c1798689bd598984abf18ee50e2988bebf6634af6559ce4fcd629f197bdfbf",
-      "diff_file": "upstream/changes/2026-12-19/docs__billing.diff",
+      "old_sha256": "23c1798689bd598984abf18ee50e2988bebf6634af6559ce4fcd629f197bdfbf",
+      "new_sha256": "d4bfc92eae0839eb3c7fee4bc742ba03697c8b49dcad1c2898271e5618160ab9",
+      "diff_file": "upstream/changes/2026-12-23/docs__billing.diff",
       "snapshot": "upstream/snapshots/docs/billing.md",
-      "last_detected_at": "2026-12-19T05:56:34+00:00",
+      "last_detected_at": "2026-12-23T06:55:28+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-15T20:01:23+00:00",
-      "detected_count": 3
+      "detected_count": 4
     },
     "docs:verification": {
       "type": "page_changed",
@@ -5186,7 +5186,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-decision-2",
       "title": "Gemini Decision 2",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-17T06:56:31+00:00"
     },
@@ -5194,7 +5194,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/lyria-4",
       "title": "Lyria 4",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-17T06:56:31+00:00"
     },
@@ -5204,7 +5204,7 @@
       "slug": "realtime-music-generation",
       "title": "实时音乐生成",
       "source_path": "/docs/realtime-music-generation",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-17T06:56:31+00:00"
     },
@@ -5214,7 +5214,7 @@
       "slug": "live-music",
       "title": "Live Music API 概览",
       "source_path": "/api-reference/live-music",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-17T06:56:31+00:00"
     },
@@ -5224,7 +5224,7 @@
       "slug": "live-music/bidi-generate-music",
       "title": "建立 Live Music 会话",
       "source_path": "/api-reference/live-music/bidi-generate-music",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-17T06:56:31+00:00"
     },
@@ -5232,7 +5232,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-live-1",
       "title": "Gemini Live 1",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-18T06:18:41+00:00"
     },
@@ -5240,7 +5240,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
       "title": "Gemini Live Duplex 1",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-18T06:18:41+00:00"
     },
@@ -5248,7 +5248,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/live-api/duplex",
       "title": "Live — Full-duplex (Gemini Live Duplex 1)",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-18T06:18:41+00:00"
     },
@@ -5256,7 +5256,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/live-api/live-interactions",
       "title": "Get started — Live Interactions API (WebRTC and WebSocket)",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-18T06:18:41+00:00"
     },
@@ -5264,7 +5264,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest",
       "title": "Plans and access — AI Ultra in 3P coding agents: Partner interest form",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-18T06:18:41+00:00"
     },
@@ -5274,7 +5274,7 @@
       "slug": "google-ai-ultra-coding-app-interest",
       "title": "连接 Gemini 意向表",
       "source_path": "/docs/google-ai-ultra-coding-app-interest",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-18T06:18:41+00:00"
     },
@@ -5282,7 +5282,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
       "title": "Gemini Helium",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-22T07:21:35+00:00"
     },
@@ -5290,7 +5290,7 @@
       "type": "new_page",
       "upstream_url": "https://aistudio.google.com/docs/models/gemini-helium",
       "title": "Gemini Helium specs",
-      "last_detected_at": "2026-12-22T07:21:35+00:00",
+      "last_detected_at": "2026-12-23T06:57:45+00:00",
       "status": "pending",
       "first_detected_at": "2026-12-22T07:21:35+00:00"
     }
