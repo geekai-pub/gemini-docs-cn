@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T07:47:07+00:00",
+  "generated_at": "2026-12-29T07:56:24+00:00",
   "dry_run": false,
   "summary": {
     "total": 303,
     "baseline": 0,
-    "unchanged": 303,
-    "changed": 0,
+    "unchanged": 288,
+    "changed": 15,
     "failed": 0,
     "skipped": 0
   },
@@ -77,8 +77,10 @@
       "detail": "markdown"
     },
     "docs:choosing-a-model": {
-      "status": "unchanged",
-      "sha256": "544273a08327bbee18110d7b4e14087e5acbb1b6c4710a3ad7d8ebf255118d8a",
+      "status": "changed",
+      "sha256": "2a2ef68f78b4897c404981f08fcdc262402ac18b0723a5e3c4960b1599bb6878",
+      "previous_sha256": "544273a08327bbee18110d7b4e14087e5acbb1b6c4710a3ad7d8ebf255118d8a",
+      "diff": "upstream/changes/2026-12-29/docs__choosing-a-model.diff",
       "detail": "markdown"
     },
     "docs:latest-model": {
@@ -122,8 +124,10 @@
       "detail": "markdown"
     },
     "docs:whats-new-gemini-3.5": {
-      "status": "unchanged",
-      "sha256": "890731982fb03d8b6781ef82ca57b895f9d404c2ba5616d93ae28586573fe5cb",
+      "status": "changed",
+      "sha256": "39ffdaeb173b0fb899a8db0013896a11bfa20e18799bfc5d4c53f77efbfbaed8",
+      "previous_sha256": "890731982fb03d8b6781ef82ca57b895f9d404c2ba5616d93ae28586573fe5cb",
+      "diff": "upstream/changes/2026-12-29/docs__whats-new-gemini-3.5.diff",
       "detail": "markdown"
     },
     "docs:text-generation": {
@@ -132,8 +136,10 @@
       "detail": "markdown"
     },
     "docs:image-understanding": {
-      "status": "unchanged",
-      "sha256": "5b04204e45c910021e2199bcc37eacdb8bd7c9a4b4d86746c7822148397ed6e2",
+      "status": "changed",
+      "sha256": "1fc33e872f19b6caa6beef5c6e0574b58bac2e2aa50f6d0565469b5600b0e29e",
+      "previous_sha256": "5b04204e45c910021e2199bcc37eacdb8bd7c9a4b4d86746c7822148397ed6e2",
+      "diff": "upstream/changes/2026-12-29/docs__image-understanding.diff",
       "detail": "markdown"
     },
     "docs:video": {
@@ -142,18 +148,24 @@
       "detail": "markdown"
     },
     "docs:video-understanding": {
-      "status": "unchanged",
-      "sha256": "ba73c3b9b120b888ee36916fde601bdc581326153f99ed3c1b91227fa230605b",
+      "status": "changed",
+      "sha256": "6015eeb3b604013506f8e1fa42f8d0b25f4a88522bfa643b7c4aad8600871360",
+      "previous_sha256": "ba73c3b9b120b888ee36916fde601bdc581326153f99ed3c1b91227fa230605b",
+      "diff": "upstream/changes/2026-12-29/docs__video-understanding.diff",
       "detail": "markdown"
     },
     "docs:document-processing": {
-      "status": "unchanged",
-      "sha256": "eb356a9791ddc057ca7cee99780f04184349028fc8c8990b7fbad513056078cd",
+      "status": "changed",
+      "sha256": "7e5faaedb282bd243781021bcb8fc52dd2020593c037d9a0106a24c832d24f2d",
+      "previous_sha256": "eb356a9791ddc057ca7cee99780f04184349028fc8c8990b7fbad513056078cd",
+      "diff": "upstream/changes/2026-12-29/docs__document-processing.diff",
       "detail": "markdown"
     },
     "docs:audio": {
-      "status": "unchanged",
-      "sha256": "a75d0cd3b6708c87bf1358926b08fb72615b8c0edb7047fdd52770128cee5ff7",
+      "status": "changed",
+      "sha256": "ba214effcd17e2d5585affe07f86982242c069f9a3314be4d00dd9ad3e6b5935",
+      "previous_sha256": "a75d0cd3b6708c87bf1358926b08fb72615b8c0edb7047fdd52770128cee5ff7",
+      "diff": "upstream/changes/2026-12-29/docs__audio.diff",
       "detail": "markdown"
     },
     "docs:thinking": {
@@ -187,8 +199,10 @@
       "detail": "markdown"
     },
     "docs:image-generation": {
-      "status": "unchanged",
-      "sha256": "6f66299b0a5e11f7499fcc87f78f3becf86b4ba4d41cc25844733ab6d62c6911",
+      "status": "changed",
+      "sha256": "912fce0c29e04e3e32bf1ef44a8b7132d7706cd99df7d0488c3167e369ecaff3",
+      "previous_sha256": "6f66299b0a5e11f7499fcc87f78f3becf86b4ba4d41cc25844733ab6d62c6911",
+      "diff": "upstream/changes/2026-12-29/docs__image-generation.diff",
       "detail": "markdown"
     },
     "docs:imagen": {
@@ -297,23 +311,31 @@
       "detail": "markdown"
     },
     "docs:agents": {
-      "status": "unchanged",
-      "sha256": "bf6fc963426b90baac51fbe4ed71c69b498116c874a9ae997b21e3969f2061eb",
+      "status": "changed",
+      "sha256": "93f93c595e9e4c85c66801b97c8751403805eaf042935c738ec6376d56505c36",
+      "previous_sha256": "bf6fc963426b90baac51fbe4ed71c69b498116c874a9ae997b21e3969f2061eb",
+      "diff": "upstream/changes/2026-12-29/docs__agents.diff",
       "detail": "markdown"
     },
     "docs:managed-agents-quickstart": {
-      "status": "unchanged",
-      "sha256": "e8df862cdd7950e238ce0f7f66e9a3a0453e51eaeb610709dbb66b701b1236b8",
+      "status": "changed",
+      "sha256": "9e59bc016c8f9c617fa746cbcb336a7329b8f32f6bbde1be4a7e06b1ce97028e",
+      "previous_sha256": "e8df862cdd7950e238ce0f7f66e9a3a0453e51eaeb610709dbb66b701b1236b8",
+      "diff": "upstream/changes/2026-12-29/docs__managed-agents-quickstart.diff",
       "detail": "markdown"
     },
     "docs:antigravity-agent": {
-      "status": "unchanged",
-      "sha256": "0a555c3b0d1caaa399647fac09c39cd8d4136c022aeeb9ba0ffaa1f45daf5d84",
+      "status": "changed",
+      "sha256": "c01a6450cc2f05e551f5b417252da87cf6e10c38c7e6c61013b8cf37b7bf899a",
+      "previous_sha256": "0a555c3b0d1caaa399647fac09c39cd8d4136c022aeeb9ba0ffaa1f45daf5d84",
+      "diff": "upstream/changes/2026-12-29/docs__antigravity-agent.diff",
       "detail": "markdown"
     },
     "docs:custom-agents": {
-      "status": "unchanged",
-      "sha256": "0a811ee718caaf8d5f9dd650d0541e341cfb5ca7b9ea93eb927ebd422c18852c",
+      "status": "changed",
+      "sha256": "6d9b96185ab121bc98e5ad4c9c278bb4b401409fdd3105ed798cdf88a7147a58",
+      "previous_sha256": "0a811ee718caaf8d5f9dd650d0541e341cfb5ca7b9ea93eb927ebd422c18852c",
+      "diff": "upstream/changes/2026-12-29/docs__custom-agents.diff",
       "detail": "markdown"
     },
     "docs:agent-environment": {
@@ -442,8 +464,10 @@
       "detail": "markdown"
     },
     "docs:batch-api": {
-      "status": "unchanged",
-      "sha256": "a9a290cae3dfb4357fc181d9974b9fdc554839c8ef16ddd4c69e3339af884f40",
+      "status": "changed",
+      "sha256": "bbcc3d220cddad2414d2682bb12255a97eaadd83cb7b636a44b83efef97c1ab0",
+      "previous_sha256": "a9a290cae3dfb4357fc181d9974b9fdc554839c8ef16ddd4c69e3339af884f40",
+      "diff": "upstream/changes/2026-12-29/docs__batch-api.diff",
       "detail": "markdown"
     },
     "docs:webhooks": {
@@ -632,13 +656,17 @@
       "detail": "markdown"
     },
     "docs:changelog": {
-      "status": "unchanged",
-      "sha256": "5c9741ca240d1b8fac160afef57e94edf4342760cbb11f14fd23e26d283d7d6c",
+      "status": "changed",
+      "sha256": "85565bc057fc34e760b0ddc566de79a15a711c8bd9ff057977cd35c18ceb9267",
+      "previous_sha256": "5c9741ca240d1b8fac160afef57e94edf4342760cbb11f14fd23e26d283d7d6c",
+      "diff": "upstream/changes/2026-12-29/docs__changelog.diff",
       "detail": "markdown"
     },
     "docs:deprecations": {
-      "status": "unchanged",
-      "sha256": "0732d1dec76fa5ab8d81f130d71249c8fe61ac6932c09becc1700a19944f1d17",
+      "status": "changed",
+      "sha256": "1db4a9fb4760ae9837f877a9809f662ff4fdfecb437006cae4b18eaf2f7ba439",
+      "previous_sha256": "0732d1dec76fa5ab8d81f130d71249c8fe61ac6932c09becc1700a19944f1d17",
+      "diff": "upstream/changes/2026-12-29/docs__deprecations.diff",
       "detail": "markdown"
     },
     "docs:libraries": {
@@ -867,8 +895,10 @@
       "detail": "markdown"
     },
     "docs:models/gemini-3.5-flash": {
-      "status": "unchanged",
-      "sha256": "91172dc64cc6387713ee360c3dc797aaed6ffa6af6d828317219c7c061156189",
+      "status": "changed",
+      "sha256": "427d5e24be5c73b5a52cf4e5ebb2217a4add955454f5676f8e0291a713752e99",
+      "previous_sha256": "91172dc64cc6387713ee360c3dc797aaed6ffa6af6d828317219c7c061156189",
+      "diff": "upstream/changes/2026-12-29/docs__models__gemini-3.5-flash.diff",
       "detail": "markdown"
     },
     "docs:models/gemini-3.5-flash-lite": {
