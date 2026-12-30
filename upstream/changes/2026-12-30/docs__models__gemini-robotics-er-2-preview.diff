@@ -1,0 +1,47 @@
+--- upstream/previous/docs__models__gemini-robotics-er-2-preview
++++ upstream/current/docs__models__gemini-robotics-er-2-preview
+@@ -638,7 +638,7 @@
+ <tr>
+ <td>
+ 
+-Grounding with Google Search
++Grounding with Google Search*
+ 
+ </td>
+ <td>
+@@ -648,7 +648,7 @@
+ </td>
+ <td>
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
+ 
+ </td>
+ </tr>
+@@ -754,7 +754,7 @@
+ <tr>
+ <td>
+ 
+-Grounding with Google Search
++Grounding with Google Search*
+ 
+ </td>
+ <td>
+@@ -764,7 +764,7 @@
+ </td>
+ <td>
+ 
+-5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
++5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
+ 
+ </td>
+ </tr>
+@@ -788,3 +788,8 @@
+ </tbody>
+ </table>
+ 
++* A customer-submitted request to Gemini may result in one or
++more queries to Google Search. You will be charged for each individual search
++query performed. See [Counting billed search
++queries](/docs/google-search#counting-billed-search-queries).
++
