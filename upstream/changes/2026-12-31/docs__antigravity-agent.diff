@@ -1,0 +1,11 @@
+--- upstream/previous/docs__antigravity-agent
++++ upstream/current/docs__antigravity-agent
+@@ -1694,7 +1694,7 @@
+ REST
+ 
+ ```shell
+-curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions/INTERACTION_ID:cancel" \
++curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions/INTERACTION_ID/cancel" \
+   -H "x-goog-api-key: $GEMINI_API_KEY"
+ ```
+ 

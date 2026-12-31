@@ -381,8 +381,8 @@
       "kind": "md"
     },
     "docs:antigravity-agent": {
-      "sha256": "c01a6450cc2f05e551f5b417252da87cf6e10c38c7e6c61013b8cf37b7bf899a",
-      "fetched_at": "2026-12-29T07:54:07+00:00",
+      "sha256": "4ccf3f15411b33575c0ad4639cce0159ab8137aee19e80c609b464ba10bb7461",
+      "fetched_at": "2026-12-31T07:42:16+00:00",
       "source_url": "https://aistudio.google.com/docs/antigravity-agent.md",
       "snapshot": "upstream/snapshots/docs/antigravity-agent.md",
       "kind": "md"
@@ -570,8 +570,8 @@
       "kind": "md"
     },
     "docs:batch-api": {
-      "sha256": "bbcc3d220cddad2414d2682bb12255a97eaadd83cb7b636a44b83efef97c1ab0",
-      "fetched_at": "2026-12-29T07:54:22+00:00",
+      "sha256": "0aa8b85236e6158fa1f71cd516e750a71a57d7c8108f59ab99a2e02fd75c565e",
+      "fetched_at": "2026-12-31T07:42:30+00:00",
       "source_url": "https://aistudio.google.com/docs/batch-api.md",
       "snapshot": "upstream/snapshots/docs/batch-api.md",
       "kind": "md"
@@ -598,15 +598,15 @@
       "kind": "md"
     },
     "docs:caching": {
-      "sha256": "8cbed79fa0a91b30ddc60b8d30f0be1661a29a6290326c5af6a56ccb51b0859a",
-      "fetched_at": "2026-12-19T05:56:12+00:00",
+      "sha256": "6430e8130cdb6390b45c7a6126f7def19ea0711b69661bcefb9257bd0dcfc5fa",
+      "fetched_at": "2026-12-31T07:42:32+00:00",
       "source_url": "https://aistudio.google.com/docs/caching.md",
       "snapshot": "upstream/snapshots/docs/caching.md",
       "kind": "md"
     },
     "docs:interactions-overview": {
-      "sha256": "988bbe2bd77b0b72700e31dd7b30f5f014b03c8232058a5888e18c38602fffcb",
-      "fetched_at": "2026-12-19T05:56:13+00:00",
+      "sha256": "d381fa166ba88d9a27c357d1d862e6802c31a00abc6aabdfd47eb0c16e0b79de",
+      "fetched_at": "2026-12-31T07:42:32+00:00",
       "source_url": "https://aistudio.google.com/docs/interactions-overview.md",
       "snapshot": "upstream/snapshots/docs/interactions-overview.md",
       "kind": "md"
@@ -2125,5 +2125,5 @@
       "kind": "md"
     }
   },
-  "last_run": "2026-12-30T07:40:16+00:00"
+  "last_run": "2026-12-31T07:44:24+00:00"
 }
