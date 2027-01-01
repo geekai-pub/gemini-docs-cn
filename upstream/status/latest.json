@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T07:44:24+00:00",
+  "generated_at": "2027-01-01T07:54:57+00:00",
   "dry_run": false,
   "summary": {
     "total": 303,
     "baseline": 0,
-    "unchanged": 299,
-    "changed": 4,
+    "unchanged": 303,
+    "changed": 0,
     "failed": 0,
     "skipped": 0
   },
@@ -307,10 +307,8 @@
       "detail": "markdown"
     },
     "docs:antigravity-agent": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "4ccf3f15411b33575c0ad4639cce0159ab8137aee19e80c609b464ba10bb7461",
-      "previous_sha256": "c01a6450cc2f05e551f5b417252da87cf6e10c38c7e6c61013b8cf37b7bf899a",
-      "diff": "upstream/changes/2026-12-31/docs__antigravity-agent.diff",
       "detail": "markdown"
     },
     "docs:custom-agents": {
@@ -444,10 +442,8 @@
       "detail": "markdown"
     },
     "docs:batch-api": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "0aa8b85236e6158fa1f71cd516e750a71a57d7c8108f59ab99a2e02fd75c565e",
-      "previous_sha256": "bbcc3d220cddad2414d2682bb12255a97eaadd83cb7b636a44b83efef97c1ab0",
-      "diff": "upstream/changes/2026-12-31/docs__batch-api.diff",
       "detail": "markdown"
     },
     "docs:webhooks": {
@@ -466,17 +462,13 @@
       "detail": "markdown"
     },
     "docs:caching": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "6430e8130cdb6390b45c7a6126f7def19ea0711b69661bcefb9257bd0dcfc5fa",
-      "previous_sha256": "8cbed79fa0a91b30ddc60b8d30f0be1661a29a6290326c5af6a56ccb51b0859a",
-      "diff": "upstream/changes/2026-12-31/docs__caching.diff",
       "detail": "markdown"
     },
     "docs:interactions-overview": {
-      "status": "changed",
+      "status": "unchanged",
       "sha256": "d381fa166ba88d9a27c357d1d862e6802c31a00abc6aabdfd47eb0c16e0b79de",
-      "previous_sha256": "988bbe2bd77b0b72700e31dd7b30f5f014b03c8232058a5888e18c38602fffcb",
-      "diff": "upstream/changes/2026-12-31/docs__interactions-overview.diff",
       "detail": "markdown"
     },
     "docs:streaming": {
